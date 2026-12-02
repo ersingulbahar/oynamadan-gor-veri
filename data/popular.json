@@ -1,5 +1,5 @@
 {
- "cursor": "2026-12-02T04:50:09.245000Z",
+ "cursor": "2026-12-02T22:15:35.739000Z",
  "coupons": [
   {
    "id": "OrpuLynEJcj5Lues270c",
@@ -41,8 +41,8 @@
    ],
    "odds": 4.0,
    "createdAt": "2026-12-02T04:49:00.934000Z",
-   "likes": 1,
-   "tutar": 1,
+   "likes": 2,
+   "tutar": 2,
    "yatar": 0,
    "riskli": 0,
    "copies": 0
@@ -70,7 +70,7 @@
    "odds": 20.39,
    "createdAt": "2026-12-01T04:54:46.534000Z",
    "likes": 0,
-   "tutar": 0,
+   "tutar": 1,
    "yatar": 0,
    "riskli": 0,
    "copies": 0
@@ -97,7 +97,7 @@
    ],
    "odds": 47.02,
    "createdAt": "2026-12-01T04:55:14.508000Z",
-   "likes": 0,
+   "likes": 1,
    "tutar": 0,
    "yatar": 0,
    "riskli": 0,
@@ -254,6 +254,62 @@
    ],
    "odds": 31024.45,
    "createdAt": "2026-12-02T04:25:29.935000Z",
+   "likes": 0,
+   "tutar": 0,
+   "yatar": 0,
+   "riskli": 0,
+   "copies": 0
+  },
+  {
+   "id": "086e3A1sOi7GWI3cZWhR",
+   "name": "trabzonspor252129",
+   "picks": [
+    {
+     "m": "401878749",
+     "p": "home",
+     "o": 1.74
+    },
+    {
+     "m": "401888231",
+     "p": "home",
+     "o": 1.32
+    },
+    {
+     "m": "401884718",
+     "p": "draw",
+     "o": 8.22
+    }
+   ],
+   "odds": 18.88,
+   "createdAt": "2026-12-02T22:12:32.978000Z",
+   "likes": 0,
+   "tutar": 0,
+   "yatar": 0,
+   "riskli": 0,
+   "copies": 0
+  },
+  {
+   "id": "AmJPAB2mVOdYdiKScj8m",
+   "name": "trabzonspor252129",
+   "picks": [
+    {
+     "m": "401878749",
+     "p": "home",
+     "o": 1.74
+    },
+    {
+     "m": "401888231",
+     "p": "away",
+     "o": 6.91
+    },
+    {
+     "m": "401884718",
+     "p": "away",
+     "o": 11.54
+    }
+   ],
+   "odds": 138.75,
+   "createdAt": "2026-12-02T22:15:35.739000Z",
    "likes": 0,
    "tutar": 0,
    "yatar": 0,

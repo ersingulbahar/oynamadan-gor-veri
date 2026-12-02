@@ -436,7 +436,9 @@
    "kickoff": "2026-12-02T18:00Z",
    "home": "Real Sociedad",
    "away": "Real Madrid",
-   "status": "scheduled"
+   "status": "finished",
+   "homeScore": 0,
+   "awayScore": 4
   },
   {
    "id": "401879218",
@@ -444,7 +446,9 @@
    "kickoff": "2026-12-02T19:30Z",
    "home": "Manchester City",
    "away": "Leeds United",
-   "status": "scheduled"
+   "status": "finished",
+   "homeScore": 2,
+   "awayScore": 0
   },
   {
    "id": "401879219",
@@ -452,7 +456,9 @@
    "kickoff": "2026-12-02T19:30Z",
    "home": "Liverpool",
    "away": "Sunderland",
-   "status": "scheduled"
+   "status": "finished",
+   "homeScore": 2,
+   "awayScore": 1
   },
   {
    "id": "401879220",
@@ -460,7 +466,9 @@
    "kickoff": "2026-12-02T19:30Z",
    "home": "Hull City",
    "away": "Nottingham Forest",
-   "status": "scheduled"
+   "status": "finished",
+   "homeScore": 1,
+   "awayScore": 1
   },
   {
    "id": "401879222",
@@ -468,7 +476,9 @@
    "kickoff": "2026-12-02T19:30Z",
    "home": "Chelsea",
    "away": "Crystal Palace",
-   "status": "scheduled"
+   "status": "finished",
+   "homeScore": 2,
+   "awayScore": 1
   },
   {
    "id": "401878750",
@@ -476,7 +486,9 @@
    "kickoff": "2026-12-02T20:15Z",
    "home": "Brentford",
    "away": "Arsenal",
-   "status": "scheduled"
+   "status": "finished",
+   "homeScore": 1,
+   "awayScore": 1
   },
   {
    "id": "401878751",
@@ -484,7 +496,9 @@
    "kickoff": "2026-12-02T20:15Z",
    "home": "Aston Villa",
    "away": "Everton",
-   "status": "scheduled"
+   "status": "finished",
+   "homeScore": 2,
+   "awayScore": 1
   },
   {
    "id": "401879217",
@@ -492,7 +506,9 @@
    "kickoff": "2026-12-02T20:15Z",
    "home": "Newcastle United",
    "away": "Manchester United",
-   "status": "scheduled"
+   "status": "finished",
+   "homeScore": 2,
+   "awayScore": 1
   },
   {
    "id": "401879223",
@@ -500,7 +516,9 @@
    "kickoff": "2026-12-02T20:15Z",
    "home": "AFC Bournemouth",
    "away": "Brighton & Hove Albion",
-   "status": "scheduled"
+   "status": "finished",
+   "homeScore": 0,
+   "awayScore": 0
   },
   {
    "id": "401882700",
@@ -508,7 +526,7 @@
    "kickoff": "2026-12-02T20:30Z",
    "home": "Barcelona",
    "away": "Atlético Madrid",
-   "status": "scheduled"
+   "status": "live"
   },
   {
    "id": "401878749",
