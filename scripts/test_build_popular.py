@@ -10,15 +10,18 @@ def ts(text):
     return {"timestampValue": text}
 
 
-def coupon_doc(cid, created, picks=(("401", "home", 1.5), ("402", "draw", 3))):
+def coupon_doc(cid, created, picks=(("401", "home", 1.5), ("402", "draw", 3)), name="trabzonspor61", stake=None):
     values = [{"mapValue": {"fields": {
         "m": {"stringValue": m}, "p": {"stringValue": p},
         "o": {"integerValue": str(o)} if isinstance(o, int) else {"doubleValue": o},
     }}} for m, p, o in picks]
-    return {"name": f"projects/x/databases/(default)/documents/coupons/{cid}", "fields": {
-        "uid": {"stringValue": "u"}, "name": {"stringValue": "trabzonspor61"},
+    doc = {"name": f"projects/x/databases/(default)/documents/coupons/{cid}", "fields": {
+        "uid": {"stringValue": "u"}, "name": {"stringValue": name},
         "picks": {"arrayValue": {"values": values}}, "odds": {"doubleValue": 99.0},
         "createdAt": ts(created)}}
+    if stake is not None:
+        doc["fields"]["stake"] = {"integerValue": str(stake)}
+    return doc
 
 
 def vote_doc(cid, uid, updated):
@@ -59,6 +62,17 @@ def main():
     assert b["odds"] == 4.5, b                           # oran seçimlerden yeniden hesaplanır
     assert set(db.counted) == {"b"}, db.counted         # yalnızca oyu değişen kupon sayılır
     assert out["cursor"] == "2026-11-30T11:40:00.000000Z", out["cursor"]  # bozuk kupon imleci ilerletmez
+    # Aynı kişinin iki kuponu bir kişi sayılır; tutarı olmayan eski kupon 0 sayılır.
+    assert out["stats"]["401"] == {"home": 1, "draw": 0, "away": 0, "stake": 0}, out["stats"]
+
+    # İstatistik: iki kişi, biri fikir değiştirmiş; tutarlar toplanır, sınır aşan tutar kırpılır.
+    stat_db = FakeDb(coupons=[
+        coupon_doc("s1", "2026-11-30T10:00:00Z", picks=(("9", "home", 2.0),), name="ali12", stake=100),
+        coupon_doc("s2", "2026-11-30T10:05:00Z", picks=(("9", "away", 2.0),), name="ali12", stake=200),
+        coupon_doc("s3", "2026-11-30T10:06:00Z", picks=(("9", "draw", 3.0),), name="veli34", stake=10 ** 9),
+    ], votes=[], counts={})
+    stats = bp.build(stat_db, {}, NOW)["stats"]
+    assert stats == {"9": {"home": 0, "draw": 1, "away": 1, "stake": 300 + bp.MAX_STAKE}}, stats
 
     # Yeni bir şey yokken ikinci çalışma aynı içeriği üretir (gereksiz commit olmaz).
     db.counted.clear()

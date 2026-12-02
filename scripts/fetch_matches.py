@@ -42,14 +42,48 @@ def parse_event(event, league_id):
         "away": away["team"]["displayName"],
         "status": status,
     }
-    # Skor yalnızca maç bitince yazılır; canlı skor her çekimde dosyayı değiştirirdi.
     if status == "finished":
         match["homeScore"] = int(home["score"])
         match["awayScore"] = int(away["score"])
         # Uzatma/penaltı ile biten maçta skor 90 dakikayı aşar; uygulama bunu bilmeli.
         if name in NOTES:
             match["note"] = NOTES[name]
+    elif status == "live":
+        match.update(live_state(comp["status"], home, away))
     return match
+
+
+def live_state(status, home, away):
+    """Oynanan maçın anlık skoru, dakikası ve devresi. Eksik alan maçı düşürmez.
+
+    minute: çekim anındaki dakika; uygulama, verinin yaşını ekleyip devre sonunda durdurur.
+    period: 1 ilk yarı, 2 ikinci yarı, 3+ uzatma. paused: devre arası ya da uzatma öncesi ara.
+    """
+    out = {}
+    try:
+        out["homeScore"] = int(home["score"])
+        out["awayScore"] = int(away["score"])
+    except (KeyError, TypeError, ValueError):
+        return {}
+    digits = ""
+    for ch in str(status.get("displayClock", "")):
+        if not ch.isdigit():
+            break
+        digits += ch
+    try:
+        minute = int(digits) if digits else int(float(status.get("clock", 0)) // 60)
+    except (TypeError, ValueError):
+        minute = 0
+    if minute > 0:
+        out["minute"] = min(minute, 130)
+    try:
+        out["period"] = int(status.get("period", 0))
+    except (TypeError, ValueError):
+        pass
+    name = status.get("type", {}).get("name", "")
+    if "HALFTIME" in name or name.startswith("STATUS_END_OF"):
+        out["paused"] = True
+    return out
 
 
 def archive(old):

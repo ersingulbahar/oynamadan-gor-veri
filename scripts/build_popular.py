@@ -21,6 +21,7 @@ KEEP_DAYS = 7       # liste "bu hafta"yı gösterir
 OVERLAP = 120       # saniye; imleçten biraz geriden okunur ki sınırdaki kayıt kaçmasın
 PAGE = 300
 REACTIONS = ("tutar", "yatar", "riskli")
+MAX_STAKE = 1_000_000
 
 
 def iso(dt):
@@ -104,9 +105,31 @@ def to_coupon(doc):
     odds = 1.0
     for p in picks:
         odds *= p["o"]
+    try:  # sanal tutar; eski sürümler göndermez
+        stake = max(0, min(int(f.get("stake", 0)), MAX_STAKE))
+    except (TypeError, ValueError):
+        stake = 0
     return {"id": doc["name"].rsplit("/", 1)[1], "name": str(f["name"]), "picks": picks,
-            "odds": round(odds, 2), "createdAt": iso(parse_time(f["createdAt"])),
+            "odds": round(odds, 2), "stake": stake, "createdAt": iso(parse_time(f["createdAt"])),
             "likes": 0, "tutar": 0, "yatar": 0, "riskli": 0, "copies": 0}
+
+
+def match_stats(coupons):
+    """Maç başına: her sonucu kaç kişi oynadı ve o maçı içeren kuponlara toplam kaç sanal para yazıldı.
+
+    Aynı kişinin aynı maça birden çok kuponu bir kişi sayılır (son kuponundaki seçimiyle).
+    """
+    people, stakes = {}, {}
+    for c in sorted(coupons, key=lambda c: (c["createdAt"], c["id"])):
+        for m in {p["m"]: p for p in c["picks"]}.values():
+            people.setdefault(m["m"], {})[c["name"]] = m["p"]
+            stakes[m["m"]] = stakes.get(m["m"], 0) + c.get("stake", 0)
+    out = {}
+    for mid in sorted(people):
+        picks = list(people[mid].values())
+        out[mid] = {"home": picks.count("home"), "draw": picks.count("draw"),
+                    "away": picks.count("away"), "stake": stakes[mid]}
+    return out
 
 
 def score(c):
@@ -153,7 +176,7 @@ def build(db, state, now):
 
     kept = sorted((c for c in coupons.values() if c["createdAt"] >= week_ago),
                   key=lambda c: (-score(c), c["createdAt"], c["id"]))
-    return {"cursor": newest, "coupons": kept}
+    return {"cursor": newest, "coupons": kept, "stats": match_stats(kept)}
 
 
 def main():
