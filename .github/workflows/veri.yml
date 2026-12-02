@@ -1,0 +1,58 @@
+name: Sonuçları ve oyları güncelle
+
+on:
+  schedule:
+    # 10 dakikada bir. GitHub yoğun saatlerde zamanlanmış işleri birkaç dakika geciktirebilir.
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write   # sorun olunca bildirim kaydı açmak için
+  id-token: write # Google'a anahtarsız kimlik için
+
+concurrency:
+  group: data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Depoyu al
+        env:
+          TOKEN: ${{ github.token }}
+        run: git clone --depth 1 "https://x-access-token:${TOKEN}@github.com/${{ github.repository }}.git" .
+      # Kaynak hiç yanıt vermezse adım hata verir; iş durmaz, yedek kaynaklar denenir.
+      - name: Sonuçları çek
+        id: espn
+        continue-on-error: true
+        run: python3 scripts/fetch_matches.py --back 1 --ahead 1
+      # Sonucu gelmesi gerekirken gelmemiş maç varsa sırayla API-Football'a, sonra oran servisine gider; yoksa istek atmaz.
+      - name: Eksik sonuçları yedek kaynaklardan tamamla
+        env:
+          API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+        run: python3 scripts/fetch_scores_fallback.py
+      - name: Popüler kuponları derle
+        env:
+          FIREBASE_PROJECT_ID: oynamadan-gor
+        run: python3 scripts/build_popular.py
+      - name: Firestore'a yayınla
+        id: publish
+        env:
+          FIREBASE_PROJECT_ID: oynamadan-gor
+          GCP_WIF_PROVIDER: //iam.googleapis.com/projects/334523650429/locations/global/workloadIdentityPools/github/providers/fake-gambling
+        run: python3 scripts/publish_firestore.py ${{ github.event_name == 'workflow_dispatch' && '--all' || '' }}
+      - name: Değişiklik varsa kaydet
+        id: commit
+        run: bash scripts/commit_data.sh "Veri güncellendi"
+      # Sorun varsa depoda bir kayıt açar ya da açık olana yorum yazar (en çok 6 saatte bir) ve o çalışmayı başarısız bitirir.
+      - name: Veri sağlığını denetle ve sorun varsa bildir
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          NOTIFY_EVERY_HOURS: "6"
+          STEP_OUTCOMES: "ESPN sonuçları=${{ steps.espn.outcome }},Firestore yayını=${{ steps.publish.outcome }},Verinin kaydı=${{ steps.commit.outcome }}"
+        run: python3 scripts/check_health.py

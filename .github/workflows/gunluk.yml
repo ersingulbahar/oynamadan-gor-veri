@@ -1,0 +1,50 @@
+name: Fikstür ve oranları güncelle
+
+on:
+  schedule:
+    - cron: "15 5 * * *" # her gün 05:15 UTC (TSİ 08:15)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write   # sorun olunca bildirim kaydı açmak için
+  id-token: write # Google'a anahtarsız kimlik için
+
+concurrency:
+  group: data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Depoyu al
+        env:
+          TOKEN: ${{ github.token }}
+        run: git clone --depth 1 "https://x-access-token:${TOKEN}@github.com/${{ github.repository }}.git" .
+      # Kaynak yanıt vermezse iş durmaz; oranlar yine çekilir ve sorun bildirilir.
+      - name: Fikstürü çek
+        id: espn
+        continue-on-error: true
+        run: python3 scripts/fetch_matches.py --back 2 --ahead 10
+      - name: Oranları çek
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+        run: python3 scripts/fetch_odds.py
+      - name: Firestore'a yayınla
+        id: publish
+        env:
+          FIREBASE_PROJECT_ID: oynamadan-gor
+          GCP_WIF_PROVIDER: //iam.googleapis.com/projects/334523650429/locations/global/workloadIdentityPools/github/providers/fake-gambling
+        run: python3 scripts/publish_firestore.py ${{ github.event_name == 'workflow_dispatch' && '--all' || '' }}
+      - name: Değişiklik varsa kaydet
+        id: commit
+        run: bash scripts/commit_data.sh "Fikstür ve oranlar güncellendi"
+      - name: Veri sağlığını denetle ve sorun varsa bildir
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          NOTIFY_EVERY_HOURS: "6"
+          STEP_OUTCOMES: "ESPN fikstürü=${{ steps.espn.outcome }},Firestore yayını=${{ steps.publish.outcome }},Verinin kaydı=${{ steps.commit.outcome }}"
+        run: python3 scripts/check_health.py

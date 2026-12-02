@@ -1,0 +1,8 @@
+[
+  {"id": "tur.1", "name": "Süper Lig", "espn": "tur.1", "odds": "soccer_turkey_super_league", "apifootball": 203},
+  {"id": "eng.1", "name": "Premier League", "espn": "eng.1", "odds": "soccer_epl", "apifootball": 39},
+  {"id": "esp.1", "name": "La Liga", "espn": "esp.1", "odds": "soccer_spain_la_liga", "apifootball": 140},
+  {"id": "ger.1", "name": "Bundesliga", "espn": "ger.1", "odds": "soccer_germany_bundesliga", "apifootball": 78},
+  {"id": "ita.1", "name": "Serie A", "espn": "ita.1", "odds": "soccer_italy_serie_a", "apifootball": 135},
+  {"id": "uefa.champions", "name": "Şampiyonlar Ligi", "espn": "uefa.champions", "odds": "soccer_uefa_champs_league", "apifootball": 2}
+]
