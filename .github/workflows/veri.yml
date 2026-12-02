@@ -5,6 +5,11 @@ on:
     # 10 dakikada bir. GitHub yoğun saatlerde zamanlanmış işleri birkaç dakika geciktirebilir.
     - cron: "*/10 * * * *"
   workflow_dispatch:
+  # İş dosyası değişince bir kez çalışır; değişiklik böylece hemen sınanır.
+  # Veri kayıtları bu yolu değiştirmediği ve GitHub'ın kendi belirteciyle atıldığı için döngü oluşmaz.
+  push:
+    branches: [main]
+    paths: [".github/workflows/veri.yml"]
 
 permissions:
   contents: write
