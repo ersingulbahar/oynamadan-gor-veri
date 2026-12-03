@@ -4,7 +4,12 @@ on:
   schedule:
     # 10 dakikada bir. GitHub yoğun saatlerde zamanlanmış işleri birkaç dakika geciktirebilir.
     - cron: "*/10 * * * *"
+  # Dış zamanlayıcı (cron-job.org) bu işi 10 dakikada bir tam=hayir ile başlatır; elle başlatma her şeyi yeniden yayınlar.
   workflow_dispatch:
+    inputs:
+      tam:
+        description: "Bütün maçları yeniden yayınla (evet/hayir)"
+        default: "evet"
   # İş dosyası ya da betikler değişince bir kez çalışır; değişiklik böylece hemen sınanır.
   # Veri kayıtları bu yolu değiştirmediği ve GitHub'ın kendi belirteciyle atıldığı için döngü oluşmaz.
   push:
@@ -49,7 +54,7 @@ jobs:
         env:
           FIREBASE_PROJECT_ID: oynamadan-gor
           GCP_WIF_PROVIDER: //iam.googleapis.com/projects/334523650429/locations/global/workloadIdentityPools/github/providers/fake-gambling
-        run: python3 scripts/publish_firestore.py ${{ github.event_name == 'workflow_dispatch' && '--all' || '' }}
+        run: python3 scripts/publish_firestore.py ${{ github.event_name == 'workflow_dispatch' && inputs.tam != 'hayir' && '--all' || '' }}
       - name: Değişiklik varsa kaydet
         id: commit
         run: bash scripts/commit_data.sh "Veri güncellendi"
