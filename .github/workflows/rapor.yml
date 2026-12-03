@@ -1,0 +1,43 @@
+name: Günlük rapor
+
+# Son 24 saatin veri raporu: maçlar ve oranlar güncellendi mi, sonuçlar kaç kez geldi, işler kaç kez çalıştı.
+# Rapor "rapor" etiketli bir kayıt (issue) olarak açılır ve hemen kapatılır; depo sahibi bildirimini alır.
+# Aynı gün ikinci kez çalışırsa (zamanlama + dış zamanlayıcı) yeni kayıt açmaz.
+on:
+  schedule:
+    - cron: "15 6 * * *" # her gün 06:15 UTC (TSİ 09:15)
+  workflow_dispatch: # dış zamanlayıcı (cron-job.org) ya da elle
+  push:
+    branches: [main]
+    paths: [".github/workflows/rapor.yml"] # iş akışı değişince bir kez dener
+
+permissions:
+  contents: read
+  actions: read # işlerin kaç kez çalıştığını okumak için
+  issues: write # raporu kayıt olarak bırakmak için
+
+jobs:
+  rapor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Depoyu al
+        run: git clone --depth 1 "https://x-access-token:${GITHUB_TOKEN}@github.com/${{ github.repository }}.git" .
+      - name: Raporu hazırla
+        run: |
+          python3 rapor/gunluk_rapor.py > "$RUNNER_TEMP/rapor.md"
+          cat "$RUNNER_TEMP/rapor.md" >> "$GITHUB_STEP_SUMMARY"
+      - name: Raporu kayıt olarak bırak
+        run: |
+          baslik="Günlük rapor $(TZ=Europe/Istanbul date +%d.%m.%Y)"
+          gh label create rapor --description "Günlük veri raporu" --color 0e8a16 2>/dev/null || true
+          if gh issue list --state all --label rapor --limit 10 --json title --jq '.[].title' | grep -Fxq "$baslik"; then
+            echo "Bugünün raporu zaten var; yeni kayıt açılmadı."
+            exit 0
+          fi
+          adres=$(gh issue create --title "$baslik" --label rapor --body-file "$RUNNER_TEMP/rapor.md")
+          gh issue close "$adres"
+          echo "Rapor: $adres"

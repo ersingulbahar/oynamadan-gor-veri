@@ -1,7 +1,8 @@
 """Günlük veri raporu: son 24 saatte maç, oran ve sonuç verisi güncellendi mi?
 
 Kullanım: python scripts/gunluk_rapor.py [--saat 24] [--veri ../oynamadan-gor-veri]
-Aynı dosya veri deposunda rapor/gunluk_rapor.py olarak da durur (buluttaki günlük görev oradan çalıştırır).
+Aynı dosya veri deposunda rapor/gunluk_rapor.py olarak da durur; oradaki "Günlük rapor" işi her gün çalıştırır
+ve çıktıyı "rapor" etiketli, kapalı bir kayıt olarak bırakır.
 Kaynaklar: veri deposunun (herkese açık) yerel kopyasındaki origin/main geçmişi ve
 GitHub'ın anahtarsız Actions/Issues uçları. Hiçbir şeyi değiştirmez; yalnızca `git fetch` yapar.
 Saatler Türkiye saatiyle (TSİ, UTC+3) yazılır.
@@ -29,8 +30,10 @@ def dosya(veri, commit, yol):
 
 
 def api(yol):
-    istek = urllib.request.Request("https://api.github.com/repos/%s/%s" % (DEPO, yol),
-                                   headers={"Accept": "application/vnd.github+json", "User-Agent": "gunluk-rapor"})
+    basliklar = {"Accept": "application/vnd.github+json", "User-Agent": "gunluk-rapor"}
+    if os.environ.get("GITHUB_TOKEN"):  # Actions içinde: anahtarsız isteklerin saatlik sınırına takılmamak için
+        basliklar["Authorization"] = "Bearer " + os.environ["GITHUB_TOKEN"]
+    istek = urllib.request.Request("https://api.github.com/repos/%s/%s" % (DEPO, yol), headers=basliklar)
     with urllib.request.urlopen(istek, timeout=30) as yanit:
         return json.load(yanit)
 
@@ -116,7 +119,8 @@ def rapor(veri, saat_sayisi):
 
     try:
         tum = calismalar(baslangic)
-        sorunlar = [s for s in api("issues?state=open&per_page=20") if "pull_request" not in s]
+        sorunlar = [s for s in api("issues?state=open&per_page=20") if "pull_request" not in s
+                    and not any(e["name"] == "rapor" for e in s.get("labels", []))]  # raporun kendi kayıtları sorun değildir
         api_hata = None
     except Exception as hata:  # ağ yoksa ya da istek sınırı dolduysa raporun kalanı yine yazılır
         tum, sorunlar, api_hata = [], [], str(hata)
