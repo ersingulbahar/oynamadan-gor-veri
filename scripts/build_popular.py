@@ -6,8 +6,9 @@ tek tek sorgulamaz. Sayılar burada hesaplandığı için istemci onları deği�
 Az okuma için artımlı çalışır: yalnızca son çalışmadan beri gelen kupon ve oylar
 okunur, sayısı değişen kuponlar yeniden sayılır (sayım sorgusu ~1 okuma tutar).
 
-Kimlik gerekmez: kurallar kupon ve oyları herkese okutur. FIREBASE_PROJECT_ID
-tanımlı değilse adım atlanır.
+Kimlik: yayın adımıyla aynı kısa ömürlü Google belirteci kullanılır (publish_firestore.access_token).
+Veritabanında App Check zorunlu olduğu için kimliksiz okuma reddedilir; belirteçli sunucu
+isteği App Check'ten muaftır. FIREBASE_PROJECT_ID tanımlı değilse adım atlanır.
 """
 import os
 import sys
@@ -15,6 +16,7 @@ import urllib.error
 from datetime import datetime, timedelta, timezone
 
 from common import DATA, get_json, load, post_json, save
+from publish_firestore import access_token
 
 POPULAR_FILE = DATA / "popular.json"
 KEEP_DAYS = 7       # liste "bu hafta"yı gösterir
@@ -50,7 +52,8 @@ def decode(value):
 
 
 class Firestore:
-    def __init__(self, project, key=""):
+    def __init__(self, project, key="", token=""):
+        self.token = token
         self.base = f"https://firestore.googleapis.com/v1/projects/{project}/databases/(default)/documents"
         self.suffix = f"?key={key}" if key else ""
         self.reads = 0
@@ -66,7 +69,7 @@ class Firestore:
                 "orderBy": [{"field": {"fieldPath": field}, "direction": "ASCENDING"}],
                 "limit": PAGE,
             }
-            rows = post_json(f"{self.base}:runQuery{self.suffix}", {"structuredQuery": query})
+            rows = post_json(f"{self.base}:runQuery{self.suffix}", {"structuredQuery": query}, token=self.token)
             docs = [r["document"] for r in rows if "document" in r]
             self.reads += max(1, len(docs))
             out += docs
@@ -82,13 +85,13 @@ class Firestore:
             },
             "aggregations": [{"alias": "n", "count": {}}],
         }}
-        rows = post_json(f"{self.base}/coupons/{coupon_id}:runAggregationQuery{self.suffix}", body)
+        rows = post_json(f"{self.base}/coupons/{coupon_id}:runAggregationQuery{self.suffix}", body, token=self.token)
         self.reads += 1
         return int(rows[0]["result"]["aggregateFields"]["n"]["integerValue"])
 
     def coupon(self, coupon_id):
         try:
-            doc, _ = get_json(f"{self.base}/coupons/{coupon_id}{self.suffix}")
+            doc, _ = get_json(f"{self.base}/coupons/{coupon_id}{self.suffix}", token=self.token)
         except urllib.error.HTTPError as exc:
             if exc.code == 404:  # sahibi silmiş
                 return None
@@ -184,7 +187,12 @@ def main():
     if not project:
         print("FIREBASE_PROJECT_ID tanımlı değil; popüler liste atlandı.")
         return
-    db = Firestore(project, os.environ.get("FIREBASE_API_KEY", "").strip())
+    token = access_token()
+    if not token:
+        if os.environ.get("GITHUB_ACTIONS"):
+            sys.exit("Firestore kimliği alınamadı; popüler liste derlenemedi.")
+        print("Firestore kimliği yok; kimliksiz okunuyor (App Check zorunluysa reddedilir).")
+    db = Firestore(project, os.environ.get("FIREBASE_API_KEY", "").strip(), token)
     state = load(POPULAR_FILE, {})
     result = build(db, state, datetime.now(timezone.utc))
     changed = save(POPULAR_FILE, result)

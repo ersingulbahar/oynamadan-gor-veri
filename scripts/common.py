@@ -14,10 +14,11 @@ def leagues():
     return json.loads((ROOT / "scripts" / "leagues.json").read_text(encoding="utf-8"))
 
 
-def get_json(url, timeout=20):
-    req = urllib.request.Request(
-        url, headers={"User-Agent": "Mozilla/5.0", "Accept-Encoding": "gzip"}
-    )
+def get_json(url, timeout=20, token=""):
+    headers = {"User-Agent": "Mozilla/5.0", "Accept-Encoding": "gzip"}
+    if token:
+        headers["Authorization"] = "Bearer " + token
+    req = urllib.request.Request(url, headers=headers)
     with urllib.request.urlopen(req, timeout=timeout) as resp:
         body = resp.read()
         if resp.headers.get("Content-Encoding") == "gzip":

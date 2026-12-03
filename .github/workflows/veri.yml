@@ -48,6 +48,7 @@ jobs:
       - name: Popüler kuponları derle
         env:
           FIREBASE_PROJECT_ID: oynamadan-gor
+          GCP_WIF_PROVIDER: //iam.googleapis.com/projects/334523650429/locations/global/workloadIdentityPools/github/providers/fake-gambling
         run: python3 scripts/build_popular.py
       - name: Firestore'a yayınla
         id: publish
