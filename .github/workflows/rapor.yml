@@ -31,9 +31,7 @@ jobs:
           python3 rapor/gunluk_rapor.py > "$RUNNER_TEMP/rapor.md"
           cat "$RUNNER_TEMP/rapor.md" >> "$GITHUB_STEP_SUMMARY"
           # Depo sahibinin adı geçince GitHub, depo izlenmese de bildirim gönderir.
-          printf '
-@%s
-' "${{ github.repository_owner }}" >> "$RUNNER_TEMP/rapor.md"
+          { echo; echo "@${{ github.repository_owner }}"; } >> "$RUNNER_TEMP/rapor.md"
       - name: Raporu kayıt olarak bırak
         run: |
           baslik="Günlük rapor $(TZ=Europe/Istanbul date +%d.%m.%Y)"
