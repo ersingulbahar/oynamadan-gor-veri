@@ -1,5 +1,5 @@
 {
- "cursor": "2026-12-03T05:55:19.304000Z",
+ "cursor": "2026-12-03T06:04:26.596000Z",
  "coupons": [
   {
    "id": "OrpuLynEJcj5Lues270c",
@@ -344,6 +344,30 @@
    "yatar": 0,
    "riskli": 0,
    "copies": 0
+  },
+  {
+   "id": "sxWjIOARnLYyIk5LifWI",
+   "name": "trabzonspor252129",
+   "picks": [
+    {
+     "m": "401915284",
+     "p": "draw",
+     "o": 7.63
+    },
+    {
+     "m": "401915285",
+     "p": "home",
+     "o": 1.72
+    }
+   ],
+   "odds": 13.12,
+   "stake": 100,
+   "createdAt": "2026-12-03T06:04:26.596000Z",
+   "likes": 0,
+   "tutar": 0,
+   "yatar": 0,
+   "riskli": 0,
+   "copies": 0
   }
  ],
  "stats": {
@@ -416,6 +440,18 @@
   "401888231": {
    "home": 0,
    "draw": 1,
+   "away": 0,
+   "stake": 100
+  },
+  "401915284": {
+   "home": 0,
+   "draw": 1,
+   "away": 0,
+   "stake": 100
+  },
+  "401915285": {
+   "home": 1,
+   "draw": 0,
    "away": 0,
    "stake": 100
   }
