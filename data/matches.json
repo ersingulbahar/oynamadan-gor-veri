@@ -536,7 +536,11 @@
    "kickoff": "2026-12-03T20:00Z",
    "home": "Tottenham Hotspur",
    "away": "Fulham",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 1,
+   "period": 1
   },
   {
    "id": "401888231",
