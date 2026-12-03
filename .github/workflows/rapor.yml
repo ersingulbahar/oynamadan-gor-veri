@@ -30,10 +30,16 @@ jobs:
         run: |
           python3 rapor/gunluk_rapor.py > "$RUNNER_TEMP/rapor.md"
           cat "$RUNNER_TEMP/rapor.md" >> "$GITHUB_STEP_SUMMARY"
+          # Depo sahibinin adı geçince GitHub, depo izlenmese de bildirim gönderir.
+          printf '
+@%s
+' "${{ github.repository_owner }}" >> "$RUNNER_TEMP/rapor.md"
       - name: Raporu kayıt olarak bırak
         run: |
           baslik="Günlük rapor $(TZ=Europe/Istanbul date +%d.%m.%Y)"
           gh label create rapor --description "Günlük veri raporu" --color 0e8a16 2>/dev/null || true
+          # İş akışı değişince yapılan deneme her zaman kayıt açar.
+          if [ "${{ github.event_name }}" = "push" ]; then baslik="$baslik (deneme $(TZ=Europe/Istanbul date +%H:%M))"; fi
           if gh issue list --state all --label rapor --limit 10 --json title --jq '.[].title' | grep -Fxq "$baslik"; then
             echo "Bugünün raporu zaten var; yeni kayıt açılmadı."
             exit 0
