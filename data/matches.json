@@ -546,7 +546,11 @@
    "kickoff": "2026-12-04T17:00Z",
    "home": "Galatasaray",
    "away": "Caykur Rizespor",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 5,
+   "period": 1
   },
   {
    "id": "401884718",
