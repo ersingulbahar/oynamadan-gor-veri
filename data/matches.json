@@ -559,7 +559,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 51,
+   "minute": 56,
    "period": 2
   },
   {
@@ -583,8 +583,8 @@
    "away": "Espanyol",
    "status": "live",
    "homeScore": 1,
-   "awayScore": 0,
-   "minute": 40,
+   "awayScore": 1,
+   "minute": 45,
    "period": 1
   },
   {
