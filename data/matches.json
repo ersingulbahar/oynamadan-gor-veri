@@ -576,11 +576,9 @@
    "kickoff": "2026-12-04T20:00Z",
    "home": "Alavés",
    "away": "Espanyol",
-   "status": "live",
+   "status": "finished",
    "homeScore": 2,
-   "awayScore": 2,
-   "minute": 90,
-   "period": 2
+   "awayScore": 2
   },
   {
    "id": "401888232",
