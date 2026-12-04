@@ -1419,6 +1419,46 @@
    "home": "Real Madrid",
    "away": "Osasuna",
    "status": "scheduled"
+  },
+  {
+   "id": "401888228",
+   "league": "tur.1",
+   "kickoff": "2026-12-14T17:00Z",
+   "home": "Gaziantep FK",
+   "away": "Besiktas",
+   "status": "scheduled"
+  },
+  {
+   "id": "401875032",
+   "league": "ita.1",
+   "kickoff": "2026-12-14T17:30Z",
+   "home": "Atalanta",
+   "away": "Genoa",
+   "status": "scheduled"
+  },
+  {
+   "id": "401874783",
+   "league": "ita.1",
+   "kickoff": "2026-12-14T19:45Z",
+   "home": "Juventus",
+   "away": "Monza",
+   "status": "scheduled"
+  },
+  {
+   "id": "401879205",
+   "league": "eng.1",
+   "kickoff": "2026-12-14T20:00Z",
+   "home": "Hull City",
+   "away": "Tottenham Hotspur",
+   "status": "scheduled"
+  },
+  {
+   "id": "401882772",
+   "league": "esp.1",
+   "kickoff": "2026-12-14T20:00Z",
+   "home": "Espanyol",
+   "away": "Celta Vigo",
+   "status": "scheduled"
   }
  ]
 }
