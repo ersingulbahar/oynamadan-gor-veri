@@ -556,7 +556,11 @@
    "kickoff": "2026-12-04T19:30Z",
    "home": "Bayern Munich",
    "away": "SC Paderborn 07",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 5,
+   "period": 1
   },
   {
    "id": "401874984",
