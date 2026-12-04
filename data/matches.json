@@ -559,9 +559,8 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 45,
-   "period": 1,
-   "paused": true
+   "minute": 46,
+   "period": 2
   },
   {
    "id": "401874984",
@@ -573,7 +572,8 @@
    "homeScore": 1,
    "awayScore": 0,
    "minute": 45,
-   "period": 1
+   "period": 1,
+   "paused": true
   },
   {
    "id": "401882786",
@@ -584,7 +584,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 30,
+   "minute": 34,
    "period": 1
   },
   {
