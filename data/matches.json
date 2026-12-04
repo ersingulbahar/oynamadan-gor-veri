@@ -566,11 +566,9 @@
    "kickoff": "2026-12-04T19:45Z",
    "home": "Bologna",
    "away": "AS Roma",
-   "status": "live",
+   "status": "finished",
    "homeScore": 1,
-   "awayScore": 0,
-   "minute": 90,
-   "period": 2
+   "awayScore": 0
   },
   {
    "id": "401882786",
@@ -581,7 +579,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 1,
-   "minute": 71,
+   "minute": 76,
    "period": 2
   },
   {
