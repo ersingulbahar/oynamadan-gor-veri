@@ -789,7 +789,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 1,
-   "minute": 20,
+   "minute": 25,
    "period": 1
   },
   {
@@ -801,7 +801,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 5,
+   "minute": 10,
    "period": 1
   },
   {
@@ -810,7 +810,11 @@
    "kickoff": "2026-12-05T20:00Z",
    "home": "Barcelona",
    "away": "Celta Vigo",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 6,
+   "period": 1
   },
   {
    "id": "401888229",
