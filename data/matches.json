@@ -696,11 +696,9 @@
    "kickoff": "2026-12-05T15:00Z",
    "home": "Aston Villa",
    "away": "Crystal Palace",
-   "status": "live",
+   "status": "finished",
    "homeScore": 3,
-   "awayScore": 3,
-   "minute": 90,
-   "period": 2
+   "awayScore": 3
   },
   {
    "id": "401879216",
@@ -708,11 +706,9 @@
    "kickoff": "2026-12-05T15:00Z",
    "home": "AFC Bournemouth",
    "away": "Hull City",
-   "status": "live",
+   "status": "finished",
    "homeScore": 0,
-   "awayScore": 2,
-   "minute": 90,
-   "period": 2
+   "awayScore": 2
   },
   {
    "id": "401882779",
@@ -723,7 +719,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 1,
-   "minute": 81,
+   "minute": 87,
    "period": 2
   },
   {
@@ -748,7 +744,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 0,
-   "minute": 18,
+   "minute": 24,
    "period": 1
   },
   {
