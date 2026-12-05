@@ -689,7 +689,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 1,
-   "minute": 76,
+   "minute": 82,
    "period": 2
   },
   {
@@ -699,9 +699,9 @@
    "home": "Aston Villa",
    "away": "Crystal Palace",
    "status": "live",
-   "homeScore": 0,
+   "homeScore": 1,
    "awayScore": 3,
-   "minute": 77,
+   "minute": 82,
    "period": 2
   },
   {
@@ -713,7 +713,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 2,
-   "minute": 77,
+   "minute": 82,
    "period": 2
   },
   {
@@ -725,7 +725,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 0,
-   "minute": 61,
+   "minute": 67,
    "period": 2
   },
   {
@@ -737,7 +737,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 35,
+   "minute": 40,
    "period": 1
   },
   {
@@ -746,7 +746,11 @@
    "kickoff": "2026-12-05T16:35Z",
    "home": "Manchester United",
    "away": "Coventry City",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 3,
+   "period": 1
   },
   {
    "id": "401875023",
