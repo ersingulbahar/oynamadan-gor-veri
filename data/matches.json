@@ -599,7 +599,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 25,
+   "minute": 30,
    "period": 1
   },
   {
@@ -608,7 +608,11 @@
    "kickoff": "2026-12-05T13:00Z",
    "home": "Racing Santander",
    "away": "Deportivo",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 1,
+   "period": 1
   },
   {
    "id": "401888365",
@@ -616,7 +620,11 @@
    "kickoff": "2026-12-05T13:00Z",
    "home": "Amed SFK",
    "away": "Alanyaspor",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 1,
+   "period": 1
   },
   {
    "id": "401874975",
