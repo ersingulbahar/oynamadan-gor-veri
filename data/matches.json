@@ -629,9 +629,8 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 45,
-   "period": 1,
-   "paused": true
+   "minute": 49,
+   "period": 2
   },
   {
    "id": "401884712",
@@ -642,7 +641,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 1,
-   "minute": 35,
+   "minute": 40,
    "period": 1
   },
   {
@@ -654,7 +653,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 35,
+   "minute": 40,
    "period": 1
   },
   {
@@ -665,8 +664,8 @@
    "away": "TSG Hoffenheim",
    "status": "live",
    "homeScore": 1,
-   "awayScore": 0,
-   "minute": 34,
+   "awayScore": 1,
+   "minute": 39,
    "period": 1
   },
   {
@@ -678,7 +677,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 1,
-   "minute": 35,
+   "minute": 40,
    "period": 1
   },
   {
@@ -690,7 +689,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 1,
-   "minute": 35,
+   "minute": 40,
    "period": 1
   },
   {
@@ -699,7 +698,10 @@
    "kickoff": "2026-12-05T15:00Z",
    "home": "Manchester United",
    "away": "Coventry City",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "period": 0
   },
   {
    "id": "401879211",
@@ -710,7 +712,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 5,
+   "minute": 10,
    "period": 1
   },
   {
@@ -722,7 +724,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 5,
+   "minute": 10,
    "period": 1
   },
   {
@@ -734,7 +736,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 6,
+   "minute": 11,
    "period": 1
   },
   {
