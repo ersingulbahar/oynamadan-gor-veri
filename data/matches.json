@@ -756,11 +756,9 @@
    "kickoff": "2026-12-05T17:30Z",
    "home": "Nottingham Forest",
    "away": "Brighton & Hove Albion",
-   "status": "live",
+   "status": "finished",
    "homeScore": 0,
-   "awayScore": 0,
-   "minute": 90,
-   "period": 2
+   "awayScore": 0
   },
   {
    "id": "401882777",
@@ -768,11 +766,9 @@
    "kickoff": "2026-12-05T17:30Z",
    "home": "Villarreal",
    "away": "Real Sociedad",
-   "status": "live",
+   "status": "finished",
    "homeScore": 3,
-   "awayScore": 1,
-   "minute": 90,
-   "period": 2
+   "awayScore": 1
   },
   {
    "id": "401884714",
@@ -780,11 +776,9 @@
    "kickoff": "2026-12-05T17:30Z",
    "home": "Eintracht Frankfurt",
    "away": "Werder Bremen",
-   "status": "live",
+   "status": "finished",
    "homeScore": 2,
-   "awayScore": 1,
-   "minute": 89,
-   "period": 2
+   "awayScore": 1
   },
   {
    "id": "401874788",
