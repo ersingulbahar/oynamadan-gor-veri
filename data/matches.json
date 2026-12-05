@@ -610,9 +610,9 @@
    "home": "Racing Santander",
    "away": "Deportivo",
    "status": "live",
-   "homeScore": 0,
+   "homeScore": 1,
    "awayScore": 0,
-   "minute": 25,
+   "minute": 31,
    "period": 1
   },
   {
@@ -622,9 +622,9 @@
    "home": "Amed SFK",
    "away": "Alanyaspor",
    "status": "live",
-   "homeScore": 1,
+   "homeScore": 0,
    "awayScore": 1,
-   "minute": 25,
+   "minute": 31,
    "period": 1
   },
   {
