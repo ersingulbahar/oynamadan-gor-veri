@@ -627,9 +627,9 @@
    "home": "Monza",
    "away": "Como",
    "status": "live",
-   "homeScore": 1,
+   "homeScore": 2,
    "awayScore": 0,
-   "minute": 54,
+   "minute": 59,
    "period": 2
   },
   {
@@ -642,7 +642,8 @@
    "homeScore": 1,
    "awayScore": 1,
    "minute": 45,
-   "period": 1
+   "period": 1,
+   "paused": true
   },
   {
    "id": "401884713",
@@ -654,7 +655,8 @@
    "homeScore": 0,
    "awayScore": 0,
    "minute": 45,
-   "period": 1
+   "period": 1,
+   "paused": true
   },
   {
    "id": "401884715",
@@ -665,8 +667,9 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 1,
-   "minute": 44,
-   "period": 1
+   "minute": 45,
+   "period": 1,
+   "paused": true
   },
   {
    "id": "401884716",
@@ -678,7 +681,8 @@
    "homeScore": 0,
    "awayScore": 1,
    "minute": 45,
-   "period": 1
+   "period": 1,
+   "paused": true
   },
   {
    "id": "401884717",
@@ -690,7 +694,8 @@
    "homeScore": 1,
    "awayScore": 1,
    "minute": 45,
-   "period": 1
+   "period": 1,
+   "paused": true
   },
   {
    "id": "401879210",
@@ -712,7 +717,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 15,
+   "minute": 20,
    "period": 1
   },
   {
@@ -724,7 +729,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 1,
-   "minute": 16,
+   "minute": 20,
    "period": 1
   },
   {
@@ -736,7 +741,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 16,
+   "minute": 20,
    "period": 1
   },
   {
@@ -745,7 +750,11 @@
    "kickoff": "2026-12-05T15:15Z",
    "home": "Rayo Vallecano",
    "away": "Levante",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 5,
+   "period": 1
   },
   {
    "id": "401888234",
