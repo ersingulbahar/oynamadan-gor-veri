@@ -716,11 +716,9 @@
    "kickoff": "2026-12-05T15:15Z",
    "home": "Rayo Vallecano",
    "away": "Levante",
-   "status": "live",
+   "status": "finished",
    "homeScore": 2,
-   "awayScore": 1,
-   "minute": 90,
-   "period": 2
+   "awayScore": 1
   },
   {
    "id": "401888234",
@@ -731,7 +729,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 48,
+   "minute": 53,
    "period": 2
   },
   {
@@ -743,7 +741,7 @@
    "status": "live",
    "homeScore": 3,
    "awayScore": 0,
-   "minute": 33,
+   "minute": 38,
    "period": 1
   },
   {
@@ -754,8 +752,8 @@
    "away": "Internazionale",
    "status": "live",
    "homeScore": 1,
-   "awayScore": 0,
-   "minute": 8,
+   "awayScore": 1,
+   "minute": 13,
    "period": 1
   },
   {
