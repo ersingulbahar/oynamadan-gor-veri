@@ -606,11 +606,9 @@
    "kickoff": "2026-12-05T13:00Z",
    "home": "Racing Santander",
    "away": "Deportivo",
-   "status": "live",
+   "status": "finished",
    "homeScore": 1,
-   "awayScore": 2,
-   "minute": 90,
-   "period": 2
+   "awayScore": 2
   },
   {
    "id": "401888365",
@@ -618,11 +616,9 @@
    "kickoff": "2026-12-05T13:00Z",
    "home": "Amed SFK",
    "away": "Alanyaspor",
-   "status": "live",
+   "status": "finished",
    "homeScore": 1,
-   "awayScore": 1,
-   "minute": 90,
-   "period": 2
+   "awayScore": 1
   },
   {
    "id": "401874975",
@@ -634,7 +630,8 @@
    "homeScore": 1,
    "awayScore": 0,
    "minute": 45,
-   "period": 1
+   "period": 1,
+   "paused": true
   },
   {
    "id": "401884712",
@@ -643,9 +640,9 @@
    "home": "1. FC Union Berlin",
    "away": "Hamburg SV",
    "status": "live",
-   "homeScore": 0,
+   "homeScore": 1,
    "awayScore": 1,
-   "minute": 20,
+   "minute": 25,
    "period": 1
   },
   {
@@ -657,7 +654,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 20,
+   "minute": 25,
    "period": 1
   },
   {
@@ -669,7 +666,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 19,
+   "minute": 24,
    "period": 1
   },
   {
@@ -681,7 +678,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 1,
-   "minute": 20,
+   "minute": 25,
    "period": 1
   },
   {
@@ -693,7 +690,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 1,
-   "minute": 20,
+   "minute": 25,
    "period": 1
   },
   {
