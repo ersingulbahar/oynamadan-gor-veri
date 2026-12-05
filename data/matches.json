@@ -599,9 +599,8 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 45,
-   "period": 1,
-   "paused": true
+   "minute": 49,
+   "period": 2
   },
   {
    "id": "401882780",
@@ -611,8 +610,8 @@
    "away": "Deportivo",
    "status": "live",
    "homeScore": 1,
-   "awayScore": 0,
-   "minute": 35,
+   "awayScore": 1,
+   "minute": 40,
    "period": 1
   },
   {
@@ -624,7 +623,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 1,
-   "minute": 35,
+   "minute": 40,
    "period": 1
   },
   {
