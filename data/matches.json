@@ -727,9 +727,9 @@
    "home": "Istanbul Basaksehir",
    "away": "Fenerbahce",
    "status": "live",
-   "homeScore": 1,
+   "homeScore": 2,
    "awayScore": 1,
-   "minute": 58,
+   "minute": 63,
    "period": 2
   },
   {
@@ -741,7 +741,7 @@
    "status": "live",
    "homeScore": 3,
    "awayScore": 0,
-   "minute": 43,
+   "minute": 45,
    "period": 1
   },
   {
@@ -753,7 +753,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 1,
-   "minute": 19,
+   "minute": 24,
    "period": 1
   },
   {
