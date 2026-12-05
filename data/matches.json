@@ -719,7 +719,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 1,
-   "minute": 87,
+   "minute": 90,
    "period": 2
   },
   {
@@ -744,7 +744,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 0,
-   "minute": 24,
+   "minute": 28,
    "period": 1
   },
   {
@@ -753,7 +753,11 @@
    "kickoff": "2026-12-05T17:00Z",
    "home": "Frosinone",
    "away": "Internazionale",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 1,
+   "awayScore": 0,
+   "minute": 3,
+   "period": 1
   },
   {
    "id": "401878747",
