@@ -736,11 +736,9 @@
    "kickoff": "2026-12-05T16:35Z",
    "home": "Manchester United",
    "away": "Coventry City",
-   "status": "live",
+   "status": "finished",
    "homeScore": 3,
-   "awayScore": 1,
-   "minute": 90,
-   "period": 2
+   "awayScore": 1
   },
   {
    "id": "401875023",
@@ -750,8 +748,8 @@
    "away": "Internazionale",
    "status": "live",
    "homeScore": 4,
-   "awayScore": 1,
-   "minute": 70,
+   "awayScore": 2,
+   "minute": 75,
    "period": 2
   },
   {
@@ -763,9 +761,8 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 45,
-   "period": 1,
-   "paused": true
+   "minute": 48,
+   "period": 2
   },
   {
    "id": "401882777",
@@ -776,9 +773,8 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 45,
-   "period": 1,
-   "paused": true
+   "minute": 49,
+   "period": 2
   },
   {
    "id": "401884714",
