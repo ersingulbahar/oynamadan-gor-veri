@@ -599,7 +599,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 70,
+   "minute": 74,
    "period": 2
   },
   {
@@ -610,10 +610,9 @@
    "away": "Deportivo",
    "status": "live",
    "homeScore": 1,
-   "awayScore": 1,
-   "minute": 45,
-   "period": 1,
-   "paused": true
+   "awayScore": 2,
+   "minute": 48,
+   "period": 2
   },
   {
    "id": "401888365",
@@ -624,9 +623,8 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 1,
-   "minute": 45,
-   "period": 1,
-   "paused": true
+   "minute": 47,
+   "period": 2
   },
   {
    "id": "401874975",
@@ -634,7 +632,11 @@
    "kickoff": "2026-12-05T14:00Z",
    "home": "Monza",
    "away": "Como",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 1,
+   "period": 1
   },
   {
    "id": "401884712",
