@@ -636,11 +636,9 @@
    "kickoff": "2026-12-05T14:30Z",
    "home": "1. FC Union Berlin",
    "away": "Hamburg SV",
-   "status": "live",
+   "status": "finished",
    "homeScore": 1,
-   "awayScore": 2,
-   "minute": 90,
-   "period": 2
+   "awayScore": 2
   },
   {
    "id": "401884713",
@@ -658,11 +656,9 @@
    "kickoff": "2026-12-05T14:30Z",
    "home": "SC Freiburg",
    "away": "TSG Hoffenheim",
-   "status": "live",
+   "status": "finished",
    "homeScore": 1,
-   "awayScore": 1,
-   "minute": 90,
-   "period": 2
+   "awayScore": 1
   },
   {
    "id": "401884716",
@@ -692,8 +688,8 @@
    "away": "Ipswich Town",
    "status": "live",
    "homeScore": 1,
-   "awayScore": 0,
-   "minute": 67,
+   "awayScore": 1,
+   "minute": 72,
    "period": 2
   },
   {
@@ -705,7 +701,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 3,
-   "minute": 67,
+   "minute": 72,
    "period": 2
   },
   {
@@ -716,8 +712,8 @@
    "away": "Hull City",
    "status": "live",
    "homeScore": 0,
-   "awayScore": 1,
-   "minute": 66,
+   "awayScore": 2,
+   "minute": 72,
    "period": 2
   },
   {
@@ -729,7 +725,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 51,
+   "minute": 56,
    "period": 2
   },
   {
@@ -741,7 +737,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 25,
+   "minute": 30,
    "period": 1
   },
   {
