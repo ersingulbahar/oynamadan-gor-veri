@@ -788,8 +788,8 @@
    "away": "Lecce",
    "status": "live",
    "homeScore": 0,
-   "awayScore": 0,
-   "minute": 9,
+   "awayScore": 1,
+   "minute": 15,
    "period": 1
   },
   {
@@ -798,7 +798,11 @@
    "kickoff": "2026-12-05T20:00Z",
    "home": "Brentford",
    "away": "Manchester City",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 1,
+   "period": 1
   },
   {
    "id": "401882783",
