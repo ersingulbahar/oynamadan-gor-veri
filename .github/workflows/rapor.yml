@@ -2,14 +2,11 @@ name: Günlük rapor
 
 # Son 24 saatin veri raporu: maçlar ve oranlar güncellendi mi, sonuçlar kaç kez geldi, işler kaç kez çalıştı.
 # Rapor "rapor" etiketli bir kayıt (issue) olarak açılır ve hemen kapatılır; depo sahibi bildirimini alır.
-# Aynı gün ikinci kez çalışırsa (zamanlama + dış zamanlayıcı) yeni kayıt açmaz.
+# Günde tam bir rapor: o günün tarihini taşıyan bir kayıt varsa yenisi açılmaz.
 on:
   schedule:
     - cron: "15 6 * * *" # yedek: GitHub bunu saatlerce geciktirebilir
   workflow_dispatch: # asıl tetikleyici: veri.yml 09:15 TSİ'den sonra bugünün raporu yoksa başlatır
-  push:
-    branches: [main]
-    paths: [".github/workflows/rapor.yml"] # iş akışı değişince bir kez dener
 
 permissions:
   contents: read
@@ -36,9 +33,7 @@ jobs:
         run: |
           baslik="Günlük rapor $(TZ=Europe/Istanbul date +%d.%m.%Y)"
           gh label create rapor --description "Günlük veri raporu" --color 0e8a16 2>/dev/null || true
-          # İş akışı değişince yapılan deneme her zaman kayıt açar.
-          if [ "${{ github.event_name }}" = "push" ]; then baslik="$baslik (deneme $(TZ=Europe/Istanbul date +%H:%M))"; fi
-          if gh issue list --state all --label rapor --limit 10 --json title --jq '.[].title' | grep -Fxq "$baslik"; then
+          if gh issue list --state all --label rapor --limit 10 --json title --jq '.[].title' | grep -Fq "$baslik"; then
             echo "Bugünün raporu zaten var; yeni kayıt açılmadı."
             exit 0
           fi

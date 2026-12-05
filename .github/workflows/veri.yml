@@ -80,5 +80,5 @@ jobs:
           saat=$((10#$(date -u +%H%M)))
           if [ "$saat" -lt 615 ] || [ "$saat" -ge 900 ]; then exit 0; fi
           baslik="Günlük rapor $(TZ=Europe/Istanbul date +%d.%m.%Y)"
-          if gh issue list --state all --label rapor --limit 10 --json title --jq '.[].title' | grep -Fxq "$baslik"; then exit 0; fi
+          if gh issue list --state all --label rapor --limit 10 --json title --jq '.[].title' | grep -Fq "$baslik"; then exit 0; fi
           gh workflow run rapor.yml
