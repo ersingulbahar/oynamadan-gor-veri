@@ -586,7 +586,11 @@
    "kickoff": "2026-12-05T10:30Z",
    "home": "Konyaspor",
    "away": "Gaziantep FK",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 5,
+   "period": 1
   },
   {
    "id": "401879213",
