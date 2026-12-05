@@ -789,7 +789,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 1,
-   "minute": 78,
+   "minute": 83,
    "period": 2
   },
   {
@@ -801,7 +801,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 1,
-   "minute": 62,
+   "minute": 67,
    "period": 2
   },
   {
@@ -811,9 +811,9 @@
    "home": "Barcelona",
    "away": "Celta Vigo",
    "status": "live",
-   "homeScore": 1,
+   "homeScore": 2,
    "awayScore": 0,
-   "minute": 54,
+   "minute": 58,
    "period": 2
   },
   {
