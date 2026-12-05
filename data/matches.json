@@ -639,7 +639,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 1,
-   "minute": 69,
+   "minute": 74,
    "period": 2
   },
   {
@@ -649,9 +649,9 @@
    "home": "FC Augsburg",
    "away": "FC Cologne",
    "status": "live",
-   "homeScore": 0,
+   "homeScore": 1,
    "awayScore": 0,
-   "minute": 72,
+   "minute": 77,
    "period": 2
   },
   {
@@ -663,7 +663,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 1,
-   "minute": 71,
+   "minute": 76,
    "period": 2
   },
   {
@@ -675,7 +675,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 1,
-   "minute": 73,
+   "minute": 77,
    "period": 2
   },
   {
@@ -687,7 +687,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 1,
-   "minute": 72,
+   "minute": 76,
    "period": 2
   },
   {
@@ -699,9 +699,8 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 45,
-   "period": 1,
-   "paused": true
+   "minute": 46,
+   "period": 2
   },
   {
    "id": "401879215",
@@ -712,9 +711,8 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 3,
-   "minute": 45,
-   "period": 1,
-   "paused": true
+   "minute": 46,
+   "period": 2
   },
   {
    "id": "401879216",
@@ -725,9 +723,8 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 1,
-   "minute": 45,
-   "period": 1,
-   "paused": true
+   "minute": 47,
+   "period": 2
   },
   {
    "id": "401882779",
@@ -739,7 +736,8 @@
    "homeScore": 1,
    "awayScore": 0,
    "minute": 45,
-   "period": 1
+   "period": 1,
+   "paused": true
   },
   {
    "id": "401888234",
@@ -747,7 +745,11 @@
    "kickoff": "2026-12-05T16:00Z",
    "home": "Istanbul Basaksehir",
    "away": "Fenerbahce",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 6,
+   "period": 1
   },
   {
    "id": "401879210",
@@ -755,10 +757,7 @@
    "kickoff": "2026-12-05T16:35Z",
    "home": "Manchester United",
    "away": "Coventry City",
-   "status": "live",
-   "homeScore": 0,
-   "awayScore": 0,
-   "period": 0
+   "status": "scheduled"
   },
   {
    "id": "401875023",
