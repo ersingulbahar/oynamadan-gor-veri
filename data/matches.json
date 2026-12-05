@@ -626,11 +626,9 @@
    "kickoff": "2026-12-05T14:00Z",
    "home": "Monza",
    "away": "Como",
-   "status": "live",
+   "status": "finished",
    "homeScore": 2,
-   "awayScore": 0,
-   "minute": 90,
-   "period": 2
+   "awayScore": 0
   },
   {
    "id": "401884712",
@@ -641,7 +639,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 1,
-   "minute": 64,
+   "minute": 69,
    "period": 2
   },
   {
@@ -653,7 +651,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 67,
+   "minute": 72,
    "period": 2
   },
   {
@@ -665,7 +663,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 1,
-   "minute": 66,
+   "minute": 71,
    "period": 2
   },
   {
@@ -677,7 +675,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 1,
-   "minute": 67,
+   "minute": 73,
    "period": 2
   },
   {
@@ -689,19 +687,8 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 1,
-   "minute": 66,
+   "minute": 72,
    "period": 2
-  },
-  {
-   "id": "401879210",
-   "league": "eng.1",
-   "kickoff": "2026-12-05T15:00Z",
-   "home": "Manchester United",
-   "away": "Coventry City",
-   "status": "live",
-   "homeScore": 0,
-   "awayScore": 0,
-   "period": 0
   },
   {
    "id": "401879211",
@@ -751,7 +738,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 40,
+   "minute": 45,
    "period": 1
   },
   {
@@ -761,6 +748,17 @@
    "home": "Istanbul Basaksehir",
    "away": "Fenerbahce",
    "status": "scheduled"
+  },
+  {
+   "id": "401879210",
+   "league": "eng.1",
+   "kickoff": "2026-12-05T16:35Z",
+   "home": "Manchester United",
+   "away": "Coventry City",
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "period": 0
   },
   {
    "id": "401875023",
