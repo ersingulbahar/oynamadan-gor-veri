@@ -729,7 +729,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 1,
-   "minute": 68,
+   "minute": 73,
    "period": 2
   },
   {
@@ -752,9 +752,9 @@
    "home": "Frosinone",
    "away": "Internazionale",
    "status": "live",
-   "homeScore": 2,
+   "homeScore": 3,
    "awayScore": 1,
-   "minute": 29,
+   "minute": 34,
    "period": 1
   },
   {
@@ -766,7 +766,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 1,
+   "minute": 5,
    "period": 1
   },
   {
@@ -775,7 +775,11 @@
    "kickoff": "2026-12-05T17:30Z",
    "home": "Villarreal",
    "away": "Real Sociedad",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 5,
+   "period": 1
   },
   {
    "id": "401884714",
@@ -783,7 +787,11 @@
    "kickoff": "2026-12-05T17:30Z",
    "home": "Eintracht Frankfurt",
    "away": "Werder Bremen",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 5,
+   "period": 1
   },
   {
    "id": "401874788",
