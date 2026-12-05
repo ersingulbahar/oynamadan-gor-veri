@@ -726,11 +726,9 @@
    "kickoff": "2026-12-05T16:00Z",
    "home": "Istanbul Basaksehir",
    "away": "Fenerbahce",
-   "status": "live",
+   "status": "finished",
    "homeScore": 2,
-   "awayScore": 2,
-   "minute": 90,
-   "period": 2
+   "awayScore": 2
   },
   {
    "id": "401879210",
@@ -741,7 +739,7 @@
    "status": "live",
    "homeScore": 3,
    "awayScore": 1,
-   "minute": 58,
+   "minute": 64,
    "period": 2
   },
   {
@@ -766,7 +764,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 25,
+   "minute": 31,
    "period": 1
   },
   {
@@ -778,7 +776,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 25,
+   "minute": 30,
    "period": 1
   },
   {
@@ -788,9 +786,9 @@
    "home": "Eintracht Frankfurt",
    "away": "Werder Bremen",
    "status": "live",
-   "homeScore": 0,
+   "homeScore": 1,
    "awayScore": 1,
-   "minute": 25,
+   "minute": 31,
    "period": 1
   },
   {
