@@ -759,7 +759,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 88,
+   "minute": 90,
    "period": 2
   },
   {
@@ -769,9 +769,9 @@
    "home": "Villarreal",
    "away": "Real Sociedad",
    "status": "live",
-   "homeScore": 2,
+   "homeScore": 3,
    "awayScore": 1,
-   "minute": 89,
+   "minute": 90,
    "period": 2
   },
   {
@@ -783,7 +783,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 1,
-   "minute": 84,
+   "minute": 89,
    "period": 2
   },
   {
