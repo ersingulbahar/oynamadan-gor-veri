@@ -639,7 +639,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 1,
-   "minute": 84,
+   "minute": 89,
    "period": 2
   },
   {
@@ -651,7 +651,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 87,
+   "minute": 90,
    "period": 2
   },
   {
@@ -663,7 +663,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 1,
-   "minute": 86,
+   "minute": 90,
    "period": 2
   },
   {
@@ -673,9 +673,9 @@
    "home": "Bayer Leverkusen",
    "away": "Borussia Mönchengladbach",
    "status": "live",
-   "homeScore": 1,
+   "homeScore": 2,
    "awayScore": 1,
-   "minute": 88,
+   "minute": 90,
    "period": 2
   },
   {
@@ -687,7 +687,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 3,
-   "minute": 86,
+   "minute": 90,
    "period": 2
   },
   {
@@ -699,7 +699,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 56,
+   "minute": 62,
    "period": 2
   },
   {
@@ -711,7 +711,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 3,
-   "minute": 57,
+   "minute": 61,
    "period": 2
   },
   {
@@ -723,7 +723,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 1,
-   "minute": 57,
+   "minute": 62,
    "period": 2
   },
   {
@@ -735,9 +735,8 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 45,
-   "period": 1,
-   "paused": true
+   "minute": 47,
+   "period": 2
   },
   {
    "id": "401888234",
@@ -748,7 +747,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 16,
+   "minute": 20,
    "period": 1
   },
   {
