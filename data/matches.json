@@ -806,11 +806,9 @@
    "kickoff": "2026-12-05T20:00Z",
    "home": "Barcelona",
    "away": "Celta Vigo",
-   "status": "live",
+   "status": "finished",
    "homeScore": 4,
-   "awayScore": 1,
-   "minute": 90,
-   "period": 2
+   "awayScore": 1
   },
   {
    "id": "401888229",
