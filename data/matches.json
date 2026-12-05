@@ -609,7 +609,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 2,
-   "minute": 73,
+   "minute": 78,
    "period": 2
   },
   {
@@ -621,7 +621,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 1,
-   "minute": 72,
+   "minute": 77,
    "period": 2
   },
   {
@@ -631,9 +631,9 @@
    "home": "Monza",
    "away": "Como",
    "status": "live",
-   "homeScore": 0,
+   "homeScore": 1,
    "awayScore": 0,
-   "minute": 27,
+   "minute": 31,
    "period": 1
   },
   {
@@ -642,7 +642,11 @@
    "kickoff": "2026-12-05T14:30Z",
    "home": "1. FC Union Berlin",
    "away": "Hamburg SV",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 6,
+   "period": 1
   },
   {
    "id": "401884713",
@@ -650,7 +654,11 @@
    "kickoff": "2026-12-05T14:30Z",
    "home": "FC Augsburg",
    "away": "FC Cologne",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 5,
+   "period": 1
   },
   {
    "id": "401884715",
@@ -658,7 +666,11 @@
    "kickoff": "2026-12-05T14:30Z",
    "home": "SC Freiburg",
    "away": "TSG Hoffenheim",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 4,
+   "period": 1
   },
   {
    "id": "401884716",
@@ -666,7 +678,11 @@
    "kickoff": "2026-12-05T14:30Z",
    "home": "Bayer Leverkusen",
    "away": "Borussia Mönchengladbach",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 1,
+   "minute": 5,
+   "period": 1
   },
   {
    "id": "401884717",
@@ -674,7 +690,11 @@
    "kickoff": "2026-12-05T14:30Z",
    "home": "RB Leipzig",
    "away": "Mainz",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 1,
+   "minute": 5,
+   "period": 1
   },
   {
    "id": "401879210",
