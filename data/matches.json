@@ -629,7 +629,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 0,
-   "minute": 73,
+   "minute": 78,
    "period": 2
   },
   {
@@ -641,9 +641,8 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 1,
-   "minute": 45,
-   "period": 1,
-   "paused": true
+   "minute": 49,
+   "period": 2
   },
   {
    "id": "401884713",
@@ -654,7 +653,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 47,
+   "minute": 52,
    "period": 2
   },
   {
@@ -666,9 +665,8 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 1,
-   "minute": 45,
-   "period": 1,
-   "paused": true
+   "minute": 51,
+   "period": 2
   },
   {
    "id": "401884716",
@@ -679,7 +677,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 1,
-   "minute": 47,
+   "minute": 52,
    "period": 2
   },
   {
@@ -691,7 +689,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 1,
-   "minute": 46,
+   "minute": 51,
    "period": 2
   },
   {
@@ -714,7 +712,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 35,
+   "minute": 40,
    "period": 1
   },
   {
@@ -725,8 +723,8 @@
    "away": "Crystal Palace",
    "status": "live",
    "homeScore": 0,
-   "awayScore": 1,
-   "minute": 35,
+   "awayScore": 2,
+   "minute": 40,
    "period": 1
   },
   {
@@ -738,7 +736,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 1,
-   "minute": 35,
+   "minute": 40,
    "period": 1
   },
   {
@@ -748,9 +746,9 @@
    "home": "Rayo Vallecano",
    "away": "Levante",
    "status": "live",
-   "homeScore": 0,
+   "homeScore": 1,
    "awayScore": 0,
-   "minute": 20,
+   "minute": 25,
    "period": 1
   },
   {
