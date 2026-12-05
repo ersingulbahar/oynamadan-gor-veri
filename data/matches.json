@@ -597,9 +597,9 @@
    "home": "Chelsea",
    "away": "Liverpool",
    "status": "live",
-   "homeScore": 2,
+   "homeScore": 3,
    "awayScore": 0,
-   "minute": 85,
+   "minute": 89,
    "period": 2
   },
   {
@@ -611,7 +611,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 2,
-   "minute": 59,
+   "minute": 63,
    "period": 2
   },
   {
@@ -623,7 +623,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 1,
-   "minute": 58,
+   "minute": 62,
    "period": 2
   },
   {
@@ -635,7 +635,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 12,
+   "minute": 17,
    "period": 1
   },
   {
