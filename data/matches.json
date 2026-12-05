@@ -728,8 +728,8 @@
    "away": "Fenerbahce",
    "status": "live",
    "homeScore": 1,
-   "awayScore": 0,
-   "minute": 53,
+   "awayScore": 1,
+   "minute": 58,
    "period": 2
   },
   {
@@ -741,7 +741,7 @@
    "status": "live",
    "homeScore": 3,
    "awayScore": 0,
-   "minute": 38,
+   "minute": 43,
    "period": 1
   },
   {
@@ -753,7 +753,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 1,
-   "minute": 13,
+   "minute": 19,
    "period": 1
   },
   {
