@@ -786,11 +786,9 @@
    "kickoff": "2026-12-05T19:45Z",
    "home": "Napoli",
    "away": "Lecce",
-   "status": "live",
+   "status": "finished",
    "homeScore": 0,
-   "awayScore": 1,
-   "minute": 90,
-   "period": 2
+   "awayScore": 1
   },
   {
    "id": "401879214",
@@ -801,7 +799,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 1,
-   "minute": 77,
+   "minute": 82,
    "period": 2
   },
   {
@@ -813,7 +811,7 @@
    "status": "live",
    "homeScore": 3,
    "awayScore": 0,
-   "minute": 69,
+   "minute": 74,
    "period": 2
   },
   {
