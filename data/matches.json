@@ -731,9 +731,8 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 45,
-   "period": 1,
-   "paused": true
+   "minute": 48,
+   "period": 2
   },
   {
    "id": "401879210",
@@ -742,9 +741,9 @@
    "home": "Manchester United",
    "away": "Coventry City",
    "status": "live",
-   "homeScore": 2,
+   "homeScore": 3,
    "awayScore": 0,
-   "minute": 28,
+   "minute": 33,
    "period": 1
   },
   {
@@ -756,7 +755,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 3,
+   "minute": 8,
    "period": 1
   },
   {
