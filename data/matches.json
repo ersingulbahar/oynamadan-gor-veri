@@ -609,7 +609,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 2,
-   "minute": 88,
+   "minute": 90,
    "period": 2
   },
   {
@@ -621,7 +621,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 1,
-   "minute": 87,
+   "minute": 90,
    "period": 2
   },
   {
@@ -633,7 +633,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 41,
+   "minute": 45,
    "period": 1
   },
   {
@@ -644,8 +644,8 @@
    "away": "Hamburg SV",
    "status": "live",
    "homeScore": 0,
-   "awayScore": 0,
-   "minute": 16,
+   "awayScore": 1,
+   "minute": 20,
    "period": 1
   },
   {
@@ -657,7 +657,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 16,
+   "minute": 20,
    "period": 1
   },
   {
@@ -669,7 +669,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 14,
+   "minute": 19,
    "period": 1
   },
   {
@@ -681,7 +681,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 1,
-   "minute": 16,
+   "minute": 20,
    "period": 1
   },
   {
@@ -693,7 +693,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 1,
-   "minute": 16,
+   "minute": 20,
    "period": 1
   },
   {
