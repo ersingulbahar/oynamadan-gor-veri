@@ -5,8 +5,8 @@ name: Günlük rapor
 # Aynı gün ikinci kez çalışırsa (zamanlama + dış zamanlayıcı) yeni kayıt açmaz.
 on:
   schedule:
-    - cron: "15 6 * * *" # her gün 06:15 UTC (TSİ 09:15)
-  workflow_dispatch: # dış zamanlayıcı (cron-job.org) ya da elle
+    - cron: "15 6 * * *" # yedek: GitHub bunu saatlerce geciktirebilir
+  workflow_dispatch: # asıl tetikleyici: veri.yml 09:15 TSİ'den sonra bugünün raporu yoksa başlatır
   push:
     branches: [main]
     paths: [".github/workflows/rapor.yml"] # iş akışı değişince bir kez dener

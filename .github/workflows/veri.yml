@@ -20,6 +20,7 @@ permissions:
   contents: write
   issues: write   # sorun olunca bildirim kaydı açmak için
   id-token: write # Google'a anahtarsız kimlik için
+  actions: write  # günlük rapor işini başlatmak için
 
 concurrency:
   group: data
@@ -67,3 +68,17 @@ jobs:
           NOTIFY_EVERY_HOURS: "6"
           STEP_OUTCOMES: "ESPN sonuçları=${{ steps.espn.outcome }},Firestore yayını=${{ steps.publish.outcome }},Verinin kaydı=${{ steps.commit.outcome }}"
         run: python3 scripts/check_health.py
+      # GitHub'ın kendi zamanlaması saatlerce gecikebildiği için günlük raporu bu iş başlatır (bu işi dış
+      # zamanlayıcı 10 dakikada bir tetikler). 09:15-12:00 TSİ arasında, bugünün raporu yoksa bir kez.
+      - name: Günlük raporu başlat
+        if: always()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          saat=$((10#$(date -u +%H%M)))
+          if [ "$saat" -lt 615 ] || [ "$saat" -ge 900 ]; then exit 0; fi
+          baslik="Günlük rapor $(TZ=Europe/Istanbul date +%d.%m.%Y)"
+          if gh issue list --state all --label rapor --limit 10 --json title --jq '.[].title' | grep -Fxq "$baslik"; then exit 0; fi
+          gh workflow run rapor.yml
