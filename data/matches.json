@@ -729,7 +729,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 1,
-   "minute": 63,
+   "minute": 68,
    "period": 2
   },
   {
@@ -742,7 +742,8 @@
    "homeScore": 3,
    "awayScore": 0,
    "minute": 45,
-   "period": 1
+   "period": 1,
+   "paused": true
   },
   {
    "id": "401875023",
@@ -751,9 +752,9 @@
    "home": "Frosinone",
    "away": "Internazionale",
    "status": "live",
-   "homeScore": 1,
+   "homeScore": 2,
    "awayScore": 1,
-   "minute": 24,
+   "minute": 29,
    "period": 1
   },
   {
@@ -762,7 +763,11 @@
    "kickoff": "2026-12-05T17:30Z",
    "home": "Nottingham Forest",
    "away": "Brighton & Hove Albion",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 1,
+   "period": 1
   },
   {
    "id": "401882777",
