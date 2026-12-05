@@ -729,7 +729,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 2,
-   "minute": 88,
+   "minute": 90,
    "period": 2
   },
   {
@@ -740,8 +740,8 @@
    "away": "Coventry City",
    "status": "live",
    "homeScore": 3,
-   "awayScore": 0,
-   "minute": 53,
+   "awayScore": 1,
+   "minute": 58,
    "period": 2
   },
   {
@@ -766,7 +766,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 20,
+   "minute": 25,
    "period": 1
   },
   {
@@ -778,7 +778,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 20,
+   "minute": 25,
    "period": 1
   },
   {
@@ -789,8 +789,8 @@
    "away": "Werder Bremen",
    "status": "live",
    "homeScore": 0,
-   "awayScore": 0,
-   "minute": 20,
+   "awayScore": 1,
+   "minute": 25,
    "period": 1
   },
   {
