@@ -748,7 +748,7 @@
    "away": "Internazionale",
    "status": "live",
    "homeScore": 4,
-   "awayScore": 2,
+   "awayScore": 3,
    "minute": 90,
    "period": 2
   },
@@ -761,7 +761,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 62,
+   "minute": 64,
    "period": 2
   },
   {
@@ -773,7 +773,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 64,
+   "minute": 65,
    "period": 2
   },
   {
@@ -785,7 +785,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 1,
-   "minute": 60,
+   "minute": 61,
    "period": 2
   },
   {
