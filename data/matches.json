@@ -609,7 +609,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 2,
-   "minute": 78,
+   "minute": 83,
    "period": 2
   },
   {
@@ -621,7 +621,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 1,
-   "minute": 77,
+   "minute": 82,
    "period": 2
   },
   {
@@ -633,7 +633,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 31,
+   "minute": 36,
    "period": 1
   },
   {
@@ -645,7 +645,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 6,
+   "minute": 11,
    "period": 1
   },
   {
@@ -657,7 +657,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 5,
+   "minute": 11,
    "period": 1
   },
   {
@@ -669,7 +669,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 4,
+   "minute": 9,
    "period": 1
   },
   {
@@ -681,7 +681,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 1,
-   "minute": 5,
+   "minute": 10,
    "period": 1
   },
   {
@@ -691,9 +691,9 @@
    "home": "RB Leipzig",
    "away": "Mainz",
    "status": "live",
-   "homeScore": 0,
+   "homeScore": 1,
    "awayScore": 1,
-   "minute": 5,
+   "minute": 11,
    "period": 1
   },
   {
