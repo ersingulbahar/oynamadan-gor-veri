@@ -687,9 +687,9 @@
    "home": "Leeds United",
    "away": "Ipswich Town",
    "status": "live",
-   "homeScore": 1,
+   "homeScore": 2,
    "awayScore": 1,
-   "minute": 87,
+   "minute": 90,
    "period": 2
   },
   {
@@ -701,7 +701,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 3,
-   "minute": 87,
+   "minute": 90,
    "period": 2
   },
   {
@@ -713,7 +713,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 2,
-   "minute": 87,
+   "minute": 90,
    "period": 2
   },
   {
@@ -725,7 +725,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 0,
-   "minute": 72,
+   "minute": 77,
    "period": 2
   },
   {
@@ -738,7 +738,8 @@
    "homeScore": 1,
    "awayScore": 0,
    "minute": 45,
-   "period": 1
+   "period": 1,
+   "paused": true
   },
   {
    "id": "401879210",
@@ -747,9 +748,9 @@
    "home": "Manchester United",
    "away": "Coventry City",
    "status": "live",
-   "homeScore": 0,
+   "homeScore": 2,
    "awayScore": 0,
-   "minute": 8,
+   "minute": 13,
    "period": 1
   },
   {
