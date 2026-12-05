@@ -689,7 +689,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 1,
-   "minute": 82,
+   "minute": 87,
    "period": 2
   },
   {
@@ -699,9 +699,9 @@
    "home": "Aston Villa",
    "away": "Crystal Palace",
    "status": "live",
-   "homeScore": 1,
+   "homeScore": 2,
    "awayScore": 3,
-   "minute": 82,
+   "minute": 87,
    "period": 2
   },
   {
@@ -713,7 +713,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 2,
-   "minute": 82,
+   "minute": 87,
    "period": 2
   },
   {
@@ -725,7 +725,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 0,
-   "minute": 67,
+   "minute": 72,
    "period": 2
   },
   {
@@ -737,7 +737,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 40,
+   "minute": 45,
    "period": 1
   },
   {
@@ -749,7 +749,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 3,
+   "minute": 8,
    "period": 1
   },
   {
