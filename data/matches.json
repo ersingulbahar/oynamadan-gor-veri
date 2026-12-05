@@ -596,7 +596,11 @@
    "kickoff": "2026-12-05T12:30Z",
    "home": "Chelsea",
    "away": "Liverpool",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 5,
+   "period": 1
   },
   {
    "id": "401882780",
