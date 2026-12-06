@@ -819,7 +819,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 1,
-   "minute": 55,
+   "minute": 60,
    "period": 2
   },
   {
@@ -830,8 +830,8 @@
    "away": "Torino",
    "status": "live",
    "homeScore": 0,
-   "awayScore": 0,
-   "minute": 14,
+   "awayScore": 1,
+   "minute": 19,
    "period": 1
   },
   {
