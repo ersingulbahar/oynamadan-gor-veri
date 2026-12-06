@@ -970,7 +970,8 @@
    "homeScore": 0,
    "awayScore": 0,
    "minute": 45,
-   "period": 1
+   "period": 1,
+   "paused": true
   },
   {
    "id": "401882784",
@@ -979,9 +980,9 @@
    "home": "Atlético Madrid",
    "away": "Real Betis",
    "status": "live",
-   "homeScore": 1,
+   "homeScore": 2,
    "awayScore": 0,
-   "minute": 28,
+   "minute": 33,
    "period": 1
   },
   {
