@@ -839,7 +839,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 0,
-   "minute": 53,
+   "minute": 58,
    "period": 2
   },
   {
@@ -850,8 +850,8 @@
    "away": "Samsunspor",
    "status": "live",
    "homeScore": 1,
-   "awayScore": 0,
-   "minute": 51,
+   "awayScore": 1,
+   "minute": 56,
    "period": 2
   },
   {
@@ -863,7 +863,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 54,
+   "minute": 59,
    "period": 2
   },
   {
@@ -875,7 +875,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 9,
+   "minute": 14,
    "period": 1
   },
   {
@@ -887,7 +887,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 10,
+   "minute": 15,
    "period": 1
   },
   {
@@ -899,7 +899,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 10,
+   "minute": 15,
    "period": 1
   },
   {
