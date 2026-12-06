@@ -976,11 +976,9 @@
    "kickoff": "2026-12-06T20:00Z",
    "home": "Atlético Madrid",
    "away": "Real Betis",
-   "status": "live",
+   "status": "finished",
    "homeScore": 5,
-   "awayScore": 5,
-   "minute": 90,
-   "period": 2
+   "awayScore": 6
   },
   {
    "id": "401888235",
