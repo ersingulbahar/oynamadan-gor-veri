@@ -919,7 +919,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 0,
-   "minute": 77,
+   "minute": 82,
    "period": 2
   },
   {
@@ -931,7 +931,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 48,
+   "minute": 53,
    "period": 2
   },
   {
@@ -943,9 +943,8 @@
    "status": "live",
    "homeScore": 3,
    "awayScore": 0,
-   "minute": 45,
-   "period": 1,
-   "paused": true
+   "minute": 49,
+   "period": 2
   },
   {
    "id": "401875006",
@@ -956,7 +955,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 34,
+   "minute": 39,
    "period": 1
   },
   {
@@ -968,7 +967,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 3,
+   "minute": 8,
    "period": 1
   },
   {
