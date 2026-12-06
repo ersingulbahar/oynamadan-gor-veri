@@ -909,7 +909,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 1,
-   "minute": 83,
+   "minute": 88,
    "period": 2
   },
   {
@@ -921,9 +921,8 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 0,
-   "minute": 45,
-   "period": 1,
-   "paused": true
+   "minute": 47,
+   "period": 2
   },
   {
    "id": "401879209",
@@ -934,7 +933,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 30,
+   "minute": 34,
    "period": 1
   },
   {
@@ -946,7 +945,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 0,
-   "minute": 30,
+   "minute": 35,
    "period": 1
   },
   {
@@ -955,7 +954,11 @@
    "kickoff": "2026-12-06T17:00Z",
    "home": "Juventus",
    "away": "Udinese",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 4,
+   "period": 1
   },
   {
    "id": "401882782",
