@@ -839,9 +839,8 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 45,
-   "period": 1,
-   "paused": true
+   "minute": 47,
+   "period": 2
   },
   {
    "id": "401888230",
@@ -852,9 +851,8 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 45,
-   "period": 1,
-   "paused": true
+   "minute": 46,
+   "period": 2
   },
   {
    "id": "401888233",
@@ -865,9 +863,8 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 45,
-   "period": 1,
-   "paused": true
+   "minute": 49,
+   "period": 2
   },
   {
    "id": "401875029",
@@ -875,7 +872,11 @@
    "kickoff": "2026-12-06T14:00Z",
    "home": "Lazio",
    "away": "Atalanta",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 4,
+   "period": 1
   },
   {
    "id": "401878748",
@@ -883,7 +884,11 @@
    "kickoff": "2026-12-06T14:00Z",
    "home": "Newcastle United",
    "away": "Sunderland",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 5,
+   "period": 1
   },
   {
    "id": "401879212",
@@ -891,7 +896,11 @@
    "kickoff": "2026-12-06T14:00Z",
    "home": "Everton",
    "away": "Fulham",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 5,
+   "period": 1
   },
   {
    "id": "401884711",
