@@ -829,7 +829,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 1,
-   "minute": 71,
+   "minute": 76,
    "period": 2
   },
   {
@@ -838,7 +838,11 @@
    "kickoff": "2026-12-06T13:00Z",
    "home": "Osasuna",
    "away": "Elche",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 4,
+   "period": 1
   },
   {
    "id": "401888230",
@@ -849,7 +853,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 1,
+   "minute": 5,
    "period": 1
   },
   {
@@ -861,7 +865,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 2,
+   "minute": 6,
    "period": 1
   },
   {
