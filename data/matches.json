@@ -836,11 +836,9 @@
    "kickoff": "2026-12-06T13:00Z",
    "home": "Osasuna",
    "away": "Elche",
-   "status": "live",
+   "status": "finished",
    "homeScore": 2,
-   "awayScore": 0,
-   "minute": 90,
-   "period": 2
+   "awayScore": 0
   },
   {
    "id": "401888230",
@@ -848,11 +846,9 @@
    "kickoff": "2026-12-06T13:00Z",
    "home": "Besiktas",
    "away": "Samsunspor",
-   "status": "live",
-   "homeScore": 5,
-   "awayScore": 2,
-   "minute": 90,
-   "period": 2
+   "status": "finished",
+   "homeScore": 6,
+   "awayScore": 2
   },
   {
    "id": "401888233",
@@ -860,11 +856,9 @@
    "kickoff": "2026-12-06T13:00Z",
    "home": "Genclerbirligi",
    "away": "Eyupspor",
-   "status": "live",
+   "status": "finished",
    "homeScore": 0,
-   "awayScore": 0,
-   "minute": 90,
-   "period": 2
+   "awayScore": 0
   },
   {
    "id": "401875029",
@@ -889,7 +883,8 @@
    "homeScore": 0,
    "awayScore": 1,
    "minute": 45,
-   "period": 1
+   "period": 1,
+   "paused": true
   },
   {
    "id": "401879212",
@@ -913,7 +908,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 1,
-   "minute": 20,
+   "minute": 25,
    "period": 1
   },
   {
