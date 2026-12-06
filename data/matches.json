@@ -906,11 +906,9 @@
    "kickoff": "2026-12-06T15:15Z",
    "home": "Athletic Club",
    "away": "Real Madrid",
-   "status": "live",
+   "status": "finished",
    "homeScore": 1,
-   "awayScore": 1,
-   "minute": 90,
-   "period": 2
+   "awayScore": 1
   },
   {
    "id": "401888366",
@@ -921,7 +919,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 0,
-   "minute": 52,
+   "minute": 57,
    "period": 2
   },
   {
@@ -933,7 +931,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 40,
+   "minute": 45,
    "period": 1
   },
   {
@@ -943,9 +941,9 @@
    "home": "SV Elversberg",
    "away": "VfB Stuttgart",
    "status": "live",
-   "homeScore": 2,
+   "homeScore": 3,
    "awayScore": 0,
-   "minute": 40,
+   "minute": 44,
    "period": 1
   },
   {
@@ -957,7 +955,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 9,
+   "minute": 14,
    "period": 1
   },
   {
