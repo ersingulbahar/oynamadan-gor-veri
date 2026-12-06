@@ -837,9 +837,9 @@
    "home": "Osasuna",
    "away": "Elche",
    "status": "live",
-   "homeScore": 1,
+   "homeScore": 2,
    "awayScore": 0,
-   "minute": 47,
+   "minute": 53,
    "period": 2
   },
   {
@@ -851,7 +851,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 46,
+   "minute": 51,
    "period": 2
   },
   {
@@ -863,7 +863,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 49,
+   "minute": 54,
    "period": 2
   },
   {
@@ -875,7 +875,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 4,
+   "minute": 9,
    "period": 1
   },
   {
@@ -887,7 +887,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 5,
+   "minute": 10,
    "period": 1
   },
   {
@@ -899,7 +899,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 5,
+   "minute": 10,
    "period": 1
   },
   {
