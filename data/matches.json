@@ -816,7 +816,11 @@
    "kickoff": "2026-12-06T10:30Z",
    "home": "Erzurum BB",
    "away": "Kocaelispor",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 4,
+   "period": 1
   },
   {
    "id": "401875017",
