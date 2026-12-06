@@ -839,7 +839,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 0,
-   "minute": 87,
+   "minute": 90,
    "period": 2
   },
   {
@@ -849,9 +849,9 @@
    "home": "Besiktas",
    "away": "Samsunspor",
    "status": "live",
-   "homeScore": 4,
+   "homeScore": 5,
    "awayScore": 2,
-   "minute": 86,
+   "minute": 90,
    "period": 2
   },
   {
@@ -863,7 +863,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 89,
+   "minute": 90,
    "period": 2
   },
   {
@@ -875,8 +875,9 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 2,
-   "minute": 44,
-   "period": 1
+   "minute": 45,
+   "period": 1,
+   "paused": true
   },
   {
    "id": "401878748",
@@ -886,7 +887,7 @@
    "away": "Sunderland",
    "status": "live",
    "homeScore": 0,
-   "awayScore": 0,
+   "awayScore": 1,
    "minute": 45,
    "period": 1
   },
@@ -900,7 +901,8 @@
    "homeScore": 1,
    "awayScore": 1,
    "minute": 45,
-   "period": 1
+   "period": 1,
+   "paused": true
   },
   {
    "id": "401884711",
@@ -910,8 +912,8 @@
    "away": "Borussia Dortmund",
    "status": "live",
    "homeScore": 0,
-   "awayScore": 0,
-   "minute": 16,
+   "awayScore": 1,
+   "minute": 20,
    "period": 1
   },
   {
