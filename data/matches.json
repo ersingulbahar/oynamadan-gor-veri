@@ -929,7 +929,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 1,
-   "minute": 83,
+   "minute": 88,
    "period": 2
   },
   {
@@ -939,9 +939,9 @@
    "home": "SV Elversberg",
    "away": "VfB Stuttgart",
    "status": "live",
-   "homeScore": 4,
+   "homeScore": 5,
    "awayScore": 2,
-   "minute": 79,
+   "minute": 84,
    "period": 2
   },
   {
@@ -953,7 +953,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 0,
-   "minute": 53,
+   "minute": 58,
    "period": 2
   },
   {
@@ -965,7 +965,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 38,
+   "minute": 43,
    "period": 1
   },
   {
