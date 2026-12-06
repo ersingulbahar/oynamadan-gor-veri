@@ -956,11 +956,9 @@
    "kickoff": "2026-12-06T17:30Z",
    "home": "Getafe",
    "away": "Valencia",
-   "status": "live",
+   "status": "finished",
    "homeScore": 0,
-   "awayScore": 3,
-   "minute": 90,
-   "period": 2
+   "awayScore": 3
   },
   {
    "id": "401874995",
