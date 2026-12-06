@@ -969,7 +969,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 63,
+   "minute": 67,
    "period": 2
   },
   {
@@ -980,10 +980,9 @@
    "away": "Real Betis",
    "status": "live",
    "homeScore": 2,
-   "awayScore": 1,
-   "minute": 45,
-   "period": 1,
-   "paused": true
+   "awayScore": 2,
+   "minute": 47,
+   "period": 2
   },
   {
    "id": "401888235",
