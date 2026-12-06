@@ -919,7 +919,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 0,
-   "minute": 72,
+   "minute": 77,
    "period": 2
   },
   {
@@ -931,9 +931,8 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 45,
-   "period": 1,
-   "paused": true
+   "minute": 48,
+   "period": 2
   },
   {
    "id": "401884710",
@@ -957,7 +956,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 30,
+   "minute": 34,
    "period": 1
   },
   {
@@ -966,7 +965,11 @@
    "kickoff": "2026-12-06T17:30Z",
    "home": "Getafe",
    "away": "Valencia",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 3,
+   "period": 1
   },
   {
    "id": "401874995",
