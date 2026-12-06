@@ -966,11 +966,9 @@
    "kickoff": "2026-12-06T19:45Z",
    "home": "AC Milan",
    "away": "Parma",
-   "status": "live",
+   "status": "finished",
    "homeScore": 1,
-   "awayScore": 0,
-   "minute": 90,
-   "period": 2
+   "awayScore": 0
   },
   {
    "id": "401882784",
@@ -981,7 +979,7 @@
    "status": "live",
    "homeScore": 4,
    "awayScore": 4,
-   "minute": 73,
+   "minute": 78,
    "period": 2
   },
   {
