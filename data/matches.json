@@ -899,7 +899,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 1,
-   "minute": 71,
+   "minute": 76,
    "period": 2
   },
   {
@@ -911,7 +911,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 44,
+   "minute": 45,
    "period": 1
   },
   {
@@ -920,7 +920,11 @@
    "kickoff": "2026-12-06T16:00Z",
    "home": "Trabzonspor",
    "away": "Çorum FK",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 4,
+   "period": 1
   },
   {
    "id": "401879209",
