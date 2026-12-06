@@ -839,7 +839,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 0,
-   "minute": 73,
+   "minute": 77,
    "period": 2
   },
   {
@@ -849,9 +849,9 @@
    "home": "Besiktas",
    "away": "Samsunspor",
    "status": "live",
-   "homeScore": 2,
+   "homeScore": 3,
    "awayScore": 1,
-   "minute": 71,
+   "minute": 76,
    "period": 2
   },
   {
@@ -863,7 +863,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 74,
+   "minute": 79,
    "period": 2
   },
   {
@@ -875,7 +875,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 2,
-   "minute": 29,
+   "minute": 34,
    "period": 1
   },
   {
@@ -887,7 +887,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 30,
+   "minute": 36,
    "period": 1
   },
   {
@@ -899,7 +899,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 1,
-   "minute": 30,
+   "minute": 35,
    "period": 1
   },
   {
@@ -908,7 +908,11 @@
    "kickoff": "2026-12-06T14:30Z",
    "home": "Schalke 04",
    "away": "Borussia Dortmund",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 6,
+   "period": 1
   },
   {
    "id": "401882785",
