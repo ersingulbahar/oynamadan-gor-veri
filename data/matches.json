@@ -829,7 +829,11 @@
    "kickoff": "2026-12-06T11:30Z",
    "home": "Genoa",
    "away": "Torino",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 4,
+   "period": 1
   },
   {
    "id": "401882781",
