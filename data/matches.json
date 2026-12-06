@@ -928,8 +928,8 @@
    "away": "Arsenal",
    "status": "live",
    "homeScore": 1,
-   "awayScore": 0,
-   "minute": 73,
+   "awayScore": 1,
+   "minute": 77,
    "period": 2
   },
   {
@@ -939,9 +939,9 @@
    "home": "SV Elversberg",
    "away": "VfB Stuttgart",
    "status": "live",
-   "homeScore": 3,
+   "homeScore": 4,
    "awayScore": 0,
-   "minute": 69,
+   "minute": 74,
    "period": 2
   },
   {
@@ -953,9 +953,8 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 45,
-   "period": 1,
-   "paused": true
+   "minute": 48,
+   "period": 2
   },
   {
    "id": "401882782",
@@ -966,7 +965,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 28,
+   "minute": 33,
    "period": 1
   },
   {
