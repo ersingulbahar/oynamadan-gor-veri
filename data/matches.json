@@ -907,9 +907,9 @@
    "home": "Athletic Club",
    "away": "Real Madrid",
    "status": "live",
-   "homeScore": 0,
+   "homeScore": 1,
    "awayScore": 0,
-   "minute": 48,
+   "minute": 53,
    "period": 2
   },
   {
@@ -921,7 +921,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 0,
-   "minute": 25,
+   "minute": 30,
    "period": 1
   },
   {
