@@ -926,11 +926,9 @@
    "kickoff": "2026-12-06T16:30Z",
    "home": "Tottenham Hotspur",
    "away": "Arsenal",
-   "status": "live",
+   "status": "finished",
    "homeScore": 1,
-   "awayScore": 1,
-   "minute": 90,
-   "period": 2
+   "awayScore": 1
   },
   {
    "id": "401884710",
@@ -941,7 +939,7 @@
    "status": "live",
    "homeScore": 5,
    "awayScore": 2,
-   "minute": 89,
+   "minute": 90,
    "period": 2
   },
   {
@@ -953,7 +951,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 0,
-   "minute": 64,
+   "minute": 68,
    "period": 2
   },
   {
