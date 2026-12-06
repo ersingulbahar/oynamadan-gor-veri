@@ -881,7 +881,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 1,
-   "minute": 86,
+   "minute": 90,
    "period": 2
   },
   {
@@ -890,11 +890,9 @@
    "kickoff": "2026-12-06T14:00Z",
    "home": "Everton",
    "away": "Fulham",
-   "status": "live",
+   "status": "finished",
    "homeScore": 2,
-   "awayScore": 2,
-   "minute": 90,
-   "period": 2
+   "awayScore": 2
   },
   {
    "id": "401884711",
@@ -905,7 +903,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 1,
-   "minute": 61,
+   "minute": 66,
    "period": 2
   },
   {
@@ -917,7 +915,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 34,
+   "minute": 39,
    "period": 1
   },
   {
