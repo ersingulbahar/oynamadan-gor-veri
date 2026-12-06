@@ -839,7 +839,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 0,
-   "minute": 77,
+   "minute": 82,
    "period": 2
   },
   {
@@ -850,8 +850,8 @@
    "away": "Samsunspor",
    "status": "live",
    "homeScore": 3,
-   "awayScore": 1,
-   "minute": 76,
+   "awayScore": 2,
+   "minute": 81,
    "period": 2
   },
   {
@@ -863,7 +863,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 79,
+   "minute": 84,
    "period": 2
   },
   {
@@ -873,9 +873,9 @@
    "home": "Lazio",
    "away": "Atalanta",
    "status": "live",
-   "homeScore": 0,
+   "homeScore": 1,
    "awayScore": 2,
-   "minute": 34,
+   "minute": 39,
    "period": 1
   },
   {
@@ -887,7 +887,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 36,
+   "minute": 41,
    "period": 1
   },
   {
@@ -899,7 +899,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 1,
-   "minute": 35,
+   "minute": 40,
    "period": 1
   },
   {
@@ -911,7 +911,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 6,
+   "minute": 10,
    "period": 1
   },
   {
