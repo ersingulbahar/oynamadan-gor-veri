@@ -869,7 +869,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 2,
-   "minute": 58,
+   "minute": 63,
    "period": 2
   },
   {
@@ -881,7 +881,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 1,
-   "minute": 51,
+   "minute": 56,
    "period": 2
   },
   {
@@ -893,7 +893,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 1,
-   "minute": 56,
+   "minute": 61,
    "period": 2
   },
   {
@@ -906,7 +906,8 @@
    "homeScore": 0,
    "awayScore": 1,
    "minute": 45,
-   "period": 1
+   "period": 1,
+   "paused": true
   },
   {
    "id": "401882785",
@@ -914,7 +915,11 @@
    "kickoff": "2026-12-06T15:15Z",
    "home": "Athletic Club",
    "away": "Real Madrid",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 3,
+   "period": 1
   },
   {
    "id": "401888366",
