@@ -817,9 +817,9 @@
    "home": "Erzurum BB",
    "away": "Kocaelispor",
    "status": "live",
-   "homeScore": 0,
+   "homeScore": 1,
    "awayScore": 1,
-   "minute": 75,
+   "minute": 80,
    "period": 2
   },
   {
@@ -829,9 +829,9 @@
    "home": "Genoa",
    "away": "Torino",
    "status": "live",
-   "homeScore": 0,
+   "homeScore": 1,
    "awayScore": 1,
-   "minute": 34,
+   "minute": 39,
    "period": 1
   },
   {
