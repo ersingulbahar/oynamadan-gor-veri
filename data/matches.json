@@ -947,9 +947,9 @@
    "home": "Juventus",
    "away": "Udinese",
    "status": "live",
-   "homeScore": 3,
+   "homeScore": 4,
    "awayScore": 0,
-   "minute": 78,
+   "minute": 83,
    "period": 2
   },
   {
@@ -961,7 +961,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 46,
+   "minute": 51,
    "period": 2
   },
   {
