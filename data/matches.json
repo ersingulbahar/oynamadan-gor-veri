@@ -818,8 +818,8 @@
    "away": "Kocaelispor",
    "status": "live",
    "homeScore": 0,
-   "awayScore": 0,
-   "minute": 50,
+   "awayScore": 1,
+   "minute": 55,
    "period": 2
   },
   {
@@ -831,7 +831,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 9,
+   "minute": 14,
    "period": 1
   },
   {
