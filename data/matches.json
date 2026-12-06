@@ -826,11 +826,9 @@
    "kickoff": "2026-12-06T11:30Z",
    "home": "Genoa",
    "away": "Torino",
-   "status": "live",
+   "status": "finished",
    "homeScore": 2,
-   "awayScore": 2,
-   "minute": 90,
-   "period": 2
+   "awayScore": 2
   },
   {
    "id": "401882781",
@@ -841,7 +839,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 19,
+   "minute": 24,
    "period": 1
   },
   {
@@ -853,7 +851,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 20,
+   "minute": 25,
    "period": 1
   },
   {
@@ -865,7 +863,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 21,
+   "minute": 26,
    "period": 1
   },
   {
