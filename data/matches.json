@@ -869,7 +869,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 2,
-   "minute": 68,
+   "minute": 73,
    "period": 2
   },
   {
@@ -881,7 +881,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 1,
-   "minute": 61,
+   "minute": 66,
    "period": 2
   },
   {
@@ -891,9 +891,9 @@
    "home": "Everton",
    "away": "Fulham",
    "status": "live",
-   "homeScore": 1,
+   "homeScore": 2,
    "awayScore": 1,
-   "minute": 66,
+   "minute": 71,
    "period": 2
   },
   {
@@ -918,7 +918,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 8,
+   "minute": 14,
    "period": 1
   },
   {
