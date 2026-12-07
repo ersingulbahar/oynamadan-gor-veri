@@ -987,9 +987,9 @@
    "home": "Kasimpasa",
    "away": "Goztepe",
    "status": "live",
-   "homeScore": 0,
+   "homeScore": 1,
    "awayScore": 0,
-   "minute": 53,
+   "minute": 58,
    "period": 2
   },
   {
@@ -1001,7 +1001,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 1,
-   "minute": 39,
+   "minute": 44,
    "period": 1
   },
   {
