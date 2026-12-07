@@ -1016,11 +1016,9 @@
    "kickoff": "2026-12-07T20:00Z",
    "home": "Sevilla",
    "away": "Málaga",
-   "status": "live",
+   "status": "finished",
    "homeScore": 6,
-   "awayScore": 1,
-   "minute": 89,
-   "period": 2
+   "awayScore": 1
   },
   {
    "id": "401915290",
