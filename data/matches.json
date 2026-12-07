@@ -1008,8 +1008,8 @@
    "away": "Cagliari",
    "status": "live",
    "homeScore": 0,
-   "awayScore": 0,
-   "minute": 12,
+   "awayScore": 1,
+   "minute": 16,
    "period": 1
   },
   {
@@ -1018,7 +1018,11 @@
    "kickoff": "2026-12-07T20:00Z",
    "home": "Sevilla",
    "away": "Málaga",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 2,
+   "period": 1
   },
   {
    "id": "401915290",
