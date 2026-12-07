@@ -1006,11 +1006,9 @@
    "kickoff": "2026-12-07T19:45Z",
    "home": "Fiorentina",
    "away": "Cagliari",
-   "status": "live",
-   "homeScore": 2,
-   "awayScore": 1,
-   "minute": 90,
-   "period": 2
+   "status": "finished",
+   "homeScore": 3,
+   "awayScore": 1
   },
   {
    "id": "401882778",
@@ -1019,9 +1017,9 @@
    "home": "Sevilla",
    "away": "Málaga",
    "status": "live",
-   "homeScore": 4,
+   "homeScore": 5,
    "awayScore": 1,
-   "minute": 79,
+   "minute": 84,
    "period": 2
   },
   {
