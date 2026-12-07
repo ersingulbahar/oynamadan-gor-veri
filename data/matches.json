@@ -1009,7 +1009,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 1,
-   "minute": 27,
+   "minute": 32,
    "period": 1
   },
   {
@@ -1020,8 +1020,8 @@
    "away": "Málaga",
    "status": "live",
    "homeScore": 1,
-   "awayScore": 0,
-   "minute": 12,
+   "awayScore": 1,
+   "minute": 17,
    "period": 1
   },
   {
