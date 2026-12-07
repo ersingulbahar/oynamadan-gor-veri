@@ -1006,7 +1006,11 @@
    "kickoff": "2026-12-07T19:45Z",
    "home": "Fiorentina",
    "away": "Cagliari",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 2,
+   "period": 1
   },
   {
    "id": "401882778",
