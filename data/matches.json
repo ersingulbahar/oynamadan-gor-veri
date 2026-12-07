@@ -986,7 +986,11 @@
    "kickoff": "2026-12-07T17:00Z",
    "home": "Kasimpasa",
    "away": "Goztepe",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 1,
+   "period": 1
   },
   {
    "id": "401875011",
