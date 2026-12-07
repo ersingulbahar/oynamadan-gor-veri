@@ -989,7 +989,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 31,
+   "minute": 36,
    "period": 1
   },
   {
@@ -998,7 +998,11 @@
    "kickoff": "2026-12-07T17:30Z",
    "home": "Venezia",
    "away": "Sassuolo",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 4,
+   "period": 1
   },
   {
    "id": "401875107",
