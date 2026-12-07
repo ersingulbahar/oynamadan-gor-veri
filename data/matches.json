@@ -989,7 +989,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 41,
+   "minute": 45,
    "period": 1
   },
   {
@@ -1000,8 +1000,8 @@
    "away": "Sassuolo",
    "status": "live",
    "homeScore": 0,
-   "awayScore": 0,
-   "minute": 9,
+   "awayScore": 1,
+   "minute": 15,
    "period": 1
   },
   {
