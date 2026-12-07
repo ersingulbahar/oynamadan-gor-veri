@@ -988,8 +988,8 @@
    "away": "Goztepe",
    "status": "live",
    "homeScore": 1,
-   "awayScore": 0,
-   "minute": 88,
+   "awayScore": 1,
+   "minute": 90,
    "period": 2
   },
   {
@@ -1001,7 +1001,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 1,
-   "minute": 54,
+   "minute": 58,
    "period": 2
   },
   {
