@@ -1555,6 +1555,46 @@
    "home": "Espanyol",
    "away": "Celta Vigo",
    "status": "scheduled"
+  },
+  {
+   "id": "401888219",
+   "league": "tur.1",
+   "kickoff": "2026-12-18T17:00Z",
+   "home": "Kasimpasa",
+   "away": "Fenerbahce",
+   "status": "scheduled"
+  },
+  {
+   "id": "401888363",
+   "league": "tur.1",
+   "kickoff": "2026-12-18T17:00Z",
+   "home": "Amed SFK",
+   "away": "Goztepe",
+   "status": "scheduled"
+  },
+  {
+   "id": "401875016",
+   "league": "ita.1",
+   "kickoff": "2026-12-18T17:30Z",
+   "home": "Frosinone",
+   "away": "Lazio",
+   "status": "scheduled"
+  },
+  {
+   "id": "401884700",
+   "league": "ger.1",
+   "kickoff": "2026-12-18T19:30Z",
+   "home": "Bayern Munich",
+   "away": "Werder Bremen",
+   "status": "scheduled"
+  },
+  {
+   "id": "401874996",
+   "league": "ita.1",
+   "kickoff": "2026-12-18T19:45Z",
+   "home": "Lecce",
+   "away": "Internazionale",
+   "status": "scheduled"
   }
  ]
 }
