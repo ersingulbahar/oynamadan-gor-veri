@@ -25,39 +25,6 @@
    "copies": 0
   },
   {
-   "id": "IPNDBTNgQiLDlDZTd68V",
-   "name": "trabzonspor611",
-   "picks": [
-    {
-     "m": "401882698",
-     "p": "draw",
-     "o": 5.1
-    },
-    {
-     "m": "401879218",
-     "p": "away",
-     "o": 4.95
-    },
-    {
-     "m": "401879219",
-     "p": "draw",
-     "o": 5.56
-    },
-    {
-     "m": "401879220",
-     "p": "away",
-     "o": 1.93
-    }
-   ],
-   "odds": 270.9,
-   "createdAt": "2026-12-01T20:24:11.020000Z",
-   "likes": 0,
-   "tutar": 0,
-   "yatar": 0,
-   "riskli": 0,
-   "copies": 0
-  },
-  {
    "id": "0rnmfp5x4EZnzllPyapH",
    "name": "trabzonspor252129",
    "picks": [
@@ -442,19 +409,19 @@
   "401879218": {
    "home": 1,
    "draw": 1,
-   "away": 1,
+   "away": 0,
    "stake": 0
   },
   "401879219": {
    "home": 0,
-   "draw": 2,
+   "draw": 1,
    "away": 0,
    "stake": 0
   },
   "401879220": {
    "home": 0,
    "draw": 1,
-   "away": 1,
+   "away": 0,
    "stake": 0
   },
   "401879222": {
@@ -465,7 +432,7 @@
   },
   "401882698": {
    "home": 1,
-   "draw": 1,
+   "draw": 0,
    "away": 1,
    "stake": 0
   },
