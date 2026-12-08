@@ -1096,11 +1096,9 @@
    "kickoff": "2026-12-08T20:00Z",
    "home": "AEK Athens",
    "away": "Galatasaray",
-   "status": "live",
+   "status": "finished",
    "homeScore": 3,
-   "awayScore": 3,
-   "minute": 90,
-   "period": 2
+   "awayScore": 3
   },
   {
    "id": "401915371",
