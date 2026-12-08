@@ -1049,7 +1049,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 1,
-   "minute": 25,
+   "minute": 30,
    "period": 1
   },
   {
@@ -1061,7 +1061,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 24,
+   "minute": 30,
    "period": 1
   },
   {
@@ -1073,7 +1073,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 25,
+   "minute": 30,
    "period": 1
   },
   {
@@ -1085,7 +1085,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 24,
+   "minute": 29,
    "period": 1
   },
   {
@@ -1097,7 +1097,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 23,
+   "minute": 28,
    "period": 1
   },
   {
@@ -1107,9 +1107,9 @@
    "home": "AEK Athens",
    "away": "Galatasaray",
    "status": "live",
-   "homeScore": 0,
+   "homeScore": 1,
    "awayScore": 0,
-   "minute": 24,
+   "minute": 30,
    "period": 1
   },
   {
@@ -1121,7 +1121,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 23,
+   "minute": 28,
    "period": 1
   },
   {
