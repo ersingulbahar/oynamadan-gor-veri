@@ -1048,8 +1048,8 @@
    "away": "Slavia Prague",
    "status": "live",
    "homeScore": 3,
-   "awayScore": 4,
-   "minute": 77,
+   "awayScore": 5,
+   "minute": 82,
    "period": 2
   },
   {
@@ -1059,9 +1059,9 @@
    "home": "Barcelona",
    "away": "Manchester City",
    "status": "live",
-   "homeScore": 1,
+   "homeScore": 2,
    "awayScore": 1,
-   "minute": 78,
+   "minute": 83,
    "period": 2
   },
   {
@@ -1073,7 +1073,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 78,
+   "minute": 83,
    "period": 2
   },
   {
@@ -1083,9 +1083,9 @@
    "home": "Napoli",
    "away": "Club Brugge",
    "status": "live",
-   "homeScore": 1,
+   "homeScore": 2,
    "awayScore": 1,
-   "minute": 78,
+   "minute": 83,
    "period": 2
   },
   {
@@ -1097,7 +1097,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 75,
+   "minute": 79,
    "period": 2
   },
   {
@@ -1109,7 +1109,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 3,
-   "minute": 72,
+   "minute": 77,
    "period": 2
   },
   {
@@ -1121,7 +1121,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 1,
-   "minute": 77,
+   "minute": 82,
    "period": 2
   },
   {
