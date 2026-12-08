@@ -1048,9 +1048,10 @@
    "away": "Slavia Prague",
    "status": "live",
    "homeScore": 1,
-   "awayScore": 2,
+   "awayScore": 3,
    "minute": 45,
-   "period": 1
+   "period": 1,
+   "paused": true
   },
   {
    "id": "401915285",
@@ -1061,8 +1062,9 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 44,
-   "period": 1
+   "minute": 45,
+   "period": 1,
+   "paused": true
   },
   {
    "id": "401915286",
@@ -1074,7 +1076,8 @@
    "homeScore": 1,
    "awayScore": 0,
    "minute": 45,
-   "period": 1
+   "period": 1,
+   "paused": true
   },
   {
    "id": "401915287",
@@ -1086,7 +1089,8 @@
    "homeScore": 1,
    "awayScore": 1,
    "minute": 45,
-   "period": 1
+   "period": 1,
+   "paused": true
   },
   {
    "id": "401915288",
@@ -1097,7 +1101,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 44,
+   "minute": 45,
    "period": 1
   },
   {
@@ -1121,8 +1125,9 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 43,
-   "period": 1
+   "minute": 44,
+   "period": 1,
+   "paused": true
   },
   {
    "id": "401915282",
