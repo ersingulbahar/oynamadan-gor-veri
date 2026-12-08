@@ -2,29 +2,6 @@
  "cursor": "2026-12-06T11:55:11.027000Z",
  "coupons": [
   {
-   "id": "OrpuLynEJcj5Lues270c",
-   "name": "karagumruk9922",
-   "picks": [
-    {
-     "m": "401879221",
-     "p": "home",
-     "o": 1.48
-    },
-    {
-     "m": "401882698",
-     "p": "home",
-     "o": 2.69
-    }
-   ],
-   "odds": 3.98,
-   "createdAt": "2026-12-01T04:50:38.627000Z",
-   "likes": 2,
-   "tutar": 2,
-   "yatar": 0,
-   "riskli": 0,
-   "copies": 0
-  },
-  {
    "id": "z0DOl9HEyrKpJbXlCuuw",
    "name": "trabzonspor168572",
    "picks": [
@@ -43,62 +20,6 @@
    "createdAt": "2026-12-02T04:49:00.934000Z",
    "likes": 2,
    "tutar": 2,
-   "yatar": 0,
-   "riskli": 0,
-   "copies": 0
-  },
-  {
-   "id": "fK9PLowkRtbXzu6kyA2F",
-   "name": "trabzonspor61",
-   "picks": [
-    {
-     "m": "401882698",
-     "p": "draw",
-     "o": 4.04
-    },
-    {
-     "m": "401879221",
-     "p": "home",
-     "o": 1.48
-    },
-    {
-     "m": "401879218",
-     "p": "draw",
-     "o": 3.41
-    }
-   ],
-   "odds": 20.39,
-   "createdAt": "2026-12-01T04:54:46.534000Z",
-   "likes": 0,
-   "tutar": 1,
-   "yatar": 0,
-   "riskli": 0,
-   "copies": 0
-  },
-  {
-   "id": "TES3D0q6Ntoe5QqmSjRq",
-   "name": "trabzonspor61",
-   "picks": [
-    {
-     "m": "401882698",
-     "p": "away",
-     "o": 2.27
-    },
-    {
-     "m": "401879218",
-     "p": "away",
-     "o": 2.57
-    },
-    {
-     "m": "401879219",
-     "p": "away",
-     "o": 8.06
-    }
-   ],
-   "odds": 47.02,
-   "createdAt": "2026-12-01T04:55:14.508000Z",
-   "likes": 1,
-   "tutar": 0,
    "yatar": 0,
    "riskli": 0,
    "copies": 0
@@ -592,13 +513,13 @@
   "401879218": {
    "home": 2,
    "draw": 2,
-   "away": 2,
+   "away": 1,
    "stake": 0
   },
   "401879219": {
    "home": 1,
    "draw": 3,
-   "away": 1,
+   "away": 0,
    "stake": 0
   },
   "401879220": {
@@ -608,7 +529,7 @@
    "stake": 0
   },
   "401879221": {
-   "home": 3,
+   "home": 1,
    "draw": 1,
    "away": 0,
    "stake": 0
@@ -620,9 +541,9 @@
    "stake": 0
   },
   "401882698": {
-   "home": 2,
+   "home": 1,
    "draw": 1,
-   "away": 4,
+   "away": 3,
    "stake": 0
   },
   "401884718": {
