@@ -1049,7 +1049,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 10,
+   "minute": 15,
    "period": 1
   },
   {
@@ -1061,7 +1061,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 10,
+   "minute": 15,
    "period": 1
   },
   {
@@ -1073,7 +1073,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 10,
+   "minute": 15,
    "period": 1
   },
   {
@@ -1083,9 +1083,9 @@
    "home": "Napoli",
    "away": "Club Brugge",
    "status": "live",
-   "homeScore": 0,
+   "homeScore": 1,
    "awayScore": 0,
-   "minute": 9,
+   "minute": 14,
    "period": 1
   },
   {
@@ -1097,7 +1097,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 8,
+   "minute": 14,
    "period": 1
   },
   {
@@ -1109,7 +1109,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 10,
+   "minute": 15,
    "period": 1
   },
   {
@@ -1121,7 +1121,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 9,
+   "minute": 14,
    "period": 1
   },
   {
