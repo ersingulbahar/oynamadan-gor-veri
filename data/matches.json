@@ -1046,11 +1046,9 @@
    "kickoff": "2026-12-08T20:00Z",
    "home": "Bayern Munich",
    "away": "Slavia Prague",
-   "status": "live",
+   "status": "finished",
    "homeScore": 3,
-   "awayScore": 5,
-   "minute": 90,
-   "period": 2
+   "awayScore": 5
   },
   {
    "id": "401915285",
@@ -1058,11 +1056,9 @@
    "kickoff": "2026-12-08T20:00Z",
    "home": "Barcelona",
    "away": "Manchester City",
-   "status": "live",
+   "status": "finished",
    "homeScore": 2,
-   "awayScore": 1,
-   "minute": 90,
-   "period": 2
+   "awayScore": 1
   },
   {
    "id": "401915286",
@@ -1070,11 +1066,9 @@
    "kickoff": "2026-12-08T20:00Z",
    "home": "Aston Villa",
    "away": "Paris Saint-Germain",
-   "status": "live",
+   "status": "finished",
    "homeScore": 1,
-   "awayScore": 1,
-   "minute": 90,
-   "period": 2
+   "awayScore": 1
   },
   {
    "id": "401915287",
@@ -1082,11 +1076,9 @@
    "kickoff": "2026-12-08T20:00Z",
    "home": "Napoli",
    "away": "Club Brugge",
-   "status": "live",
+   "status": "finished",
    "homeScore": 2,
-   "awayScore": 1,
-   "minute": 90,
-   "period": 2
+   "awayScore": 1
   },
   {
    "id": "401915288",
@@ -1094,11 +1086,9 @@
    "kickoff": "2026-12-08T20:00Z",
    "home": "AS Roma",
    "away": "Sporting CP",
-   "status": "live",
+   "status": "finished",
    "homeScore": 0,
-   "awayScore": 0,
-   "minute": 90,
-   "period": 2
+   "awayScore": 0
   },
   {
    "id": "401915289",
@@ -1107,9 +1097,9 @@
    "home": "AEK Athens",
    "away": "Galatasaray",
    "status": "live",
-   "homeScore": 2,
+   "homeScore": 3,
    "awayScore": 3,
-   "minute": 88,
+   "minute": 90,
    "period": 2
   },
   {
@@ -1118,11 +1108,9 @@
    "kickoff": "2026-12-08T20:00Z",
    "home": "Manchester United",
    "away": "RB Leipzig",
-   "status": "live",
+   "status": "finished",
    "homeScore": 1,
-   "awayScore": 1,
-   "minute": 90,
-   "period": 2
+   "awayScore": 1
   },
   {
    "id": "401915282",
