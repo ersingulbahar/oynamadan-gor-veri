@@ -1026,11 +1026,9 @@
    "kickoff": "2026-12-08T17:45Z",
    "home": "Viking FK",
    "away": "Feyenoord Rotterdam",
-   "status": "live",
+   "status": "finished",
    "homeScore": 3,
-   "awayScore": 2,
-   "minute": 90,
-   "period": 2
+   "awayScore": 2
   },
   {
    "id": "401915372",
@@ -1039,7 +1037,7 @@
    "home": "Villarreal",
    "away": "Sabah FK",
    "status": "live",
-   "homeScore": 3,
+   "homeScore": 4,
    "awayScore": 2,
    "minute": 90,
    "period": 2
