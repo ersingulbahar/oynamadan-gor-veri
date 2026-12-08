@@ -1027,9 +1027,9 @@
    "home": "Viking FK",
    "away": "Feyenoord Rotterdam",
    "status": "live",
-   "homeScore": 2,
+   "homeScore": 3,
    "awayScore": 1,
-   "minute": 78,
+   "minute": 82,
    "period": 2
   },
   {
@@ -1041,7 +1041,7 @@
    "status": "live",
    "homeScore": 3,
    "awayScore": 2,
-   "minute": 76,
+   "minute": 81,
    "period": 2
   },
   {
