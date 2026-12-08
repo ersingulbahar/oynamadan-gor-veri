@@ -1046,7 +1046,11 @@
    "kickoff": "2026-12-08T20:00Z",
    "home": "Bayern Munich",
    "away": "Slavia Prague",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 1,
+   "period": 1
   },
   {
    "id": "401915285",
@@ -1062,7 +1066,11 @@
    "kickoff": "2026-12-08T20:00Z",
    "home": "Aston Villa",
    "away": "Paris Saint-Germain",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 1,
+   "period": 1
   },
   {
    "id": "401915287",

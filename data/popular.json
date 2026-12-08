@@ -25,39 +25,6 @@
    "copies": 0
   },
   {
-   "id": "aWcFgum22tDgj29nJgOn",
-   "name": "basaksehir784135",
-   "picks": [
-    {
-     "m": "401879221",
-     "p": "home",
-     "o": 2.35
-    },
-    {
-     "m": "401882698",
-     "p": "away",
-     "o": 1.44
-    },
-    {
-     "m": "401879218",
-     "p": "draw",
-     "o": 4.24
-    },
-    {
-     "m": "401879219",
-     "p": "draw",
-     "o": 5.56
-    }
-   ],
-   "odds": 79.78,
-   "createdAt": "2026-12-01T19:59:44.042000Z",
-   "likes": 0,
-   "tutar": 0,
-   "yatar": 0,
-   "riskli": 0,
-   "copies": 0
-  },
-  {
    "id": "IPNDBTNgQiLDlDZTd68V",
    "name": "trabzonspor611",
    "picks": [
@@ -474,13 +441,13 @@
   },
   "401879218": {
    "home": 1,
-   "draw": 2,
+   "draw": 1,
    "away": 1,
    "stake": 0
   },
   "401879219": {
    "home": 0,
-   "draw": 3,
+   "draw": 2,
    "away": 0,
    "stake": 0
   },
@@ -488,12 +455,6 @@
    "home": 0,
    "draw": 1,
    "away": 1,
-   "stake": 0
-  },
-  "401879221": {
-   "home": 1,
-   "draw": 0,
-   "away": 0,
    "stake": 0
   },
   "401879222": {
@@ -505,7 +466,7 @@
   "401882698": {
    "home": 1,
    "draw": 1,
-   "away": 2,
+   "away": 1,
    "stake": 0
   },
   "401884718": {
