@@ -1036,11 +1036,9 @@
    "kickoff": "2026-12-08T17:45Z",
    "home": "Villarreal",
    "away": "Sabah FK",
-   "status": "live",
+   "status": "finished",
    "homeScore": 4,
-   "awayScore": 2,
-   "minute": 90,
-   "period": 2
+   "awayScore": 2
   },
   {
    "id": "401915284",
