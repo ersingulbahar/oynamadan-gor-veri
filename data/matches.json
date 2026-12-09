@@ -1118,8 +1118,8 @@
    "away": "Shakhtar Donetsk",
    "status": "live",
    "homeScore": 0,
-   "awayScore": 1,
-   "minute": 54,
+   "awayScore": 2,
+   "minute": 59,
    "period": 2
   },
   {
@@ -1131,7 +1131,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 54,
+   "minute": 59,
    "period": 2
   },
   {
@@ -1140,7 +1140,11 @@
    "kickoff": "2026-12-09T19:00Z",
    "home": "Rayo Vallecano",
    "away": "Athletic Club",
-   "status": "abandoned"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 25,
+   "period": 1
   },
   {
    "id": "401915281",
