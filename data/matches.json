@@ -1126,11 +1126,9 @@
    "kickoff": "2026-12-09T17:45Z",
    "home": "Real Betis",
    "away": "Como",
-   "status": "live",
+   "status": "finished",
    "homeScore": 0,
-   "awayScore": 0,
-   "minute": 90,
-   "period": 2
+   "awayScore": 0
   },
   {
    "id": "401882849",
