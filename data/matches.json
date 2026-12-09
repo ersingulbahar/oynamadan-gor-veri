@@ -1149,7 +1149,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 1,
-   "minute": 62,
+   "minute": 68,
    "period": 2
   },
   {
@@ -1161,7 +1161,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 1,
-   "minute": 64,
+   "minute": 69,
    "period": 2
   },
   {
@@ -1173,7 +1173,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 1,
-   "minute": 60,
+   "minute": 65,
    "period": 2
   },
   {
@@ -1185,7 +1185,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 4,
-   "minute": 60,
+   "minute": 65,
    "period": 2
   },
   {
@@ -1195,9 +1195,9 @@
    "home": "Borussia Dortmund",
    "away": "Internazionale",
    "status": "live",
-   "homeScore": 0,
+   "homeScore": 1,
    "awayScore": 1,
-   "minute": 58,
+   "minute": 63,
    "period": 2
   },
   {
@@ -1209,7 +1209,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 62,
+   "minute": 66,
    "period": 2
   },
   {
@@ -1221,7 +1221,7 @@
    "status": "live",
    "homeScore": 3,
    "awayScore": 0,
-   "minute": 61,
+   "minute": 67,
    "period": 2
   },
   {
