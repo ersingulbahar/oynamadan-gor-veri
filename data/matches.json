@@ -1119,7 +1119,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 3,
-   "minute": 68,
+   "minute": 74,
    "period": 2
   },
   {
@@ -1131,7 +1131,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 68,
+   "minute": 74,
    "period": 2
   },
   {
@@ -1142,8 +1142,8 @@
    "away": "Athletic Club",
    "status": "live",
    "homeScore": 0,
-   "awayScore": 0,
-   "minute": 35,
+   "awayScore": 1,
+   "minute": 40,
    "period": 1
   },
   {
