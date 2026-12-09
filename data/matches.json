@@ -1150,7 +1150,8 @@
    "homeScore": 0,
    "awayScore": 1,
    "minute": 45,
-   "period": 1
+   "period": 1,
+   "paused": true
   },
   {
    "id": "401915365",
@@ -1162,7 +1163,8 @@
    "homeScore": 0,
    "awayScore": 1,
    "minute": 45,
-   "period": 1
+   "period": 1,
+   "paused": true
   },
   {
    "id": "401915366",
@@ -1174,7 +1176,8 @@
    "homeScore": 0,
    "awayScore": 1,
    "minute": 45,
-   "period": 1
+   "period": 1,
+   "paused": true
   },
   {
    "id": "401915367",
@@ -1184,9 +1187,10 @@
    "away": "Real Madrid",
    "status": "live",
    "homeScore": 2,
-   "awayScore": 3,
-   "minute": 44,
-   "period": 1
+   "awayScore": 4,
+   "minute": 45,
+   "period": 1,
+   "paused": true
   },
   {
    "id": "401915368",
@@ -1196,9 +1200,10 @@
    "away": "Internazionale",
    "status": "live",
    "homeScore": 0,
-   "awayScore": 0,
-   "minute": 43,
-   "period": 1
+   "awayScore": 1,
+   "minute": 45,
+   "period": 1,
+   "paused": true
   },
   {
    "id": "401915369",
@@ -1209,8 +1214,9 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 43,
-   "period": 1
+   "minute": 45,
+   "period": 1,
+   "paused": true
   },
   {
    "id": "401915370",
@@ -1221,8 +1227,9 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 0,
-   "minute": 44,
-   "period": 1
+   "minute": 45,
+   "period": 1,
+   "paused": true
   },
   {
    "id": "401888364",
