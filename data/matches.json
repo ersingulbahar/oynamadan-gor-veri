@@ -1116,7 +1116,11 @@
    "kickoff": "2026-12-09T17:45Z",
    "home": "Slovan Bratislava",
    "away": "Shakhtar Donetsk",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 1,
+   "minute": 6,
+   "period": 1
   },
   {
    "id": "401915283",
@@ -1124,7 +1128,11 @@
    "kickoff": "2026-12-09T17:45Z",
    "home": "Real Betis",
    "away": "Como",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 5,
+   "period": 1
   },
   {
    "id": "401882849",
