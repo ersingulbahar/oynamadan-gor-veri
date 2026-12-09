@@ -1139,7 +1139,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 2,
-   "minute": 58,
+   "minute": 62,
    "period": 2
   },
   {
@@ -1148,7 +1148,11 @@
    "kickoff": "2026-12-09T20:00Z",
    "home": "LASK Linz",
    "away": "Fenerbahce",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 5,
+   "period": 1
   },
   {
    "id": "401915365",
@@ -1156,7 +1160,11 @@
    "kickoff": "2026-12-09T20:00Z",
    "home": "VfB Stuttgart",
    "away": "Lille",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 1,
+   "minute": 5,
+   "period": 1
   },
   {
    "id": "401915366",
@@ -1164,7 +1172,11 @@
    "kickoff": "2026-12-09T20:00Z",
    "home": "PSV Eindhoven",
    "away": "Atlético Madrid",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 4,
+   "period": 1
   },
   {
    "id": "401915367",
@@ -1172,7 +1184,11 @@
    "kickoff": "2026-12-09T20:00Z",
    "home": "Arsenal",
    "away": "Real Madrid",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 1,
+   "minute": 4,
+   "period": 1
   },
   {
    "id": "401915368",
@@ -1180,7 +1196,11 @@
    "kickoff": "2026-12-09T20:00Z",
    "home": "Borussia Dortmund",
    "away": "Internazionale",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 4,
+   "period": 1
   },
   {
    "id": "401915369",
@@ -1188,7 +1208,11 @@
    "kickoff": "2026-12-09T20:00Z",
    "home": "Liverpool",
    "away": "FC Porto",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 3,
+   "period": 1
   },
   {
    "id": "401915370",
@@ -1196,7 +1220,11 @@
    "kickoff": "2026-12-09T20:00Z",
    "home": "Lens",
    "away": "Bodo/Glimt",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 4,
+   "period": 1
   },
   {
    "id": "401888364",
