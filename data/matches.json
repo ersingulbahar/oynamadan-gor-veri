@@ -1136,11 +1136,9 @@
    "kickoff": "2026-12-09T19:00Z",
    "home": "Rayo Vallecano",
    "away": "Athletic Club",
-   "status": "live",
+   "status": "finished",
    "homeScore": 0,
-   "awayScore": 5,
-   "minute": 90,
-   "period": 2
+   "awayScore": 5
   },
   {
    "id": "401915281",
@@ -1151,7 +1149,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 1,
-   "minute": 35,
+   "minute": 40,
    "period": 1
   },
   {
@@ -1163,7 +1161,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 1,
-   "minute": 35,
+   "minute": 40,
    "period": 1
   },
   {
@@ -1175,7 +1173,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 1,
-   "minute": 35,
+   "minute": 40,
    "period": 1
   },
   {
@@ -1185,9 +1183,9 @@
    "home": "Arsenal",
    "away": "Real Madrid",
    "status": "live",
-   "homeScore": 1,
+   "homeScore": 2,
    "awayScore": 3,
-   "minute": 34,
+   "minute": 39,
    "period": 1
   },
   {
@@ -1199,7 +1197,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 34,
+   "minute": 39,
    "period": 1
   },
   {
@@ -1211,7 +1209,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 33,
+   "minute": 38,
    "period": 1
   },
   {
@@ -1223,7 +1221,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 0,
-   "minute": 34,
+   "minute": 39,
    "period": 1
   },
   {
