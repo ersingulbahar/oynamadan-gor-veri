@@ -1613,6 +1613,166 @@
    "home": "Lecce",
    "away": "Internazionale",
    "status": "scheduled"
+  },
+  {
+   "id": "401888217",
+   "league": "tur.1",
+   "kickoff": "2026-12-19T10:30Z",
+   "home": "Konyaspor",
+   "away": "Eyupspor",
+   "status": "scheduled"
+  },
+  {
+   "id": "401879203",
+   "league": "eng.1",
+   "kickoff": "2026-12-19T12:30Z",
+   "home": "Brentford",
+   "away": "Newcastle United",
+   "status": "scheduled"
+  },
+  {
+   "id": "401882758",
+   "league": "esp.1",
+   "kickoff": "2026-12-19T13:00Z",
+   "home": "Sevilla",
+   "away": "Racing Santander",
+   "status": "scheduled"
+  },
+  {
+   "id": "401888218",
+   "league": "tur.1",
+   "kickoff": "2026-12-19T13:00Z",
+   "home": "Istanbul Basaksehir",
+   "away": "Erzurum BB",
+   "status": "scheduled"
+  },
+  {
+   "id": "401874973",
+   "league": "ita.1",
+   "kickoff": "2026-12-19T14:00Z",
+   "home": "Sassuolo",
+   "away": "Parma",
+   "status": "scheduled"
+  },
+  {
+   "id": "401884692",
+   "league": "ger.1",
+   "kickoff": "2026-12-19T14:30Z",
+   "home": "SV Elversberg",
+   "away": "Hamburg SV",
+   "status": "scheduled"
+  },
+  {
+   "id": "401884695",
+   "league": "ger.1",
+   "kickoff": "2026-12-19T14:30Z",
+   "home": "Mainz",
+   "away": "FC Cologne",
+   "status": "scheduled"
+  },
+  {
+   "id": "401884696",
+   "league": "ger.1",
+   "kickoff": "2026-12-19T14:30Z",
+   "home": "FC Augsburg",
+   "away": "SC Paderborn 07",
+   "status": "scheduled"
+  },
+  {
+   "id": "401884698",
+   "league": "ger.1",
+   "kickoff": "2026-12-19T14:30Z",
+   "home": "Bayer Leverkusen",
+   "away": "Eintracht Frankfurt",
+   "status": "scheduled"
+  },
+  {
+   "id": "401878740",
+   "league": "eng.1",
+   "kickoff": "2026-12-19T15:00Z",
+   "home": "AFC Bournemouth",
+   "away": "Coventry City",
+   "status": "scheduled"
+  },
+  {
+   "id": "401879199",
+   "league": "eng.1",
+   "kickoff": "2026-12-19T15:00Z",
+   "home": "Manchester City",
+   "away": "Hull City",
+   "status": "scheduled"
+  },
+  {
+   "id": "401879201",
+   "league": "eng.1",
+   "kickoff": "2026-12-19T15:00Z",
+   "home": "Leeds United",
+   "away": "Fulham",
+   "status": "scheduled"
+  },
+  {
+   "id": "401882757",
+   "league": "esp.1",
+   "kickoff": "2026-12-19T15:15Z",
+   "home": "Valencia",
+   "away": "Espanyol",
+   "status": "scheduled"
+  },
+  {
+   "id": "401888216",
+   "league": "tur.1",
+   "kickoff": "2026-12-19T16:00Z",
+   "home": "Galatasaray",
+   "away": "Alanyaspor",
+   "status": "scheduled"
+  },
+  {
+   "id": "401875044",
+   "league": "ita.1",
+   "kickoff": "2026-12-19T17:00Z",
+   "home": "AC Milan",
+   "away": "Como",
+   "status": "scheduled"
+  },
+  {
+   "id": "401879200",
+   "league": "eng.1",
+   "kickoff": "2026-12-19T17:30Z",
+   "home": "Liverpool",
+   "away": "Tottenham Hotspur",
+   "status": "scheduled"
+  },
+  {
+   "id": "401882760",
+   "league": "esp.1",
+   "kickoff": "2026-12-19T17:30Z",
+   "home": "Osasuna",
+   "away": "Villarreal",
+   "status": "scheduled"
+  },
+  {
+   "id": "401884699",
+   "league": "ger.1",
+   "kickoff": "2026-12-19T17:30Z",
+   "home": "RB Leipzig",
+   "away": "Borussia Dortmund",
+   "status": "scheduled"
+  },
+  {
+   "id": "401874813",
+   "league": "ita.1",
+   "kickoff": "2026-12-19T19:45Z",
+   "home": "AS Roma",
+   "away": "Juventus",
+   "status": "scheduled"
+  },
+  {
+   "id": "401882762",
+   "league": "esp.1",
+   "kickoff": "2026-12-19T20:00Z",
+   "home": "Barcelona",
+   "away": "Real Sociedad",
+   "status": "scheduled"
   }
  ]
 }
