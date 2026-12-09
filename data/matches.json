@@ -1149,7 +1149,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 2,
-   "minute": 77,
+   "minute": 83,
    "period": 2
   },
   {
@@ -1161,7 +1161,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 1,
-   "minute": 79,
+   "minute": 84,
    "period": 2
   },
   {
@@ -1173,7 +1173,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 1,
-   "minute": 75,
+   "minute": 80,
    "period": 2
   },
   {
@@ -1185,7 +1185,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 4,
-   "minute": 74,
+   "minute": 80,
    "period": 2
   },
   {
@@ -1197,7 +1197,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 1,
-   "minute": 73,
+   "minute": 78,
    "period": 2
   },
   {
@@ -1208,8 +1208,8 @@
    "away": "FC Porto",
    "status": "live",
    "homeScore": 1,
-   "awayScore": 0,
-   "minute": 77,
+   "awayScore": 1,
+   "minute": 81,
    "period": 2
   },
   {
@@ -1221,7 +1221,7 @@
    "status": "live",
    "homeScore": 4,
    "awayScore": 0,
-   "minute": 77,
+   "minute": 81,
    "period": 2
   },
   {
