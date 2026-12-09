@@ -1147,9 +1147,9 @@
    "home": "LASK Linz",
    "away": "Fenerbahce",
    "status": "live",
-   "homeScore": 0,
+   "homeScore": 1,
    "awayScore": 1,
-   "minute": 58,
+   "minute": 62,
    "period": 2
   },
   {
@@ -1161,7 +1161,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 1,
-   "minute": 59,
+   "minute": 64,
    "period": 2
   },
   {
@@ -1173,7 +1173,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 1,
-   "minute": 55,
+   "minute": 60,
    "period": 2
   },
   {
@@ -1185,7 +1185,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 4,
-   "minute": 55,
+   "minute": 60,
    "period": 2
   },
   {
@@ -1197,7 +1197,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 1,
-   "minute": 53,
+   "minute": 58,
    "period": 2
   },
   {
@@ -1207,9 +1207,9 @@
    "home": "Liverpool",
    "away": "FC Porto",
    "status": "live",
-   "homeScore": 0,
+   "homeScore": 1,
    "awayScore": 0,
-   "minute": 57,
+   "minute": 62,
    "period": 2
   },
   {
@@ -1219,9 +1219,9 @@
    "home": "Lens",
    "away": "Bodo/Glimt",
    "status": "live",
-   "homeScore": 2,
+   "homeScore": 3,
    "awayScore": 0,
-   "minute": 56,
+   "minute": 61,
    "period": 2
   },
   {
