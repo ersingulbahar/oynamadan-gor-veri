@@ -1118,8 +1118,8 @@
    "away": "Shakhtar Donetsk",
    "status": "live",
    "homeScore": 0,
-   "awayScore": 2,
-   "minute": 59,
+   "awayScore": 3,
+   "minute": 63,
    "period": 2
   },
   {
@@ -1131,7 +1131,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 59,
+   "minute": 64,
    "period": 2
   },
   {
@@ -1143,7 +1143,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 25,
+   "minute": 30,
    "period": 1
   },
   {
