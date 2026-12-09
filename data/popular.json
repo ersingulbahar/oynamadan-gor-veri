@@ -2,34 +2,6 @@
  "cursor": "2026-12-06T11:55:11.027000Z",
  "coupons": [
   {
-   "id": "AmJPAB2mVOdYdiKScj8m",
-   "name": "trabzonspor252129",
-   "picks": [
-    {
-     "m": "401878749",
-     "p": "home",
-     "o": 1.74
-    },
-    {
-     "m": "401888231",
-     "p": "away",
-     "o": 6.91
-    },
-    {
-     "m": "401884718",
-     "p": "away",
-     "o": 11.54
-    }
-   ],
-   "odds": 138.75,
-   "createdAt": "2026-12-02T22:15:35.739000Z",
-   "likes": 0,
-   "tutar": 0,
-   "yatar": 0,
-   "riskli": 0,
-   "copies": 0
-  },
-  {
    "id": "1uPL4BmFzjDQqwsHkZVW",
    "name": "trabzonspor252129",
    "picks": [
