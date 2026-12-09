@@ -1138,8 +1138,8 @@
    "away": "Athletic Club",
    "status": "live",
    "homeScore": 0,
-   "awayScore": 3,
-   "minute": 73,
+   "awayScore": 4,
+   "minute": 78,
    "period": 2
   },
   {
@@ -1151,7 +1151,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 15,
+   "minute": 20,
    "period": 1
   },
   {
@@ -1163,7 +1163,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 1,
-   "minute": 15,
+   "minute": 20,
    "period": 1
   },
   {
@@ -1174,8 +1174,8 @@
    "away": "Atlético Madrid",
    "status": "live",
    "homeScore": 0,
-   "awayScore": 0,
-   "minute": 15,
+   "awayScore": 1,
+   "minute": 20,
    "period": 1
   },
   {
@@ -1187,7 +1187,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 2,
-   "minute": 15,
+   "minute": 19,
    "period": 1
   },
   {
@@ -1199,7 +1199,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 14,
+   "minute": 18,
    "period": 1
   },
   {
@@ -1211,7 +1211,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 14,
+   "minute": 18,
    "period": 1
   },
   {
@@ -1223,7 +1223,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 14,
+   "minute": 19,
    "period": 1
   },
   {
