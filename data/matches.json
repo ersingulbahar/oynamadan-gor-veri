@@ -1229,7 +1229,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 2,
-   "minute": 21,
+   "minute": 26,
    "period": 1
   },
   {
@@ -1240,8 +1240,8 @@
    "away": "Frosinone",
    "status": "live",
    "homeScore": 0,
-   "awayScore": 0,
-   "minute": 4,
+   "awayScore": 1,
+   "minute": 9,
    "period": 1
   },
   {
