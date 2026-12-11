@@ -1229,7 +1229,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 2,
-   "minute": 16,
+   "minute": 21,
    "period": 1
   },
   {
@@ -1238,7 +1238,11 @@
    "kickoff": "2026-12-11T19:45Z",
    "home": "Udinese",
    "away": "Frosinone",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 4,
+   "period": 1
   },
   {
    "id": "401882773",
