@@ -1227,9 +1227,9 @@
    "home": "Hamburg SV",
    "away": "Schalke 04",
    "status": "live",
-   "homeScore": 0,
+   "homeScore": 1,
    "awayScore": 3,
-   "minute": 80,
+   "minute": 85,
    "period": 2
   },
   {
@@ -1241,7 +1241,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 2,
-   "minute": 66,
+   "minute": 71,
    "period": 2
   },
   {
@@ -1253,7 +1253,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 50,
+   "minute": 55,
    "period": 2
   },
   {
