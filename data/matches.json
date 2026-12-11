@@ -1226,11 +1226,9 @@
    "kickoff": "2026-12-11T19:30Z",
    "home": "Hamburg SV",
    "away": "Schalke 04",
-   "status": "live",
+   "status": "finished",
    "homeScore": 1,
-   "awayScore": 3,
-   "minute": 90,
-   "period": 2
+   "awayScore": 3
   },
   {
    "id": "401874775",
@@ -1241,7 +1239,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 2,
-   "minute": 76,
+   "minute": 81,
    "period": 2
   },
   {
@@ -1253,7 +1251,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 60,
+   "minute": 65,
    "period": 2
   },
   {
