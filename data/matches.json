@@ -1229,7 +1229,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 2,
-   "minute": 31,
+   "minute": 36,
    "period": 1
   },
   {
@@ -1241,7 +1241,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 2,
-   "minute": 14,
+   "minute": 19,
    "period": 1
   },
   {
@@ -1250,7 +1250,11 @@
    "kickoff": "2026-12-11T20:00Z",
    "home": "Elche",
    "away": "Sevilla",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 2,
+   "period": 1
   },
   {
    "id": "401888221",
