@@ -1216,11 +1216,9 @@
    "kickoff": "2026-12-11T17:00Z",
    "home": "Çorum FK",
    "away": "Amed SFK",
-   "status": "live",
+   "status": "finished",
    "homeScore": 0,
-   "awayScore": 4,
-   "minute": 89,
-   "period": 2
+   "awayScore": 4
   },
   {
    "id": "401884704",
