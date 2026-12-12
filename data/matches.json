@@ -1299,7 +1299,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 4,
-   "minute": 72,
+   "minute": 77,
    "period": 2
   },
   {
@@ -1311,7 +1311,7 @@
    "status": "live",
    "homeScore": 4,
    "awayScore": 1,
-   "minute": 76,
+   "minute": 81,
    "period": 2
   },
   {
@@ -1323,7 +1323,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 1,
-   "minute": 76,
+   "minute": 81,
    "period": 2
   },
   {
@@ -1335,7 +1335,7 @@
    "status": "live",
    "homeScore": 4,
    "awayScore": 2,
-   "minute": 75,
+   "minute": 80,
    "period": 2
   },
   {
@@ -1347,7 +1347,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 46,
+   "minute": 51,
    "period": 2
   },
   {
@@ -1359,7 +1359,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 3,
-   "minute": 48,
+   "minute": 53,
    "period": 2
   },
   {
@@ -1371,9 +1371,8 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 2,
-   "minute": 45,
-   "period": 1,
-   "paused": true
+   "minute": 49,
+   "period": 2
   },
   {
    "id": "401882767",
@@ -1397,7 +1396,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 5,
+   "minute": 10,
    "period": 1
   },
   {
