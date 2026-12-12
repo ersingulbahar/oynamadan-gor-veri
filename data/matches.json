@@ -1389,7 +1389,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 1,
-   "minute": 46,
+   "minute": 51,
    "period": 2
   },
   {
@@ -1401,7 +1401,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 1,
-   "minute": 34,
+   "minute": 39,
    "period": 1
   },
   {
@@ -1412,8 +1412,8 @@
    "away": "Barcelona",
    "status": "live",
    "homeScore": 0,
-   "awayScore": 1,
-   "minute": 33,
+   "awayScore": 2,
+   "minute": 38,
    "period": 1
   },
   {
@@ -1424,8 +1424,8 @@
    "away": "Eintracht Frankfurt",
    "status": "live",
    "homeScore": 1,
-   "awayScore": 0,
-   "minute": 35,
+   "awayScore": 1,
+   "minute": 40,
    "period": 1
   },
   {
