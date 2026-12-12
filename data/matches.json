@@ -1289,7 +1289,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 54,
+   "minute": 59,
    "period": 2
   },
   {
@@ -1300,8 +1300,8 @@
    "away": "SV Elversberg",
    "status": "live",
    "homeScore": 0,
-   "awayScore": 0,
-   "minute": 40,
+   "awayScore": 1,
+   "minute": 45,
    "period": 1
   },
   {
@@ -1313,7 +1313,7 @@
    "status": "live",
    "homeScore": 3,
    "awayScore": 0,
-   "minute": 40,
+   "minute": 45,
    "period": 1
   },
   {
@@ -1325,7 +1325,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 40,
+   "minute": 45,
    "period": 1
   },
   {
@@ -1335,9 +1335,9 @@
    "home": "Borussia Dortmund",
    "away": "FC Augsburg",
    "status": "live",
-   "homeScore": 3,
+   "homeScore": 4,
    "awayScore": 0,
-   "minute": 41,
+   "minute": 45,
    "period": 1
   },
   {
@@ -1349,7 +1349,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 10,
+   "minute": 15,
    "period": 1
   },
   {
@@ -1360,8 +1360,8 @@
    "away": "Newcastle United",
    "status": "live",
    "homeScore": 0,
-   "awayScore": 2,
-   "minute": 10,
+   "awayScore": 3,
+   "minute": 15,
    "period": 1
   },
   {
@@ -1372,8 +1372,8 @@
    "away": "Brentford",
    "status": "live",
    "homeScore": 0,
-   "awayScore": 1,
-   "minute": 10,
+   "awayScore": 2,
+   "minute": 15,
    "period": 1
   },
   {
