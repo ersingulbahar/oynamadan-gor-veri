@@ -1258,8 +1258,8 @@
    "away": "Kasimpasa",
    "status": "live",
    "homeScore": 0,
-   "awayScore": 0,
-   "minute": 5,
+   "awayScore": 1,
+   "minute": 10,
    "period": 1
   },
   {
