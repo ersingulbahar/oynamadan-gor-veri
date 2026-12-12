@@ -1269,7 +1269,7 @@
    "status": "live",
    "homeScore": 3,
    "awayScore": 2,
-   "minute": 65,
+   "minute": 70,
    "period": 2
   },
   {
@@ -1281,7 +1281,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 2,
-   "minute": 64,
+   "minute": 69,
    "period": 2
   },
   {
@@ -1293,7 +1293,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 26,
+   "minute": 31,
    "period": 1
   },
   {
@@ -1302,7 +1302,11 @@
    "kickoff": "2026-12-12T14:30Z",
    "home": "SC Paderborn 07",
    "away": "SV Elversberg",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 1,
+   "period": 1
   },
   {
    "id": "401884703",
