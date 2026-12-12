@@ -1379,7 +1379,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 4,
-   "minute": 86,
+   "minute": 90,
    "period": 2
   },
   {
@@ -1390,9 +1390,10 @@
    "away": "Sassuolo",
    "status": "live",
    "homeScore": 0,
-   "awayScore": 2,
+   "awayScore": 1,
    "minute": 45,
-   "period": 1
+   "period": 1,
+   "paused": true
   },
   {
    "id": "401878742",
@@ -1403,7 +1404,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 15,
+   "minute": 19,
    "period": 1
   },
   {
@@ -1414,8 +1415,8 @@
    "away": "Barcelona",
    "status": "live",
    "homeScore": 0,
-   "awayScore": 0,
-   "minute": 13,
+   "awayScore": 1,
+   "minute": 18,
    "period": 1
   },
   {
@@ -1427,7 +1428,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 15,
+   "minute": 20,
    "period": 1
   },
   {
