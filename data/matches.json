@@ -1289,7 +1289,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 59,
+   "minute": 64,
    "period": 2
   },
   {
@@ -1300,7 +1300,7 @@
    "away": "SV Elversberg",
    "status": "live",
    "homeScore": 0,
-   "awayScore": 1,
+   "awayScore": 2,
    "minute": 45,
    "period": 1
   },
@@ -1312,9 +1312,10 @@
    "away": "RB Leipzig",
    "status": "live",
    "homeScore": 3,
-   "awayScore": 0,
+   "awayScore": 1,
    "minute": 45,
-   "period": 1
+   "period": 1,
+   "paused": true
   },
   {
    "id": "401884708",
@@ -1326,7 +1327,8 @@
    "homeScore": 1,
    "awayScore": 0,
    "minute": 45,
-   "period": 1
+   "period": 1,
+   "paused": true
   },
   {
    "id": "401884709",
@@ -1338,7 +1340,8 @@
    "homeScore": 4,
    "awayScore": 0,
    "minute": 45,
-   "period": 1
+   "period": 1,
+   "paused": true
   },
   {
    "id": "401878743",
@@ -1349,7 +1352,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 15,
+   "minute": 20,
    "period": 1
   },
   {
@@ -1361,7 +1364,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 3,
-   "minute": 15,
+   "minute": 20,
    "period": 1
   },
   {
@@ -1373,7 +1376,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 2,
-   "minute": 15,
+   "minute": 20,
    "period": 1
   },
   {
@@ -1382,7 +1385,11 @@
    "kickoff": "2026-12-12T15:15Z",
    "home": "Villarreal",
    "away": "Rayo Vallecano",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 5,
+   "period": 1
   },
   {
    "id": "401888227",
