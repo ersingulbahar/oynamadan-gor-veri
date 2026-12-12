@@ -1299,7 +1299,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 4,
-   "minute": 57,
+   "minute": 62,
    "period": 2
   },
   {
@@ -1311,7 +1311,7 @@
    "status": "live",
    "homeScore": 3,
    "awayScore": 1,
-   "minute": 61,
+   "minute": 66,
    "period": 2
   },
   {
@@ -1321,9 +1321,9 @@
    "home": "VfB Stuttgart",
    "away": "1. FC Union Berlin",
    "status": "live",
-   "homeScore": 1,
+   "homeScore": 2,
    "awayScore": 0,
-   "minute": 60,
+   "minute": 65,
    "period": 2
   },
   {
@@ -1335,7 +1335,7 @@
    "status": "live",
    "homeScore": 4,
    "awayScore": 1,
-   "minute": 60,
+   "minute": 65,
    "period": 2
   },
   {
@@ -1374,7 +1374,8 @@
    "homeScore": 0,
    "awayScore": 2,
    "minute": 45,
-   "period": 1
+   "period": 1,
+   "paused": true
   },
   {
    "id": "401882767",
@@ -1385,7 +1386,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 35,
+   "minute": 40,
    "period": 1
   },
   {
