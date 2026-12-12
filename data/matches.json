@@ -1339,7 +1339,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 71,
+   "minute": 76,
    "period": 2
   },
   {
@@ -1351,7 +1351,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 3,
-   "minute": 73,
+   "minute": 77,
    "period": 2
   },
   {
@@ -1363,7 +1363,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 2,
-   "minute": 69,
+   "minute": 73,
    "period": 2
   },
   {
@@ -1375,7 +1375,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 58,
+   "minute": 63,
    "period": 2
   },
   {
@@ -1386,8 +1386,8 @@
    "away": "Galatasaray",
    "status": "live",
    "homeScore": 0,
-   "awayScore": 1,
-   "minute": 30,
+   "awayScore": 3,
+   "minute": 35,
    "period": 1
   },
   {
