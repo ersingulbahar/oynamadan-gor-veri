@@ -1386,11 +1386,9 @@
    "kickoff": "2026-12-12T17:00Z",
    "home": "Lecce",
    "away": "Sassuolo",
-   "status": "live",
+   "status": "finished",
    "homeScore": 0,
-   "awayScore": 1,
-   "minute": 90,
-   "period": 2
+   "awayScore": 1
   },
   {
    "id": "401878742",
@@ -1399,9 +1397,9 @@
    "home": "Manchester City",
    "away": "Chelsea",
    "status": "live",
-   "homeScore": 1,
+   "homeScore": 2,
    "awayScore": 1,
-   "minute": 62,
+   "minute": 68,
    "period": 2
   },
   {
@@ -1413,7 +1411,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 3,
-   "minute": 63,
+   "minute": 68,
    "period": 2
   },
   {
@@ -1423,9 +1421,9 @@
    "home": "Borussia Mönchengladbach",
    "away": "Eintracht Frankfurt",
    "status": "live",
-   "homeScore": 1,
+   "homeScore": 2,
    "awayScore": 1,
-   "minute": 65,
+   "minute": 71,
    "period": 2
   },
   {
