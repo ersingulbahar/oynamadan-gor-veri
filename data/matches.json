@@ -1378,8 +1378,8 @@
    "away": "Galatasaray",
    "status": "live",
    "homeScore": 0,
-   "awayScore": 3,
-   "minute": 81,
+   "awayScore": 4,
+   "minute": 86,
    "period": 2
   },
   {
@@ -1390,8 +1390,8 @@
    "away": "Sassuolo",
    "status": "live",
    "homeScore": 0,
-   "awayScore": 1,
-   "minute": 40,
+   "awayScore": 2,
+   "minute": 45,
    "period": 1
   },
   {
@@ -1403,7 +1403,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 10,
+   "minute": 15,
    "period": 1
   },
   {
@@ -1415,7 +1415,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 8,
+   "minute": 13,
    "period": 1
   },
   {
@@ -1427,7 +1427,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 10,
+   "minute": 15,
    "period": 1
   },
   {
