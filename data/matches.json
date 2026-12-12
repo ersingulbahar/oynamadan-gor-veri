@@ -1376,11 +1376,9 @@
    "kickoff": "2026-12-12T16:00Z",
    "home": "Eyupspor",
    "away": "Galatasaray",
-   "status": "live",
+   "status": "finished",
    "homeScore": 0,
-   "awayScore": 4,
-   "minute": 90,
-   "period": 2
+   "awayScore": 4
   },
   {
    "id": "401874982",
@@ -1403,8 +1401,8 @@
    "away": "Chelsea",
    "status": "live",
    "homeScore": 0,
-   "awayScore": 0,
-   "minute": 19,
+   "awayScore": 1,
+   "minute": 24,
    "period": 1
   },
   {
@@ -1416,7 +1414,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 1,
-   "minute": 18,
+   "minute": 23,
    "period": 1
   },
   {
@@ -1428,7 +1426,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 20,
+   "minute": 25,
    "period": 1
   },
   {
