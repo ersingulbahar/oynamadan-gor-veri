@@ -1269,7 +1269,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 0,
-   "minute": 29,
+   "minute": 34,
    "period": 1
   },
   {
@@ -1280,8 +1280,8 @@
    "away": "Samsunspor",
    "status": "live",
    "homeScore": 0,
-   "awayScore": 0,
-   "minute": 31,
+   "awayScore": 1,
+   "minute": 36,
    "period": 1
   },
   {
