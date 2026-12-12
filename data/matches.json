@@ -1427,9 +1427,9 @@
    "home": "Como",
    "away": "Bologna",
    "status": "live",
-   "homeScore": 1,
+   "homeScore": 2,
    "awayScore": 1,
-   "minute": 72,
+   "minute": 77,
    "period": 2
   },
   {
@@ -1441,7 +1441,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 1,
-   "minute": 54,
+   "minute": 59,
    "period": 2
   },
   {
