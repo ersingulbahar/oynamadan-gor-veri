@@ -1256,11 +1256,9 @@
    "kickoff": "2026-12-12T10:30Z",
    "home": "Erzurum BB",
    "away": "Kasimpasa",
-   "status": "live",
+   "status": "finished",
    "homeScore": 0,
-   "awayScore": 1,
-   "minute": 90,
-   "period": 2
+   "awayScore": 1
   },
   {
    "id": "401882771",
