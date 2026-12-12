@@ -1426,11 +1426,9 @@
    "kickoff": "2026-12-12T19:45Z",
    "home": "Como",
    "away": "Bologna",
-   "status": "live",
+   "status": "finished",
    "homeScore": 2,
-   "awayScore": 1,
-   "minute": 90,
-   "period": 2
+   "awayScore": 1
   },
   {
    "id": "401882775",
@@ -1441,7 +1439,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 1,
-   "minute": 74,
+   "minute": 79,
    "period": 2
   },
   {
