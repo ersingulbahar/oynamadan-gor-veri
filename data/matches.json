@@ -1399,7 +1399,7 @@
    "status": "live",
    "homeScore": 3,
    "awayScore": 3,
-   "minute": 87,
+   "minute": 90,
    "period": 2
   },
   {
@@ -1411,7 +1411,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 6,
-   "minute": 88,
+   "minute": 90,
    "period": 2
   },
   {
@@ -1420,11 +1420,9 @@
    "kickoff": "2026-12-12T17:30Z",
    "home": "Borussia Mönchengladbach",
    "away": "Eintracht Frankfurt",
-   "status": "live",
+   "status": "finished",
    "homeScore": 2,
-   "awayScore": 2,
-   "minute": 90,
-   "period": 2
+   "awayScore": 2
   },
   {
    "id": "401874821",
