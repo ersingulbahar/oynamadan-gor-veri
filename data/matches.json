@@ -1408,11 +1408,9 @@
    "kickoff": "2026-12-12T17:30Z",
    "home": "Málaga",
    "away": "Barcelona",
-   "status": "live",
+   "status": "finished",
    "homeScore": 0,
-   "awayScore": 6,
-   "minute": 90,
-   "period": 2
+   "awayScore": 6
   },
   {
    "id": "401884705",
