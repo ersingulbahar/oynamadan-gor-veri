@@ -1289,7 +1289,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 85,
+   "minute": 90,
    "period": 2
   },
   {
@@ -1300,8 +1300,8 @@
    "away": "SV Elversberg",
    "status": "live",
    "homeScore": 0,
-   "awayScore": 2,
-   "minute": 48,
+   "awayScore": 4,
+   "minute": 52,
    "period": 2
   },
   {
@@ -1313,7 +1313,7 @@
    "status": "live",
    "homeScore": 3,
    "awayScore": 1,
-   "minute": 51,
+   "minute": 56,
    "period": 2
   },
   {
@@ -1325,7 +1325,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 50,
+   "minute": 55,
    "period": 2
   },
   {
@@ -1337,7 +1337,7 @@
    "status": "live",
    "homeScore": 4,
    "awayScore": 1,
-   "minute": 49,
+   "minute": 55,
    "period": 2
   },
   {
@@ -1349,7 +1349,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 40,
+   "minute": 45,
    "period": 1
   },
   {
@@ -1361,7 +1361,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 3,
-   "minute": 40,
+   "minute": 45,
    "period": 1
   },
   {
@@ -1373,7 +1373,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 2,
-   "minute": 40,
+   "minute": 45,
    "period": 1
   },
   {
@@ -1385,7 +1385,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 26,
+   "minute": 31,
    "period": 1
   },
   {
