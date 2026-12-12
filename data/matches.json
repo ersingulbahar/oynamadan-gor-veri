@@ -1379,7 +1379,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 3,
-   "minute": 71,
+   "minute": 76,
    "period": 2
   },
   {
@@ -1391,7 +1391,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 30,
+   "minute": 35,
    "period": 1
   },
   {
@@ -1400,7 +1400,11 @@
    "kickoff": "2026-12-12T17:30Z",
    "home": "Manchester City",
    "away": "Chelsea",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 4,
+   "period": 1
   },
   {
    "id": "401882770",
@@ -1408,7 +1412,11 @@
    "kickoff": "2026-12-12T17:30Z",
    "home": "Málaga",
    "away": "Barcelona",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 3,
+   "period": 1
   },
   {
    "id": "401884705",
@@ -1416,7 +1424,11 @@
    "kickoff": "2026-12-12T17:30Z",
    "home": "Borussia Mönchengladbach",
    "away": "Eintracht Frankfurt",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 5,
+   "period": 1
   },
   {
    "id": "401874821",
