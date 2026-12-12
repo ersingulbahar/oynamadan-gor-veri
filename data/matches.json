@@ -1389,7 +1389,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 1,
-   "minute": 81,
+   "minute": 86,
    "period": 2
   },
   {
@@ -1399,9 +1399,9 @@
    "home": "Manchester City",
    "away": "Chelsea",
    "status": "live",
-   "homeScore": 0,
+   "homeScore": 1,
    "awayScore": 1,
-   "minute": 48,
+   "minute": 53,
    "period": 2
   },
   {
@@ -1413,7 +1413,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 3,
-   "minute": 47,
+   "minute": 53,
    "period": 2
   },
   {
@@ -1425,7 +1425,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 1,
-   "minute": 51,
+   "minute": 56,
    "period": 2
   },
   {
