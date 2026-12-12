@@ -1401,7 +1401,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 1,
-   "minute": 60,
+   "minute": 62,
    "period": 2
   },
   {
@@ -1413,7 +1413,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 3,
-   "minute": 60,
+   "minute": 63,
    "period": 2
   },
   {
@@ -1425,7 +1425,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 1,
-   "minute": 63,
+   "minute": 65,
    "period": 2
   },
   {
