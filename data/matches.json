@@ -1266,7 +1266,11 @@
    "kickoff": "2026-12-12T13:00Z",
    "home": "Levante",
    "away": "Alavés",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 4,
+   "period": 1
   },
   {
    "id": "401888226",
@@ -1277,7 +1281,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 2,
+   "minute": 6,
    "period": 1
   },
   {
