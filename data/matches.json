@@ -1286,11 +1286,9 @@
    "kickoff": "2026-12-12T14:00Z",
    "home": "Cagliari",
    "away": "Venezia",
-   "status": "live",
+   "status": "finished",
    "homeScore": 0,
-   "awayScore": 0,
-   "minute": 90,
-   "period": 2
+   "awayScore": 0
   },
   {
    "id": "401884701",
@@ -1301,7 +1299,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 4,
-   "minute": 52,
+   "minute": 57,
    "period": 2
   },
   {
@@ -1313,7 +1311,7 @@
    "status": "live",
    "homeScore": 3,
    "awayScore": 1,
-   "minute": 56,
+   "minute": 61,
    "period": 2
   },
   {
@@ -1325,7 +1323,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 55,
+   "minute": 60,
    "period": 2
   },
   {
@@ -1337,7 +1335,7 @@
    "status": "live",
    "homeScore": 4,
    "awayScore": 1,
-   "minute": 55,
+   "minute": 60,
    "period": 2
   },
   {
@@ -1350,7 +1348,8 @@
    "homeScore": 0,
    "awayScore": 0,
    "minute": 45,
-   "period": 1
+   "period": 1,
+   "paused": true
   },
   {
    "id": "401878744",
@@ -1362,7 +1361,8 @@
    "homeScore": 0,
    "awayScore": 3,
    "minute": 45,
-   "period": 1
+   "period": 1,
+   "paused": true
   },
   {
    "id": "401879206",
@@ -1385,7 +1385,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 31,
+   "minute": 35,
    "period": 1
   },
   {
