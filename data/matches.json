@@ -1289,7 +1289,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 80,
+   "minute": 85,
    "period": 2
   },
   {
@@ -1301,9 +1301,8 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 2,
-   "minute": 45,
-   "period": 1,
-   "paused": true
+   "minute": 48,
+   "period": 2
   },
   {
    "id": "401884703",
@@ -1314,7 +1313,7 @@
    "status": "live",
    "homeScore": 3,
    "awayScore": 1,
-   "minute": 46,
+   "minute": 51,
    "period": 2
   },
   {
@@ -1326,9 +1325,8 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 45,
-   "period": 1,
-   "paused": true
+   "minute": 50,
+   "period": 2
   },
   {
    "id": "401884709",
@@ -1338,10 +1336,9 @@
    "away": "FC Augsburg",
    "status": "live",
    "homeScore": 4,
-   "awayScore": 0,
-   "minute": 45,
-   "period": 1,
-   "paused": true
+   "awayScore": 1,
+   "minute": 49,
+   "period": 2
   },
   {
    "id": "401878743",
@@ -1352,7 +1349,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 35,
+   "minute": 40,
    "period": 1
   },
   {
@@ -1364,7 +1361,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 3,
-   "minute": 35,
+   "minute": 40,
    "period": 1
   },
   {
@@ -1376,7 +1373,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 2,
-   "minute": 35,
+   "minute": 40,
    "period": 1
   },
   {
@@ -1388,7 +1385,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 21,
+   "minute": 26,
    "period": 1
   },
   {
