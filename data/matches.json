@@ -1268,7 +1268,7 @@
    "away": "Alavés",
    "status": "live",
    "homeScore": 3,
-   "awayScore": 2,
+   "awayScore": 3,
    "minute": 90,
    "period": 2
   },
@@ -1291,9 +1291,8 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 45,
-   "period": 1,
-   "paused": true
+   "minute": 49,
+   "period": 2
   },
   {
    "id": "401884701",
@@ -1304,7 +1303,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 31,
+   "minute": 35,
    "period": 1
   },
   {
@@ -1314,9 +1313,9 @@
    "home": "FC Cologne",
    "away": "RB Leipzig",
    "status": "live",
-   "homeScore": 1,
+   "homeScore": 2,
    "awayScore": 0,
-   "minute": 31,
+   "minute": 35,
    "period": 1
   },
   {
@@ -1328,7 +1327,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 30,
+   "minute": 35,
    "period": 1
   },
   {
@@ -1340,7 +1339,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 0,
-   "minute": 31,
+   "minute": 35,
    "period": 1
   },
   {
@@ -1352,7 +1351,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 1,
+   "minute": 5,
    "period": 1
   },
   {
@@ -1361,7 +1360,11 @@
    "kickoff": "2026-12-12T15:00Z",
    "home": "Ipswich Town",
    "away": "Newcastle United",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 1,
+   "minute": 5,
+   "period": 1
   },
   {
    "id": "401879206",
@@ -1369,7 +1372,11 @@
    "kickoff": "2026-12-12T15:00Z",
    "home": "Fulham",
    "away": "Brentford",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 5,
+   "period": 1
   },
   {
    "id": "401882767",
