@@ -1389,7 +1389,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 1,
-   "minute": 61,
+   "minute": 65,
    "period": 2
   },
   {
@@ -1402,7 +1402,8 @@
    "homeScore": 0,
    "awayScore": 1,
    "minute": 45,
-   "period": 1
+   "period": 1,
+   "paused": true
   },
   {
    "id": "401882770",
@@ -1412,9 +1413,10 @@
    "away": "Barcelona",
    "status": "live",
    "homeScore": 0,
-   "awayScore": 2,
+   "awayScore": 3,
    "minute": 45,
-   "period": 1
+   "period": 1,
+   "paused": true
   },
   {
    "id": "401884705",
