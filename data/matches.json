@@ -1299,7 +1299,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 4,
-   "minute": 68,
+   "minute": 72,
    "period": 2
   },
   {
@@ -1309,9 +1309,9 @@
    "home": "FC Cologne",
    "away": "RB Leipzig",
    "status": "live",
-   "homeScore": 3,
+   "homeScore": 4,
    "awayScore": 1,
-   "minute": 72,
+   "minute": 76,
    "period": 2
   },
   {
@@ -1322,8 +1322,8 @@
    "away": "1. FC Union Berlin",
    "status": "live",
    "homeScore": 2,
-   "awayScore": 0,
-   "minute": 71,
+   "awayScore": 1,
+   "minute": 76,
    "period": 2
   },
   {
@@ -1335,7 +1335,7 @@
    "status": "live",
    "homeScore": 4,
    "awayScore": 2,
-   "minute": 70,
+   "minute": 75,
    "period": 2
   },
   {
@@ -1347,9 +1347,8 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 45,
-   "period": 1,
-   "paused": true
+   "minute": 46,
+   "period": 2
   },
   {
    "id": "401878744",
@@ -1360,9 +1359,8 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 3,
-   "minute": 45,
-   "period": 1,
-   "paused": true
+   "minute": 48,
+   "period": 2
   },
   {
    "id": "401879206",
@@ -1387,7 +1385,8 @@
    "homeScore": 1,
    "awayScore": 0,
    "minute": 45,
-   "period": 1
+   "period": 1,
+   "paused": true
   },
   {
    "id": "401888227",
@@ -1395,7 +1394,11 @@
    "kickoff": "2026-12-12T16:00Z",
    "home": "Eyupspor",
    "away": "Galatasaray",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 5,
+   "period": 1
   },
   {
    "id": "401874982",
