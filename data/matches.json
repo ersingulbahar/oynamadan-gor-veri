@@ -1278,11 +1278,9 @@
    "kickoff": "2026-12-12T13:00Z",
    "home": "Alanyaspor",
    "away": "Samsunspor",
-   "status": "live",
+   "status": "finished",
    "homeScore": 1,
-   "awayScore": 2,
-   "minute": 90,
-   "period": 2
+   "awayScore": 2
   },
   {
    "id": "401874820",
@@ -1306,7 +1304,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 25,
+   "minute": 31,
    "period": 1
   },
   {
@@ -1318,7 +1316,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 26,
+   "minute": 31,
    "period": 1
   },
   {
@@ -1330,7 +1328,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 25,
+   "minute": 30,
    "period": 1
   },
   {
@@ -1340,9 +1338,9 @@
    "home": "Borussia Dortmund",
    "away": "FC Augsburg",
    "status": "live",
-   "homeScore": 1,
+   "homeScore": 2,
    "awayScore": 0,
-   "minute": 26,
+   "minute": 31,
    "period": 1
   },
   {
@@ -1351,7 +1349,11 @@
    "kickoff": "2026-12-12T15:00Z",
    "home": "Liverpool",
    "away": "Leeds United",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 1,
+   "period": 1
   },
   {
    "id": "401878744",
