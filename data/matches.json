@@ -1268,8 +1268,8 @@
    "away": "Alavés",
    "status": "live",
    "homeScore": 3,
-   "awayScore": 1,
-   "minute": 60,
+   "awayScore": 2,
+   "minute": 65,
    "period": 2
   },
   {
@@ -1279,9 +1279,9 @@
    "home": "Alanyaspor",
    "away": "Samsunspor",
    "status": "live",
-   "homeScore": 0,
+   "homeScore": 1,
    "awayScore": 2,
-   "minute": 59,
+   "minute": 64,
    "period": 2
   },
   {
@@ -1293,7 +1293,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 21,
+   "minute": 26,
    "period": 1
   },
   {
