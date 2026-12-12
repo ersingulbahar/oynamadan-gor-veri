@@ -1429,7 +1429,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 15,
+   "minute": 19,
    "period": 1
   },
   {
@@ -1438,7 +1438,11 @@
    "kickoff": "2026-12-12T20:00Z",
    "home": "Real Betis",
    "away": "Racing Santander",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 2,
+   "period": 1
   },
   {
    "id": "401888222",
