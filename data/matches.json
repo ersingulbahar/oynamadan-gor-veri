@@ -1398,8 +1398,8 @@
    "away": "Chelsea",
    "status": "live",
    "homeScore": 2,
-   "awayScore": 2,
-   "minute": 78,
+   "awayScore": 3,
+   "minute": 82,
    "period": 2
   },
   {
@@ -1410,8 +1410,8 @@
    "away": "Barcelona",
    "status": "live",
    "homeScore": 0,
-   "awayScore": 4,
-   "minute": 78,
+   "awayScore": 5,
+   "minute": 83,
    "period": 2
   },
   {
@@ -1423,7 +1423,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 2,
-   "minute": 81,
+   "minute": 86,
    "period": 2
   },
   {
