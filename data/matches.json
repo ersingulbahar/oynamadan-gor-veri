@@ -1292,7 +1292,11 @@
    "kickoff": "2026-12-12T14:00Z",
    "home": "Cagliari",
    "away": "Venezia",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 1,
+   "period": 1
   },
   {
    "id": "401884701",
