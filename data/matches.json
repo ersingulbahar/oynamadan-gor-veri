@@ -1366,11 +1366,9 @@
    "kickoff": "2026-12-12T15:15Z",
    "home": "Villarreal",
    "away": "Rayo Vallecano",
-   "status": "live",
+   "status": "finished",
    "homeScore": 2,
-   "awayScore": 0,
-   "minute": 90,
-   "period": 2
+   "awayScore": 0
   },
   {
    "id": "401888227",
@@ -1381,7 +1379,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 3,
-   "minute": 46,
+   "minute": 51,
    "period": 2
   },
   {
@@ -1393,7 +1391,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 4,
+   "minute": 9,
    "period": 1
   },
   {
