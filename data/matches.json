@@ -1336,11 +1336,9 @@
    "kickoff": "2026-12-12T15:00Z",
    "home": "Liverpool",
    "away": "Leeds United",
-   "status": "live",
+   "status": "finished",
    "homeScore": 0,
-   "awayScore": 0,
-   "minute": 90,
-   "period": 2
+   "awayScore": 0
   },
   {
    "id": "401878744",
@@ -1348,11 +1346,9 @@
    "kickoff": "2026-12-12T15:00Z",
    "home": "Ipswich Town",
    "away": "Newcastle United",
-   "status": "live",
+   "status": "finished",
    "homeScore": 0,
-   "awayScore": 3,
-   "minute": 90,
-   "period": 2
+   "awayScore": 3
   },
   {
    "id": "401879206",
@@ -1363,7 +1359,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 2,
-   "minute": 89,
+   "minute": 90,
    "period": 2
   },
   {
@@ -1375,7 +1371,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 78,
+   "minute": 82,
    "period": 2
   },
   {
