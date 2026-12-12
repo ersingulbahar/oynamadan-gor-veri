@@ -1296,11 +1296,9 @@
    "kickoff": "2026-12-12T14:30Z",
    "home": "SC Paderborn 07",
    "away": "SV Elversberg",
-   "status": "live",
+   "status": "finished",
    "homeScore": 1,
-   "awayScore": 4,
-   "minute": 90,
-   "period": 2
+   "awayScore": 4
   },
   {
    "id": "401884703",
@@ -1318,11 +1316,9 @@
    "kickoff": "2026-12-12T14:30Z",
    "home": "VfB Stuttgart",
    "away": "1. FC Union Berlin",
-   "status": "live",
+   "status": "finished",
    "homeScore": 2,
-   "awayScore": 1,
-   "minute": 90,
-   "period": 2
+   "awayScore": 1
   },
   {
    "id": "401884709",
@@ -1330,11 +1326,9 @@
    "kickoff": "2026-12-12T14:30Z",
    "home": "Borussia Dortmund",
    "away": "FC Augsburg",
-   "status": "live",
+   "status": "finished",
    "homeScore": 4,
-   "awayScore": 2,
-   "minute": 90,
-   "period": 2
+   "awayScore": 2
   },
   {
    "id": "401878743",
@@ -1345,7 +1339,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 66,
+   "minute": 71,
    "period": 2
   },
   {
@@ -1357,7 +1351,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 3,
-   "minute": 67,
+   "minute": 73,
    "period": 2
   },
   {
@@ -1369,7 +1363,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 2,
-   "minute": 63,
+   "minute": 69,
    "period": 2
   },
   {
@@ -1381,7 +1375,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 53,
+   "minute": 58,
    "period": 2
   },
   {
@@ -1393,7 +1387,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 1,
-   "minute": 25,
+   "minute": 30,
    "period": 1
   },
   {
