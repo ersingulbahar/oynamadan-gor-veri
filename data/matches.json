@@ -1356,11 +1356,9 @@
    "kickoff": "2026-12-12T15:00Z",
    "home": "Fulham",
    "away": "Brentford",
-   "status": "live",
+   "status": "finished",
    "homeScore": 0,
-   "awayScore": 2,
-   "minute": 90,
-   "period": 2
+   "awayScore": 2
   },
   {
    "id": "401882767",
@@ -1371,7 +1369,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 82,
+   "minute": 88,
    "period": 2
   },
   {
