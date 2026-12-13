@@ -1609,7 +1609,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 2,
-   "minute": 54,
+   "minute": 59,
    "period": 2
   },
   {
@@ -1622,7 +1622,8 @@
    "homeScore": 1,
    "awayScore": 0,
    "minute": 45,
-   "period": 1
+   "period": 1,
+   "paused": true
   },
   {
    "id": "401875028",
@@ -1630,7 +1631,11 @@
    "kickoff": "2026-12-13T19:45Z",
    "home": "Napoli",
    "away": "AC Milan",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 5,
+   "period": 1
   },
   {
    "id": "401882769",
