@@ -1468,8 +1468,8 @@
    "away": "Valencia",
    "status": "live",
    "homeScore": 2,
-   "awayScore": 1,
-   "minute": 44,
+   "awayScore": 2,
+   "minute": 45,
    "period": 1
   },
   {
@@ -1481,7 +1481,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 44,
+   "minute": 45,
    "period": 1
   },
   {
@@ -1494,7 +1494,8 @@
    "homeScore": 1,
    "awayScore": 0,
    "minute": 45,
-   "period": 1
+   "period": 1,
+   "paused": true
   },
   {
    "id": "401874766",
