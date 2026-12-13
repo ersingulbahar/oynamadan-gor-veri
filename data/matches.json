@@ -1529,7 +1529,11 @@
    "kickoff": "2026-12-13T14:00Z",
    "home": "Arsenal",
    "away": "AFC Bournemouth",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 1,
+   "period": 1
   },
   {
    "id": "401884706",
