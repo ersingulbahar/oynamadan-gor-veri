@@ -1636,11 +1636,9 @@
    "kickoff": "2026-12-13T20:00Z",
    "home": "Real Madrid",
    "away": "Osasuna",
-   "status": "live",
+   "status": "finished",
    "homeScore": 5,
-   "awayScore": 0,
-   "minute": 90,
-   "period": 2
+   "awayScore": 0
   },
   {
    "id": "401888228",
