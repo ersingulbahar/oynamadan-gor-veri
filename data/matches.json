@@ -1506,11 +1506,9 @@
    "kickoff": "2026-12-13T14:00Z",
    "home": "Sunderland",
    "away": "Nottingham Forest",
-   "status": "live",
+   "status": "finished",
    "homeScore": 2,
-   "awayScore": 2,
-   "minute": 90,
-   "period": 2
+   "awayScore": 2
   },
   {
    "id": "401878745",
@@ -1518,11 +1516,9 @@
    "kickoff": "2026-12-13T14:00Z",
    "home": "Brighton & Hove Albion",
    "away": "Everton",
-   "status": "live",
+   "status": "finished",
    "homeScore": 2,
-   "awayScore": 1,
-   "minute": 90,
-   "period": 2
+   "awayScore": 1
   },
   {
    "id": "401878746",
@@ -1543,7 +1539,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 2,
-   "minute": 67,
+   "minute": 72,
    "period": 2
   },
   {
@@ -1555,7 +1551,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 38,
+   "minute": 44,
    "period": 1
   },
   {
