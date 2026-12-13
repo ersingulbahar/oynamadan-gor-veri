@@ -1457,9 +1457,9 @@
    "home": "Lazio",
    "away": "AS Roma",
    "status": "live",
-   "homeScore": 1,
+   "homeScore": 2,
    "awayScore": 1,
-   "minute": 70,
+   "minute": 76,
    "period": 2
   },
   {
@@ -1471,7 +1471,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 3,
+   "minute": 9,
    "period": 1
   },
   {
@@ -1483,7 +1483,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 3,
+   "minute": 8,
    "period": 1
   },
   {
@@ -1495,7 +1495,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 5,
+   "minute": 11,
    "period": 1
   },
   {
