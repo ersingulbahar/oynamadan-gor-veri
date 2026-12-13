@@ -1559,7 +1559,7 @@
    "status": "live",
    "homeScore": 3,
    "awayScore": 1,
-   "minute": 78,
+   "minute": 83,
    "period": 2
   },
   {
@@ -1570,8 +1570,8 @@
    "away": "Aston Villa",
    "status": "live",
    "homeScore": 0,
-   "awayScore": 2,
-   "minute": 49,
+   "awayScore": 3,
+   "minute": 54,
    "period": 2
   },
   {
@@ -1583,7 +1583,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 1,
-   "minute": 52,
+   "minute": 57,
    "period": 2
   },
   {
@@ -1595,7 +1595,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 40,
+   "minute": 45,
    "period": 1
   },
   {
@@ -1607,7 +1607,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 7,
+   "minute": 12,
    "period": 1
   },
   {
