@@ -1568,8 +1568,8 @@
    "away": "Aston Villa",
    "status": "live",
    "homeScore": 0,
-   "awayScore": 5,
-   "minute": 88,
+   "awayScore": 6,
+   "minute": 90,
    "period": 2
   },
   {
@@ -1578,11 +1578,9 @@
    "kickoff": "2026-12-13T16:30Z",
    "home": "TSG Hoffenheim",
    "away": "Bayern Munich",
-   "status": "live",
+   "status": "finished",
    "homeScore": 3,
-   "awayScore": 1,
-   "minute": 90,
-   "period": 2
+   "awayScore": 1
   },
   {
    "id": "401874761",
@@ -1593,7 +1591,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 64,
+   "minute": 69,
    "period": 2
   },
   {
@@ -1606,7 +1604,8 @@
    "homeScore": 1,
    "awayScore": 0,
    "minute": 45,
-   "period": 1
+   "period": 1,
+   "paused": true
   },
   {
    "id": "401884702",
