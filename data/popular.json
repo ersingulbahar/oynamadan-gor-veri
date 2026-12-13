@@ -2,40 +2,6 @@
  "cursor": "2026-12-13T05:50:37.451000Z",
  "coupons": [
   {
-   "id": "gYPNuQUo3q1jIPxwuiIY",
-   "name": "goztepe828202",
-   "picks": [
-    {
-     "m": "401888230",
-     "p": "draw",
-     "o": 6.47
-    },
-    {
-     "m": "401888233",
-     "p": "draw",
-     "o": 4.28
-    },
-    {
-     "m": "401875029",
-     "p": "away",
-     "o": 3.42
-    },
-    {
-     "m": "401879212",
-     "p": "draw",
-     "o": 3.36
-    }
-   ],
-   "odds": 318.21,
-   "stake": 200,
-   "createdAt": "2026-12-06T11:55:11.027000Z",
-   "likes": 0,
-   "tutar": 0,
-   "yatar": 0,
-   "riskli": 0,
-   "copies": 0
-  },
-  {
    "id": "MqjSIY1NhNrjrb9cRRIB",
    "name": "goztepe828202",
    "picks": [
@@ -87,18 +53,6 @@
    "away": 0,
    "stake": 200
   },
-  "401875029": {
-   "home": 0,
-   "draw": 0,
-   "away": 1,
-   "stake": 200
-  },
-  "401879212": {
-   "home": 0,
-   "draw": 1,
-   "away": 0,
-   "stake": 200
-  },
   "401882776": {
    "home": 1,
    "draw": 0,
@@ -126,18 +80,6 @@
   "401888225": {
    "home": 1,
    "draw": 0,
-   "away": 0,
-   "stake": 200
-  },
-  "401888230": {
-   "home": 0,
-   "draw": 1,
-   "away": 0,
-   "stake": 200
-  },
-  "401888233": {
-   "home": 0,
-   "draw": 1,
    "away": 0,
    "stake": 200
   }
