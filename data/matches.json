@@ -1596,11 +1596,9 @@
    "kickoff": "2026-12-13T17:30Z",
    "home": "Real Sociedad",
    "away": "Getafe",
-   "status": "live",
+   "status": "finished",
    "homeScore": 2,
-   "awayScore": 0,
-   "minute": 90,
-   "period": 2
+   "awayScore": 0
   },
   {
    "id": "401884702",
@@ -1624,7 +1622,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 25,
+   "minute": 31,
    "period": 1
   },
   {
