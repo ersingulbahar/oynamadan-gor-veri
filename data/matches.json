@@ -1469,7 +1469,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 2,
-   "minute": 88,
+   "minute": 90,
    "period": 2
   },
   {
@@ -1481,7 +1481,7 @@
    "status": "live",
    "homeScore": 3,
    "awayScore": 1,
-   "minute": 87,
+   "minute": 90,
    "period": 2
   },
   {
@@ -1490,11 +1490,9 @@
    "kickoff": "2026-12-13T13:00Z",
    "home": "Caykur Rizespor",
    "away": "Istanbul Basaksehir",
-   "status": "live",
+   "status": "finished",
    "homeScore": 2,
-   "awayScore": 0,
-   "minute": 90,
-   "period": 2
+   "awayScore": 0
   },
   {
    "id": "401874766",
@@ -1557,7 +1555,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 1,
-   "minute": 20,
+   "minute": 25,
    "period": 1
   },
   {
