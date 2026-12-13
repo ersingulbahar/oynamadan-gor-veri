@@ -1499,7 +1499,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 3,
-   "minute": 73,
+   "minute": 77,
    "period": 2
   },
   {
@@ -1511,7 +1511,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 2,
-   "minute": 71,
+   "minute": 76,
    "period": 2
   },
   {
@@ -1522,8 +1522,8 @@
    "away": "Everton",
    "status": "live",
    "homeScore": 2,
-   "awayScore": 0,
-   "minute": 71,
+   "awayScore": 1,
+   "minute": 76,
    "period": 2
   },
   {
@@ -1533,9 +1533,9 @@
    "home": "Arsenal",
    "away": "AFC Bournemouth",
    "status": "live",
-   "homeScore": 3,
+   "homeScore": 4,
    "awayScore": 1,
-   "minute": 73,
+   "minute": 78,
    "period": 2
   },
   {
@@ -1547,9 +1547,8 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 2,
-   "minute": 45,
-   "period": 1,
-   "paused": true
+   "minute": 46,
+   "period": 2
   },
   {
    "id": "401882774",
@@ -1560,7 +1559,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 14,
+   "minute": 18,
    "period": 1
   },
   {
