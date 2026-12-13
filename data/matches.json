@@ -1549,7 +1549,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 49,
+   "minute": 54,
    "period": 2
   },
   {
@@ -1561,7 +1561,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 1,
-   "minute": 23,
+   "minute": 29,
    "period": 1
   },
   {
@@ -1578,7 +1578,11 @@
    "kickoff": "2026-12-13T16:30Z",
    "home": "TSG Hoffenheim",
    "away": "Bayern Munich",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 1,
+   "period": 1
   },
   {
    "id": "401874761",
