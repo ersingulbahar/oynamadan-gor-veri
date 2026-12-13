@@ -1499,7 +1499,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 2,
-   "minute": 53,
+   "minute": 58,
    "period": 2
   },
   {
@@ -1510,8 +1510,8 @@
    "away": "Nottingham Forest",
    "status": "live",
    "homeScore": 1,
-   "awayScore": 1,
-   "minute": 51,
+   "awayScore": 2,
+   "minute": 56,
    "period": 2
   },
   {
@@ -1523,7 +1523,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 51,
+   "minute": 56,
    "period": 2
   },
   {
@@ -1533,9 +1533,9 @@
    "home": "Arsenal",
    "away": "AFC Bournemouth",
    "status": "live",
-   "homeScore": 2,
+   "homeScore": 3,
    "awayScore": 1,
-   "minute": 53,
+   "minute": 58,
    "period": 2
   },
   {
@@ -1547,7 +1547,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 2,
-   "minute": 41,
+   "minute": 45,
    "period": 1
   },
   {
