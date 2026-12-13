@@ -1549,7 +1549,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 79,
+   "minute": 85,
    "period": 2
   },
   {
@@ -1574,7 +1574,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 2,
-   "minute": 25,
+   "minute": 30,
    "period": 1
   },
   {
@@ -1585,8 +1585,8 @@
    "away": "Bayern Munich",
    "status": "live",
    "homeScore": 1,
-   "awayScore": 0,
-   "minute": 25,
+   "awayScore": 1,
+   "minute": 31,
    "period": 1
   },
   {
@@ -1595,7 +1595,11 @@
    "kickoff": "2026-12-13T17:00Z",
    "home": "Parma",
    "away": "Fiorentina",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 1,
+   "period": 1
   },
   {
    "id": "401882768",
