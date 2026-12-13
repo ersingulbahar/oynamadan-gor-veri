@@ -1568,8 +1568,8 @@
    "away": "Aston Villa",
    "status": "live",
    "homeScore": 0,
-   "awayScore": 3,
-   "minute": 79,
+   "awayScore": 5,
+   "minute": 83,
    "period": 2
   },
   {
@@ -1579,9 +1579,9 @@
    "home": "TSG Hoffenheim",
    "away": "Bayern Munich",
    "status": "live",
-   "homeScore": 2,
+   "homeScore": 3,
    "awayScore": 1,
-   "minute": 82,
+   "minute": 87,
    "period": 2
   },
   {
@@ -1593,7 +1593,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 54,
+   "minute": 59,
    "period": 2
   },
   {
@@ -1603,9 +1603,9 @@
    "home": "Real Sociedad",
    "away": "Getafe",
    "status": "live",
-   "homeScore": 0,
+   "homeScore": 1,
    "awayScore": 0,
-   "minute": 37,
+   "minute": 42,
    "period": 1
   },
   {
