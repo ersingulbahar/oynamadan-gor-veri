@@ -1559,7 +1559,7 @@
    "status": "live",
    "homeScore": 3,
    "awayScore": 1,
-   "minute": 88,
+   "minute": 90,
    "period": 2
   },
   {
@@ -1571,7 +1571,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 3,
-   "minute": 58,
+   "minute": 63,
    "period": 2
   },
   {
@@ -1581,9 +1581,9 @@
    "home": "TSG Hoffenheim",
    "away": "Bayern Munich",
    "status": "live",
-   "homeScore": 1,
+   "homeScore": 2,
    "awayScore": 1,
-   "minute": 62,
+   "minute": 67,
    "period": 2
   },
   {
@@ -1608,7 +1608,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 17,
+   "minute": 22,
    "period": 1
   },
   {
