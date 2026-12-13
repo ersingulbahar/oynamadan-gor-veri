@@ -1618,8 +1618,8 @@
    "away": "Manchester United",
    "status": "live",
    "homeScore": 2,
-   "awayScore": 0,
-   "minute": 78,
+   "awayScore": 1,
+   "minute": 83,
    "period": 2
   },
   {
@@ -1644,7 +1644,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 33,
+   "minute": 38,
    "period": 1
   },
   {
