@@ -1459,7 +1459,11 @@
    "kickoff": "2026-12-13T11:30Z",
    "home": "Lazio",
    "away": "AS Roma",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 3,
+   "period": 1
   },
   {
    "id": "401882776",
