@@ -1459,7 +1459,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 1,
-   "minute": 66,
+   "minute": 70,
    "period": 2
   },
   {
@@ -1468,7 +1468,11 @@
    "kickoff": "2026-12-13T13:00Z",
    "home": "Atlético Madrid",
    "away": "Valencia",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 3,
+   "period": 1
   },
   {
    "id": "401888224",
@@ -1476,7 +1480,11 @@
    "kickoff": "2026-12-13T13:00Z",
    "home": "Goztepe",
    "away": "Konyaspor",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 3,
+   "period": 1
   },
   {
    "id": "401888225",
@@ -1487,7 +1495,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 1,
+   "minute": 5,
    "period": 1
   },
   {
