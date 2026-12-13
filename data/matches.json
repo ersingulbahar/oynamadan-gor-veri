@@ -1499,9 +1499,8 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 2,
-   "minute": 45,
-   "period": 1,
-   "paused": true
+   "minute": 48,
+   "period": 2
   },
   {
    "id": "401878741",
@@ -1512,9 +1511,8 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 1,
-   "minute": 45,
-   "period": 1,
-   "paused": true
+   "minute": 46,
+   "period": 2
   },
   {
    "id": "401878745",
@@ -1525,9 +1523,8 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 45,
-   "period": 1,
-   "paused": true
+   "minute": 46,
+   "period": 2
   },
   {
    "id": "401878746",
@@ -1538,9 +1535,8 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 1,
-   "minute": 45,
-   "period": 1,
-   "paused": true
+   "minute": 48,
+   "period": 2
   },
   {
    "id": "401884706",
@@ -1550,8 +1546,8 @@
    "away": "SC Freiburg",
    "status": "live",
    "homeScore": 1,
-   "awayScore": 1,
-   "minute": 31,
+   "awayScore": 2,
+   "minute": 35,
    "period": 1
   },
   {
