@@ -1586,11 +1586,9 @@
    "kickoff": "2026-12-13T17:00Z",
    "home": "Parma",
    "away": "Fiorentina",
-   "status": "live",
+   "status": "finished",
    "homeScore": 1,
-   "awayScore": 0,
-   "minute": 90,
-   "period": 2
+   "awayScore": 0
   },
   {
    "id": "401882768",
@@ -1601,7 +1599,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 56,
+   "minute": 61,
    "period": 2
   },
   {
@@ -1613,7 +1611,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 19,
+   "minute": 24,
    "period": 1
   },
   {
