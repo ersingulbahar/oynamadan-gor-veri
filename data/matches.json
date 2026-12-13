@@ -1469,7 +1469,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 2,
-   "minute": 72,
+   "minute": 78,
    "period": 2
   },
   {
@@ -1479,9 +1479,9 @@
    "home": "Goztepe",
    "away": "Konyaspor",
    "status": "live",
-   "homeScore": 2,
+   "homeScore": 3,
    "awayScore": 1,
-   "minute": 72,
+   "minute": 77,
    "period": 2
   },
   {
@@ -1493,7 +1493,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 0,
-   "minute": 77,
+   "minute": 82,
    "period": 2
   },
   {
@@ -1505,7 +1505,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 2,
-   "minute": 35,
+   "minute": 40,
    "period": 1
   },
   {
@@ -1517,7 +1517,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 35,
+   "minute": 40,
    "period": 1
   },
   {
@@ -1529,7 +1529,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 35,
+   "minute": 40,
    "period": 1
   },
   {
@@ -1541,7 +1541,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 1,
-   "minute": 35,
+   "minute": 40,
    "period": 1
   },
   {
@@ -1552,8 +1552,8 @@
    "away": "SC Freiburg",
    "status": "live",
    "homeScore": 1,
-   "awayScore": 0,
-   "minute": 5,
+   "awayScore": 1,
+   "minute": 11,
    "period": 1
   },
   {
