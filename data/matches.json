@@ -1467,9 +1467,9 @@
    "home": "Atlético Madrid",
    "away": "Valencia",
    "status": "live",
-   "homeScore": 1,
+   "homeScore": 2,
    "awayScore": 1,
-   "minute": 34,
+   "minute": 39,
    "period": 1
   },
   {
@@ -1481,7 +1481,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 34,
+   "minute": 39,
    "period": 1
   },
   {
@@ -1493,7 +1493,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 36,
+   "minute": 41,
    "period": 1
   },
   {
