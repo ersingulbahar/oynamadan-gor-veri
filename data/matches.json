@@ -1446,11 +1446,9 @@
    "kickoff": "2026-12-13T10:30Z",
    "home": "Kocaelispor",
    "away": "Genclerbirligi",
-   "status": "live",
+   "status": "finished",
    "homeScore": 2,
-   "awayScore": 1,
-   "minute": 90,
-   "period": 2
+   "awayScore": 1
   },
   {
    "id": "401875007",
