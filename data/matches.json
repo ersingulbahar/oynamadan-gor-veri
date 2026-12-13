@@ -1608,8 +1608,8 @@
    "away": "Bayer Leverkusen",
    "status": "live",
    "homeScore": 0,
-   "awayScore": 1,
-   "minute": 49,
+   "awayScore": 2,
+   "minute": 54,
    "period": 2
   },
   {
@@ -1621,7 +1621,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 40,
+   "minute": 45,
    "period": 1
   },
   {
