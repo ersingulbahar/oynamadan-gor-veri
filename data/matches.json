@@ -1559,7 +1559,7 @@
    "status": "live",
    "homeScore": 3,
    "awayScore": 1,
-   "minute": 68,
+   "minute": 73,
    "period": 2
   },
   {
@@ -1584,9 +1584,8 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 1,
-   "minute": 45,
-   "period": 1,
-   "paused": true
+   "minute": 47,
+   "period": 2
   },
   {
    "id": "401874761",
@@ -1597,7 +1596,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 31,
+   "minute": 35,
    "period": 1
   },
   {
@@ -1606,7 +1605,11 @@
    "kickoff": "2026-12-13T17:30Z",
    "home": "Real Sociedad",
    "away": "Getafe",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 2,
+   "period": 1
   },
   {
    "id": "401884702",
