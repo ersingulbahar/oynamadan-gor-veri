@@ -1469,7 +1469,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 2,
-   "minute": 62,
+   "minute": 68,
    "period": 2
   },
   {
@@ -1481,7 +1481,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 1,
-   "minute": 62,
+   "minute": 67,
    "period": 2
   },
   {
@@ -1493,7 +1493,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 0,
-   "minute": 66,
+   "minute": 72,
    "period": 2
   },
   {
@@ -1504,8 +1504,8 @@
    "away": "Torino",
    "status": "live",
    "homeScore": 1,
-   "awayScore": 1,
-   "minute": 25,
+   "awayScore": 2,
+   "minute": 31,
    "period": 1
   },
   {
@@ -1517,7 +1517,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 25,
+   "minute": 31,
    "period": 1
   },
   {
@@ -1529,7 +1529,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 25,
+   "minute": 31,
    "period": 1
   },
   {
@@ -1541,7 +1541,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 25,
+   "minute": 31,
    "period": 1
   },
   {
