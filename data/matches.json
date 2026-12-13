@@ -1469,7 +1469,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 2,
-   "minute": 68,
+   "minute": 72,
    "period": 2
   },
   {
@@ -1481,7 +1481,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 1,
-   "minute": 67,
+   "minute": 72,
    "period": 2
   },
   {
@@ -1493,7 +1493,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 0,
-   "minute": 72,
+   "minute": 77,
    "period": 2
   },
   {
@@ -1505,7 +1505,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 2,
-   "minute": 31,
+   "minute": 35,
    "period": 1
   },
   {
@@ -1517,7 +1517,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 31,
+   "minute": 35,
    "period": 1
   },
   {
@@ -1529,7 +1529,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 31,
+   "minute": 35,
    "period": 1
   },
   {
@@ -1540,8 +1540,8 @@
    "away": "AFC Bournemouth",
    "status": "live",
    "homeScore": 1,
-   "awayScore": 0,
-   "minute": 31,
+   "awayScore": 1,
+   "minute": 35,
    "period": 1
   },
   {
@@ -1550,7 +1550,11 @@
    "kickoff": "2026-12-13T14:30Z",
    "home": "Mainz",
    "away": "SC Freiburg",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 1,
+   "awayScore": 0,
+   "minute": 5,
+   "period": 1
   },
   {
    "id": "401882774",
