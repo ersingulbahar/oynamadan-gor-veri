@@ -1469,7 +1469,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 2,
-   "minute": 83,
+   "minute": 88,
    "period": 2
   },
   {
@@ -1481,7 +1481,7 @@
    "status": "live",
    "homeScore": 3,
    "awayScore": 1,
-   "minute": 82,
+   "minute": 87,
    "period": 2
   },
   {
@@ -1493,7 +1493,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 0,
-   "minute": 87,
+   "minute": 90,
    "period": 2
   },
   {
@@ -1506,7 +1506,8 @@
    "homeScore": 1,
    "awayScore": 2,
    "minute": 45,
-   "period": 1
+   "period": 1,
+   "paused": true
   },
   {
    "id": "401878741",
@@ -1516,9 +1517,10 @@
    "away": "Nottingham Forest",
    "status": "live",
    "homeScore": 1,
-   "awayScore": 0,
+   "awayScore": 1,
    "minute": 45,
-   "period": 1
+   "period": 1,
+   "paused": true
   },
   {
    "id": "401878745",
@@ -1530,7 +1532,8 @@
    "homeScore": 1,
    "awayScore": 0,
    "minute": 45,
-   "period": 1
+   "period": 1,
+   "paused": true
   },
   {
    "id": "401878746",
@@ -1542,7 +1545,8 @@
    "homeScore": 1,
    "awayScore": 1,
    "minute": 45,
-   "period": 1
+   "period": 1,
+   "paused": true
   },
   {
    "id": "401884706",
@@ -1553,7 +1557,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 1,
-   "minute": 16,
+   "minute": 20,
    "period": 1
   },
   {
