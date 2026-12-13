@@ -1566,11 +1566,9 @@
    "kickoff": "2026-12-13T16:30Z",
    "home": "Coventry City",
    "away": "Aston Villa",
-   "status": "live",
+   "status": "finished",
    "homeScore": 0,
-   "awayScore": 6,
-   "minute": 90,
-   "period": 2
+   "awayScore": 6
   },
   {
    "id": "401884707",
@@ -1591,7 +1589,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 69,
+   "minute": 74,
    "period": 2
   },
   {
