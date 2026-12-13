@@ -1495,9 +1495,8 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 45,
-   "period": 1,
-   "paused": true
+   "minute": 47,
+   "period": 2
   },
   {
    "id": "401874766",
@@ -1505,7 +1504,11 @@
    "kickoff": "2026-12-13T14:00Z",
    "home": "Internazionale",
    "away": "Torino",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 6,
+   "period": 1
   },
   {
    "id": "401878741",
@@ -1513,7 +1516,11 @@
    "kickoff": "2026-12-13T14:00Z",
    "home": "Sunderland",
    "away": "Nottingham Forest",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 1,
+   "awayScore": 0,
+   "minute": 5,
+   "period": 1
   },
   {
    "id": "401878745",
@@ -1521,7 +1528,11 @@
    "kickoff": "2026-12-13T14:00Z",
    "home": "Brighton & Hove Albion",
    "away": "Everton",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 6,
+   "period": 1
   },
   {
    "id": "401878746",
@@ -1532,7 +1543,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 1,
+   "minute": 6,
    "period": 1
   },
   {
