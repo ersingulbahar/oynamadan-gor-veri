@@ -1626,11 +1626,9 @@
    "kickoff": "2026-12-13T19:45Z",
    "home": "Napoli",
    "away": "AC Milan",
-   "status": "live",
+   "status": "finished",
    "homeScore": 1,
-   "awayScore": 1,
-   "minute": 90,
-   "period": 2
+   "awayScore": 1
   },
   {
    "id": "401882769",
@@ -1639,9 +1637,9 @@
    "home": "Real Madrid",
    "away": "Osasuna",
    "status": "live",
-   "homeScore": 3,
+   "homeScore": 4,
    "awayScore": 0,
-   "minute": 75,
+   "minute": 80,
    "period": 2
   },
   {
