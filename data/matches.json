@@ -1619,7 +1619,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 1,
-   "minute": 88,
+   "minute": 90,
    "period": 2
   },
   {
@@ -1630,10 +1630,9 @@
    "away": "AC Milan",
    "status": "live",
    "homeScore": 0,
-   "awayScore": 0,
-   "minute": 45,
-   "period": 1,
-   "paused": true
+   "awayScore": 1,
+   "minute": 47,
+   "period": 2
   },
   {
    "id": "401882769",
@@ -1644,8 +1643,9 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 43,
-   "period": 1
+   "minute": 45,
+   "period": 1,
+   "paused": true
   },
   {
    "id": "401888228",
