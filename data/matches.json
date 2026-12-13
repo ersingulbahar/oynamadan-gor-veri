@@ -1456,11 +1456,9 @@
    "kickoff": "2026-12-13T11:30Z",
    "home": "Lazio",
    "away": "AS Roma",
-   "status": "live",
+   "status": "finished",
    "homeScore": 2,
-   "awayScore": 1,
-   "minute": 90,
-   "period": 2
+   "awayScore": 1
   },
   {
    "id": "401882776",
@@ -1471,7 +1469,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 24,
+   "minute": 29,
    "period": 1
   },
   {
@@ -1481,9 +1479,9 @@
    "home": "Goztepe",
    "away": "Konyaspor",
    "status": "live",
-   "homeScore": 0,
+   "homeScore": 1,
    "awayScore": 0,
-   "minute": 23,
+   "minute": 29,
    "period": 1
   },
   {
@@ -1493,9 +1491,9 @@
    "home": "Caykur Rizespor",
    "away": "Istanbul Basaksehir",
    "status": "live",
-   "homeScore": 0,
+   "homeScore": 1,
    "awayScore": 0,
-   "minute": 25,
+   "minute": 31,
    "period": 1
   },
   {
