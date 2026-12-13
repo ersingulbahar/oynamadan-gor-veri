@@ -1556,11 +1556,9 @@
    "kickoff": "2026-12-13T16:00Z",
    "home": "Fenerbahce",
    "away": "Trabzonspor",
-   "status": "live",
+   "status": "finished",
    "homeScore": 3,
-   "awayScore": 1,
-   "minute": 90,
-   "period": 2
+   "awayScore": 1
   },
   {
    "id": "401879208",
@@ -1571,7 +1569,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 3,
-   "minute": 63,
+   "minute": 69,
    "period": 2
   },
   {
@@ -1583,7 +1581,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 1,
-   "minute": 67,
+   "minute": 73,
    "period": 2
   },
   {
@@ -1608,7 +1606,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 22,
+   "minute": 27,
    "period": 1
   },
   {
