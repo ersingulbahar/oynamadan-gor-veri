@@ -1499,7 +1499,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 3,
-   "minute": 63,
+   "minute": 67,
    "period": 2
   },
   {
@@ -1509,9 +1509,9 @@
    "home": "Sunderland",
    "away": "Nottingham Forest",
    "status": "live",
-   "homeScore": 1,
+   "homeScore": 2,
    "awayScore": 2,
-   "minute": 61,
+   "minute": 66,
    "period": 2
   },
   {
@@ -1521,9 +1521,9 @@
    "home": "Brighton & Hove Albion",
    "away": "Everton",
    "status": "live",
-   "homeScore": 1,
+   "homeScore": 2,
    "awayScore": 0,
-   "minute": 61,
+   "minute": 66,
    "period": 2
   },
   {
@@ -1535,7 +1535,7 @@
    "status": "live",
    "homeScore": 3,
    "awayScore": 1,
-   "minute": 63,
+   "minute": 68,
    "period": 2
   },
   {
@@ -1560,7 +1560,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 4,
+   "minute": 8,
    "period": 1
   },
   {
