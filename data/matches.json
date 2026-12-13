@@ -1589,7 +1589,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 74,
+   "minute": 79,
    "period": 2
   },
   {
@@ -1611,7 +1611,11 @@
    "kickoff": "2026-12-13T18:30Z",
    "home": "Werder Bremen",
    "away": "Bayer Leverkusen",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 4,
+   "period": 1
   },
   {
    "id": "401879207",
