@@ -1449,7 +1449,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 1,
-   "minute": 84,
+   "minute": 88,
    "period": 2
   },
   {
@@ -1460,8 +1460,8 @@
    "away": "AS Roma",
    "status": "live",
    "homeScore": 1,
-   "awayScore": 1,
-   "minute": 43,
+   "awayScore": 2,
+   "minute": 45,
    "period": 1
   },
   {
