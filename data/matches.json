@@ -1499,7 +1499,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 3,
-   "minute": 77,
+   "minute": 83,
    "period": 2
   },
   {
@@ -1511,7 +1511,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 2,
-   "minute": 76,
+   "minute": 81,
    "period": 2
   },
   {
@@ -1523,7 +1523,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 1,
-   "minute": 76,
+   "minute": 81,
    "period": 2
   },
   {
@@ -1535,7 +1535,7 @@
    "status": "live",
    "homeScore": 4,
    "awayScore": 1,
-   "minute": 78,
+   "minute": 83,
    "period": 2
   },
   {
@@ -1547,7 +1547,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 2,
-   "minute": 46,
+   "minute": 52,
    "period": 2
   },
   {
@@ -1557,9 +1557,9 @@
    "home": "Deportivo",
    "away": "Athletic Club",
    "status": "live",
-   "homeScore": 0,
+   "homeScore": 1,
    "awayScore": 0,
-   "minute": 18,
+   "minute": 23,
    "period": 1
   },
   {
