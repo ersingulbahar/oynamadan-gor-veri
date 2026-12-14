@@ -1669,7 +1669,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 15,
+   "minute": 20,
    "period": 1
   },
   {
@@ -1678,7 +1678,11 @@
    "kickoff": "2026-12-14T20:00Z",
    "home": "Hull City",
    "away": "Tottenham Hotspur",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 4,
+   "period": 1
   },
   {
    "id": "401882772",
@@ -1686,7 +1690,11 @@
    "kickoff": "2026-12-14T20:00Z",
    "home": "Espanyol",
    "away": "Celta Vigo",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 3,
+   "period": 1
   },
   {
    "id": "401888219",
