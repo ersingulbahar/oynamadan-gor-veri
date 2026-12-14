@@ -1669,7 +1669,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 25,
+   "minute": 30,
    "period": 1
   },
   {
@@ -1679,9 +1679,9 @@
    "home": "Hull City",
    "away": "Tottenham Hotspur",
    "status": "live",
-   "homeScore": 0,
+   "homeScore": 1,
    "awayScore": 0,
-   "minute": 9,
+   "minute": 15,
    "period": 1
   },
   {
@@ -1693,7 +1693,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 8,
+   "minute": 13,
    "period": 1
   },
   {
