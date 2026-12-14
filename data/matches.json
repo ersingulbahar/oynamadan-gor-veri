@@ -1646,11 +1646,9 @@
    "kickoff": "2026-12-14T17:00Z",
    "home": "Gaziantep FK",
    "away": "Besiktas",
-   "status": "live",
+   "status": "finished",
    "homeScore": 1,
-   "awayScore": 3,
-   "minute": 90,
-   "period": 2
+   "awayScore": 3
   },
   {
    "id": "401875032",
@@ -1661,7 +1659,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 0,
-   "minute": 67,
+   "minute": 73,
    "period": 2
   },
   {
