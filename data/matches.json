@@ -1668,8 +1668,8 @@
    "away": "Monza",
    "status": "live",
    "homeScore": 1,
-   "awayScore": 0,
-   "minute": 78,
+   "awayScore": 1,
+   "minute": 83,
    "period": 2
   },
   {
@@ -1681,7 +1681,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 0,
-   "minute": 60,
+   "minute": 65,
    "period": 2
   },
   {
@@ -1693,7 +1693,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 61,
+   "minute": 66,
    "period": 2
   },
   {
