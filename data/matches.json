@@ -1666,11 +1666,9 @@
    "kickoff": "2026-12-14T19:45Z",
    "home": "Juventus",
    "away": "Monza",
-   "status": "live",
+   "status": "finished",
    "homeScore": 1,
-   "awayScore": 2,
-   "minute": 90,
-   "period": 2
+   "awayScore": 2
   },
   {
    "id": "401879205",
@@ -1681,7 +1679,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 0,
-   "minute": 75,
+   "minute": 80,
    "period": 2
   },
   {
@@ -1693,7 +1691,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 76,
+   "minute": 81,
    "period": 2
   },
   {
