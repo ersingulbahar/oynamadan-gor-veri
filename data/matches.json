@@ -1648,8 +1648,8 @@
    "away": "Besiktas",
    "status": "live",
    "homeScore": 1,
-   "awayScore": 2,
-   "minute": 89,
+   "awayScore": 3,
+   "minute": 90,
    "period": 2
   },
   {
@@ -1661,7 +1661,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 0,
-   "minute": 63,
+   "minute": 67,
    "period": 2
   },
   {
