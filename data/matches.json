@@ -1699,7 +1699,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 76,
+   "minute": 81,
    "period": 2
   },
   {
@@ -1711,7 +1711,7 @@
    "status": "live",
    "homeScore": 3,
    "awayScore": 0,
-   "minute": 77,
+   "minute": 82,
    "period": 2
   },
   {
@@ -1722,10 +1722,9 @@
    "away": "Lazio",
    "status": "live",
    "homeScore": 0,
-   "awayScore": 2,
-   "minute": 45,
-   "period": 1,
-   "paused": true
+   "awayScore": 3,
+   "minute": 51,
+   "period": 2
   },
   {
    "id": "401884700",
