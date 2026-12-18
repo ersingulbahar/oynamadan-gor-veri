@@ -1696,7 +1696,11 @@
    "kickoff": "2026-12-18T17:00Z",
    "home": "Kasimpasa",
    "away": "Fenerbahce",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 4,
+   "period": 1
   },
   {
    "id": "401888363",
@@ -1704,7 +1708,11 @@
    "kickoff": "2026-12-18T17:00Z",
    "home": "Amed SFK",
    "away": "Goztepe",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 4,
+   "period": 1
   },
   {
    "id": "401875016",
