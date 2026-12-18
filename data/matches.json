@@ -1696,11 +1696,9 @@
    "kickoff": "2026-12-18T17:00Z",
    "home": "Kasimpasa",
    "away": "Fenerbahce",
-   "status": "live",
+   "status": "finished",
    "homeScore": 0,
-   "awayScore": 0,
-   "minute": 90,
-   "period": 2
+   "awayScore": 0
   },
   {
    "id": "401888363",
@@ -1708,11 +1706,9 @@
    "kickoff": "2026-12-18T17:00Z",
    "home": "Amed SFK",
    "away": "Goztepe",
-   "status": "live",
+   "status": "finished",
    "homeScore": 3,
-   "awayScore": 0,
-   "minute": 90,
-   "period": 2
+   "awayScore": 0
   },
   {
    "id": "401875016",
@@ -1722,8 +1718,8 @@
    "away": "Lazio",
    "status": "live",
    "homeScore": 0,
-   "awayScore": 4,
-   "minute": 61,
+   "awayScore": 6,
+   "minute": 66,
    "period": 2
   },
   {
