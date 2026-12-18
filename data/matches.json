@@ -1716,11 +1716,9 @@
    "kickoff": "2026-12-18T17:30Z",
    "home": "Frosinone",
    "away": "Lazio",
-   "status": "live",
+   "status": "finished",
    "homeScore": 2,
-   "awayScore": 6,
-   "minute": 90,
-   "period": 2
+   "awayScore": 6
   },
   {
    "id": "401884700",
