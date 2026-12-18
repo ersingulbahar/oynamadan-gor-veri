@@ -1726,7 +1726,11 @@
    "kickoff": "2026-12-18T19:30Z",
    "home": "Bayern Munich",
    "away": "Werder Bremen",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 5,
+   "period": 1
   },
   {
    "id": "401874996",
