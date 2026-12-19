@@ -1766,11 +1766,9 @@
    "kickoff": "2026-12-19T13:00Z",
    "home": "Sevilla",
    "away": "Racing Santander",
-   "status": "live",
-   "homeScore": 3,
-   "awayScore": 0,
-   "minute": 89,
-   "period": 2
+   "status": "finished",
+   "homeScore": 4,
+   "awayScore": 0
   },
   {
    "id": "401888218",
@@ -1778,11 +1776,9 @@
    "kickoff": "2026-12-19T13:00Z",
    "home": "Istanbul Basaksehir",
    "away": "Erzurum BB",
-   "status": "live",
+   "status": "finished",
    "homeScore": 1,
-   "awayScore": 1,
-   "minute": 90,
-   "period": 2
+   "awayScore": 1
   },
   {
    "id": "401874973",
@@ -1806,7 +1802,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 20,
+   "minute": 24,
    "period": 1
   },
   {
@@ -1817,8 +1813,8 @@
    "away": "FC Cologne",
    "status": "live",
    "homeScore": 2,
-   "awayScore": 0,
-   "minute": 21,
+   "awayScore": 1,
+   "minute": 26,
    "period": 1
   },
   {
@@ -1830,7 +1826,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 1,
-   "minute": 21,
+   "minute": 25,
    "period": 1
   },
   {
@@ -1842,7 +1838,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 21,
+   "minute": 25,
    "period": 1
   },
   {
