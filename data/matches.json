@@ -1799,7 +1799,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 1,
-   "minute": 76,
+   "minute": 81,
    "period": 2
   },
   {
@@ -1811,7 +1811,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 2,
-   "minute": 76,
+   "minute": 81,
    "period": 2
   },
   {
@@ -1823,7 +1823,7 @@
    "status": "live",
    "homeScore": 3,
    "awayScore": 1,
-   "minute": 78,
+   "minute": 83,
    "period": 2
   },
   {
@@ -1835,7 +1835,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 76,
+   "minute": 81,
    "period": 2
   },
   {
@@ -1847,7 +1847,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 48,
+   "minute": 53,
    "period": 2
   },
   {
@@ -1859,9 +1859,8 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 45,
-   "period": 1,
-   "paused": true
+   "minute": 48,
+   "period": 2
   },
   {
    "id": "401879201",
@@ -1872,9 +1871,8 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 45,
-   "period": 1,
-   "paused": true
+   "minute": 47,
+   "period": 2
   },
   {
    "id": "401882757",
@@ -1884,9 +1882,10 @@
    "away": "Espanyol",
    "status": "live",
    "homeScore": 0,
-   "awayScore": 1,
+   "awayScore": 2,
    "minute": 45,
-   "period": 1
+   "period": 1,
+   "paused": true
   },
   {
    "id": "401888216",
@@ -1897,7 +1896,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 5,
+   "minute": 10,
    "period": 1
   },
   {
