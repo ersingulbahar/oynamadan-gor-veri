@@ -1888,8 +1888,8 @@
    "away": "Como",
    "status": "live",
    "homeScore": 1,
-   "awayScore": 0,
-   "minute": 57,
+   "awayScore": 1,
+   "minute": 63,
    "period": 2
   },
   {
@@ -1915,7 +1915,8 @@
    "homeScore": 1,
    "awayScore": 3,
    "minute": 45,
-   "period": 1
+   "period": 1,
+   "paused": true
   },
   {
    "id": "401884699",
