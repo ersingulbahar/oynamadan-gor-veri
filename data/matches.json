@@ -1758,10 +1758,9 @@
    "away": "Newcastle United",
    "status": "live",
    "homeScore": 1,
-   "awayScore": 1,
-   "minute": 45,
-   "period": 1,
-   "paused": true
+   "awayScore": 2,
+   "minute": 50,
+   "period": 2
   },
   {
    "id": "401882758",
@@ -1770,9 +1769,9 @@
    "home": "Sevilla",
    "away": "Racing Santander",
    "status": "live",
-   "homeScore": 1,
+   "homeScore": 2,
    "awayScore": 0,
-   "minute": 34,
+   "minute": 39,
    "period": 1
   },
   {
@@ -1782,9 +1781,9 @@
    "home": "Istanbul Basaksehir",
    "away": "Erzurum BB",
    "status": "live",
-   "homeScore": 0,
+   "homeScore": 1,
    "awayScore": 1,
-   "minute": 35,
+   "minute": 40,
    "period": 1
   },
   {
