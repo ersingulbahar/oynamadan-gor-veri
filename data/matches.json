@@ -2163,6 +2163,30 @@
    "home": "Crystal Palace",
    "away": "Arsenal",
    "status": "scheduled"
+  },
+  {
+   "id": "401879186",
+   "league": "eng.1",
+   "kickoff": "2026-12-29T19:30Z",
+   "home": "Tottenham Hotspur",
+   "away": "Brighton & Hove Albion",
+   "status": "scheduled"
+  },
+  {
+   "id": "401879190",
+   "league": "eng.1",
+   "kickoff": "2026-12-29T19:30Z",
+   "home": "Hull City",
+   "away": "Leeds United",
+   "status": "scheduled"
+  },
+  {
+   "id": "401879192",
+   "league": "eng.1",
+   "kickoff": "2026-12-29T20:15Z",
+   "home": "Everton",
+   "away": "Manchester City",
+   "status": "scheduled"
   }
  ]
 }
