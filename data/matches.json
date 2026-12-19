@@ -1759,7 +1759,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 4,
-   "minute": 71,
+   "minute": 72,
    "period": 2
   },
   {
@@ -1794,7 +1794,11 @@
    "kickoff": "2026-12-19T14:00Z",
    "home": "Sassuolo",
    "away": "Parma",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 2,
+   "period": 1
   },
   {
    "id": "401884692",
