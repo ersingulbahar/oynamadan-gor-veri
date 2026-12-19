@@ -1787,9 +1787,9 @@
    "home": "Sassuolo",
    "away": "Parma",
    "status": "live",
-   "homeScore": 0,
+   "homeScore": 1,
    "awayScore": 1,
-   "minute": 68,
+   "minute": 73,
    "period": 2
   },
   {
@@ -1853,7 +1853,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 25,
+   "minute": 31,
    "period": 1
   },
   {
@@ -1865,7 +1865,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 24,
+   "minute": 29,
    "period": 1
   },
   {
@@ -1877,7 +1877,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 25,
+   "minute": 31,
    "period": 1
   },
   {
@@ -1888,8 +1888,8 @@
    "away": "Espanyol",
    "status": "live",
    "homeScore": 0,
-   "awayScore": 0,
-   "minute": 8,
+   "awayScore": 1,
+   "minute": 13,
    "period": 1
   },
   {
