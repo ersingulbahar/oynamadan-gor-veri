@@ -1928,8 +1928,8 @@
    "away": "Juventus",
    "status": "live",
    "homeScore": 0,
-   "awayScore": 1,
-   "minute": 40,
+   "awayScore": 2,
+   "minute": 45,
    "period": 1
   },
   {
@@ -1941,7 +1941,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 0,
-   "minute": 21,
+   "minute": 26,
    "period": 1
   },
   {
