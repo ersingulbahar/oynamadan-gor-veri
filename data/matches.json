@@ -1769,7 +1769,7 @@
    "status": "live",
    "homeScore": 3,
    "awayScore": 0,
-   "minute": 84,
+   "minute": 89,
    "period": 2
   },
   {
@@ -1781,7 +1781,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 1,
-   "minute": 86,
+   "minute": 90,
    "period": 2
   },
   {
@@ -1794,7 +1794,8 @@
    "homeScore": 0,
    "awayScore": 1,
    "minute": 45,
-   "period": 1
+   "period": 1,
+   "paused": true
   },
   {
    "id": "401884692",
@@ -1805,7 +1806,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 15,
+   "minute": 20,
    "period": 1
   },
   {
@@ -1817,7 +1818,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 0,
-   "minute": 16,
+   "minute": 21,
    "period": 1
   },
   {
@@ -1828,8 +1829,8 @@
    "away": "SC Paderborn 07",
    "status": "live",
    "homeScore": 0,
-   "awayScore": 0,
-   "minute": 16,
+   "awayScore": 1,
+   "minute": 21,
    "period": 1
   },
   {
@@ -1841,7 +1842,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 16,
+   "minute": 21,
    "period": 1
   },
   {
