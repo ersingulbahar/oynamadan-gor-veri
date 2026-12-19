@@ -1836,11 +1836,9 @@
    "kickoff": "2026-12-19T15:00Z",
    "home": "AFC Bournemouth",
    "away": "Coventry City",
-   "status": "live",
+   "status": "finished",
    "homeScore": 1,
-   "awayScore": 1,
-   "minute": 90,
-   "period": 2
+   "awayScore": 1
   },
   {
    "id": "401879199",
@@ -1851,7 +1849,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 1,
-   "minute": 88,
+   "minute": 90,
    "period": 2
   },
   {
@@ -1861,9 +1859,9 @@
    "home": "Leeds United",
    "away": "Fulham",
    "status": "live",
-   "homeScore": 1,
+   "homeScore": 2,
    "awayScore": 0,
-   "minute": 87,
+   "minute": 90,
    "period": 2
   },
   {
@@ -1875,7 +1873,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 2,
-   "minute": 74,
+   "minute": 79,
    "period": 2
   },
   {
