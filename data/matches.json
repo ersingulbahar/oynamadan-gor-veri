@@ -1756,11 +1756,9 @@
    "kickoff": "2026-12-19T12:30Z",
    "home": "Brentford",
    "away": "Newcastle United",
-   "status": "live",
+   "status": "finished",
    "homeScore": 1,
-   "awayScore": 4,
-   "minute": 90,
-   "period": 2
+   "awayScore": 4
   },
   {
    "id": "401882758",
@@ -1771,7 +1769,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 0,
-   "minute": 64,
+   "minute": 70,
    "period": 2
   },
   {
@@ -1783,7 +1781,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 1,
-   "minute": 66,
+   "minute": 71,
    "period": 2
   },
   {
@@ -1795,7 +1793,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 25,
+   "minute": 30,
    "period": 1
   },
   {
@@ -1812,7 +1810,11 @@
    "kickoff": "2026-12-19T14:30Z",
    "home": "Mainz",
    "away": "FC Cologne",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 1,
+   "period": 1
   },
   {
    "id": "401884696",
