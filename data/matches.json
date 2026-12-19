@@ -1929,7 +1929,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 2,
-   "minute": 70,
+   "minute": 76,
    "period": 2
   },
   {
@@ -1939,9 +1939,9 @@
    "home": "Barcelona",
    "away": "Real Sociedad",
    "status": "live",
-   "homeScore": 2,
+   "homeScore": 3,
    "awayScore": 0,
-   "minute": 49,
+   "minute": 54,
    "period": 2
   },
   {
