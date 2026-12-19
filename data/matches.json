@@ -1896,11 +1896,9 @@
    "kickoff": "2026-12-19T17:30Z",
    "home": "Liverpool",
    "away": "Tottenham Hotspur",
-   "status": "live",
+   "status": "finished",
    "homeScore": 2,
-   "awayScore": 1,
-   "minute": 90,
-   "period": 2
+   "awayScore": 1
   },
   {
    "id": "401882760",
@@ -1911,7 +1909,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 3,
-   "minute": 87,
+   "minute": 90,
    "period": 2
   },
   {
@@ -1920,11 +1918,9 @@
    "kickoff": "2026-12-19T17:30Z",
    "home": "RB Leipzig",
    "away": "Borussia Dortmund",
-   "status": "live",
+   "status": "finished",
    "homeScore": 2,
-   "awayScore": 0,
-   "minute": 90,
-   "period": 2
+   "awayScore": 0
   },
   {
    "id": "401874813",
