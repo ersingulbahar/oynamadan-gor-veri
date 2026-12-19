@@ -1802,7 +1802,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 24,
+   "minute": 30,
    "period": 1
   },
   {
@@ -1814,7 +1814,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 1,
-   "minute": 26,
+   "minute": 31,
    "period": 1
   },
   {
@@ -1826,7 +1826,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 1,
-   "minute": 25,
+   "minute": 31,
    "period": 1
   },
   {
@@ -1838,7 +1838,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 25,
+   "minute": 31,
    "period": 1
   },
   {
@@ -1847,7 +1847,11 @@
    "kickoff": "2026-12-19T15:00Z",
    "home": "AFC Bournemouth",
    "away": "Coventry City",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 1,
+   "period": 1
   },
   {
    "id": "401879199",
@@ -1863,7 +1867,11 @@
    "kickoff": "2026-12-19T15:00Z",
    "home": "Leeds United",
    "away": "Fulham",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 1,
+   "period": 1
   },
   {
    "id": "401882757",
