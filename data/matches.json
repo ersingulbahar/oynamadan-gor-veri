@@ -1897,9 +1897,9 @@
    "home": "Liverpool",
    "away": "Tottenham Hotspur",
    "status": "live",
-   "homeScore": 1,
+   "homeScore": 2,
    "awayScore": 1,
-   "minute": 79,
+   "minute": 84,
    "period": 2
   },
   {
@@ -1911,7 +1911,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 3,
-   "minute": 71,
+   "minute": 77,
    "period": 2
   },
   {
@@ -1923,7 +1923,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 75,
+   "minute": 80,
    "period": 2
   },
   {
