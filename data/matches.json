@@ -1930,7 +1930,8 @@
    "homeScore": 0,
    "awayScore": 2,
    "minute": 45,
-   "period": 1
+   "period": 1,
+   "paused": true
   },
   {
    "id": "401882762",
@@ -1941,7 +1942,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 0,
-   "minute": 26,
+   "minute": 31,
    "period": 1
   },
   {
