@@ -1826,11 +1826,9 @@
    "kickoff": "2026-12-19T14:30Z",
    "home": "Bayer Leverkusen",
    "away": "Eintracht Frankfurt",
-   "status": "live",
+   "status": "finished",
    "homeScore": 4,
-   "awayScore": 1,
-   "minute": 90,
-   "period": 2
+   "awayScore": 1
   },
   {
    "id": "401878740",
@@ -1841,7 +1839,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 69,
+   "minute": 72,
    "period": 2
   },
   {
@@ -1853,7 +1851,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 62,
+   "minute": 66,
    "period": 2
   },
   {
@@ -1865,7 +1863,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 62,
+   "minute": 66,
    "period": 2
   },
   {
@@ -1877,7 +1875,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 2,
-   "minute": 49,
+   "minute": 52,
    "period": 2
   },
   {
@@ -1889,7 +1887,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 25,
+   "minute": 28,
    "period": 1
   },
   {
