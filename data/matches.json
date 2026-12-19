@@ -1786,11 +1786,9 @@
    "kickoff": "2026-12-19T14:00Z",
    "home": "Sassuolo",
    "away": "Parma",
-   "status": "live",
+   "status": "finished",
    "homeScore": 4,
-   "awayScore": 1,
-   "minute": 90,
-   "period": 2
+   "awayScore": 1
   },
   {
    "id": "401884692",
@@ -1801,7 +1799,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 1,
-   "minute": 66,
+   "minute": 72,
    "period": 2
   },
   {
@@ -1813,7 +1811,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 2,
-   "minute": 66,
+   "minute": 72,
    "period": 2
   },
   {
@@ -1823,9 +1821,9 @@
    "home": "FC Augsburg",
    "away": "SC Paderborn 07",
    "status": "live",
-   "homeScore": 1,
+   "homeScore": 2,
    "awayScore": 1,
-   "minute": 68,
+   "minute": 73,
    "period": 2
   },
   {
@@ -1837,7 +1835,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 66,
+   "minute": 71,
    "period": 2
   },
   {
@@ -1888,7 +1886,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 1,
-   "minute": 37,
+   "minute": 43,
    "period": 1
   },
   {
