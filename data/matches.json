@@ -1746,11 +1746,9 @@
    "kickoff": "2026-12-19T10:30Z",
    "home": "Konyaspor",
    "away": "Eyupspor",
-   "status": "live",
+   "status": "finished",
    "homeScore": 1,
-   "awayScore": 0,
-   "minute": 90,
-   "period": 2
+   "awayScore": 0
   },
   {
    "id": "401879203",
