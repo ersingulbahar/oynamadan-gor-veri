@@ -1758,8 +1758,8 @@
    "away": "Newcastle United",
    "status": "live",
    "homeScore": 1,
-   "awayScore": 2,
-   "minute": 50,
+   "awayScore": 3,
+   "minute": 55,
    "period": 2
   },
   {
@@ -1771,7 +1771,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 0,
-   "minute": 39,
+   "minute": 44,
    "period": 1
   },
   {
@@ -1783,7 +1783,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 1,
-   "minute": 40,
+   "minute": 45,
    "period": 1
   },
   {
