@@ -1799,7 +1799,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 1,
-   "minute": 86,
+   "minute": 90,
    "period": 2
   },
   {
@@ -1811,7 +1811,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 2,
-   "minute": 86,
+   "minute": 90,
    "period": 2
   },
   {
@@ -1823,7 +1823,7 @@
    "status": "live",
    "homeScore": 3,
    "awayScore": 2,
-   "minute": 88,
+   "minute": 90,
    "period": 2
   },
   {
@@ -1833,9 +1833,9 @@
    "home": "Bayer Leverkusen",
    "away": "Eintracht Frankfurt",
    "status": "live",
-   "homeScore": 2,
-   "awayScore": 0,
-   "minute": 86,
+   "homeScore": 3,
+   "awayScore": 1,
+   "minute": 90,
    "period": 2
   },
   {
@@ -1847,7 +1847,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 58,
+   "minute": 63,
    "period": 2
   },
   {
@@ -1859,7 +1859,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 53,
+   "minute": 58,
    "period": 2
   },
   {
@@ -1871,7 +1871,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 52,
+   "minute": 57,
    "period": 2
   },
   {
@@ -1896,7 +1896,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 15,
+   "minute": 20,
    "period": 1
   },
   {
