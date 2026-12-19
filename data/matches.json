@@ -1876,11 +1876,9 @@
    "kickoff": "2026-12-19T16:00Z",
    "home": "Galatasaray",
    "away": "Alanyaspor",
-   "status": "live",
+   "status": "finished",
    "homeScore": 1,
-   "awayScore": 1,
-   "minute": 90,
-   "period": 2
+   "awayScore": 1
   },
   {
    "id": "401875044",
@@ -1892,7 +1890,8 @@
    "homeScore": 1,
    "awayScore": 0,
    "minute": 45,
-   "period": 1
+   "period": 1,
+   "paused": true
   },
   {
    "id": "401879200",
@@ -1903,7 +1902,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 20,
+   "minute": 25,
    "period": 1
   },
   {
@@ -1915,7 +1914,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 1,
-   "minute": 20,
+   "minute": 25,
    "period": 1
   },
   {
@@ -1927,7 +1926,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 20,
+   "minute": 25,
    "period": 1
   },
   {
