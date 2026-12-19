@@ -1889,7 +1889,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 1,
-   "minute": 73,
+   "minute": 78,
    "period": 2
   },
   {
@@ -1901,7 +1901,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 49,
+   "minute": 54,
    "period": 2
   },
   {
@@ -1913,9 +1913,8 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 3,
-   "minute": 45,
-   "period": 1,
-   "paused": true
+   "minute": 46,
+   "period": 2
   },
   {
    "id": "401884699",
@@ -1926,9 +1925,8 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 45,
-   "period": 1,
-   "paused": true
+   "minute": 50,
+   "period": 2
   },
   {
    "id": "401874813",
