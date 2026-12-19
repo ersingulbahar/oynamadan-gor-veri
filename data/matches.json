@@ -1838,8 +1838,8 @@
    "away": "Coventry City",
    "status": "live",
    "homeScore": 1,
-   "awayScore": 0,
-   "minute": 88,
+   "awayScore": 1,
+   "minute": 90,
    "period": 2
   },
   {
@@ -1850,8 +1850,8 @@
    "away": "Hull City",
    "status": "live",
    "homeScore": 2,
-   "awayScore": 0,
-   "minute": 83,
+   "awayScore": 1,
+   "minute": 88,
    "period": 2
   },
   {
@@ -1863,7 +1863,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 82,
+   "minute": 87,
    "period": 2
   },
   {
@@ -1875,7 +1875,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 2,
-   "minute": 69,
+   "minute": 74,
    "period": 2
   },
   {
@@ -1888,7 +1888,8 @@
    "homeScore": 1,
    "awayScore": 0,
    "minute": 45,
-   "period": 1
+   "period": 1,
+   "paused": true
   },
   {
    "id": "401875044",
