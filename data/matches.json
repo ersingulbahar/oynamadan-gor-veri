@@ -1899,7 +1899,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 1,
-   "minute": 84,
+   "minute": 89,
    "period": 2
   },
   {
@@ -1911,7 +1911,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 3,
-   "minute": 77,
+   "minute": 81,
    "period": 2
   },
   {
@@ -1921,9 +1921,9 @@
    "home": "RB Leipzig",
    "away": "Borussia Dortmund",
    "status": "live",
-   "homeScore": 1,
+   "homeScore": 2,
    "awayScore": 0,
-   "minute": 80,
+   "minute": 85,
    "period": 2
   },
   {
