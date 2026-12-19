@@ -1856,11 +1856,9 @@
    "kickoff": "2026-12-19T15:00Z",
    "home": "Leeds United",
    "away": "Fulham",
-   "status": "live",
+   "status": "finished",
    "homeScore": 3,
-   "awayScore": 0,
-   "minute": 90,
-   "period": 2
+   "awayScore": 0
   },
   {
    "id": "401882757",
@@ -1871,7 +1869,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 2,
-   "minute": 85,
+   "minute": 89,
    "period": 2
   },
   {
@@ -1893,7 +1891,11 @@
    "kickoff": "2026-12-19T17:00Z",
    "home": "AC Milan",
    "away": "Como",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 5,
+   "period": 1
   },
   {
    "id": "401879200",
