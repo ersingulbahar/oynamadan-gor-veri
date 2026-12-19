@@ -1839,7 +1839,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 78,
+   "minute": 83,
    "period": 2
   },
   {
@@ -1849,9 +1849,9 @@
    "home": "Manchester City",
    "away": "Hull City",
    "status": "live",
-   "homeScore": 1,
+   "homeScore": 2,
    "awayScore": 0,
-   "minute": 73,
+   "minute": 77,
    "period": 2
   },
   {
@@ -1863,7 +1863,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 72,
+   "minute": 77,
    "period": 2
   },
   {
@@ -1875,7 +1875,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 2,
-   "minute": 58,
+   "minute": 64,
    "period": 2
   },
   {
@@ -1887,7 +1887,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 35,
+   "minute": 39,
    "period": 1
   },
   {
