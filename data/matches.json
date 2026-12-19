@@ -1926,11 +1926,9 @@
    "kickoff": "2026-12-19T19:45Z",
    "home": "AS Roma",
    "away": "Juventus",
-   "status": "live",
+   "status": "finished",
    "homeScore": 0,
-   "awayScore": 3,
-   "minute": 90,
-   "period": 2
+   "awayScore": 3
   },
   {
    "id": "401882762",
@@ -1941,7 +1939,7 @@
    "status": "live",
    "homeScore": 3,
    "awayScore": 0,
-   "minute": 69,
+   "minute": 74,
    "period": 2
   },
   {
