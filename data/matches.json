@@ -1928,8 +1928,8 @@
    "away": "Juventus",
    "status": "live",
    "homeScore": 0,
-   "awayScore": 0,
-   "minute": 15,
+   "awayScore": 1,
+   "minute": 20,
    "period": 1
   },
   {
@@ -1938,7 +1938,11 @@
    "kickoff": "2026-12-19T20:00Z",
    "home": "Barcelona",
    "away": "Real Sociedad",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 1,
+   "period": 1
   },
   {
    "id": "401888362",
