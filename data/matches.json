@@ -1906,11 +1906,9 @@
    "kickoff": "2026-12-19T17:30Z",
    "home": "Osasuna",
    "away": "Villarreal",
-   "status": "live",
+   "status": "finished",
    "homeScore": 1,
-   "awayScore": 3,
-   "minute": 90,
-   "period": 2
+   "awayScore": 3
   },
   {
    "id": "401884699",
