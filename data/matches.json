@@ -1789,9 +1789,8 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 1,
-   "minute": 45,
-   "period": 1,
-   "paused": true
+   "minute": 48,
+   "period": 2
   },
   {
    "id": "401884692",
@@ -1802,7 +1801,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 30,
+   "minute": 34,
    "period": 1
   },
   {
@@ -1814,7 +1813,7 @@
    "status": "live",
    "homeScore": 2,
    "awayScore": 1,
-   "minute": 31,
+   "minute": 35,
    "period": 1
   },
   {
@@ -1826,7 +1825,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 1,
-   "minute": 31,
+   "minute": 35,
    "period": 1
   },
   {
@@ -1838,7 +1837,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 31,
+   "minute": 35,
    "period": 1
   },
   {
@@ -1850,7 +1849,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 1,
+   "minute": 6,
    "period": 1
   },
   {
@@ -1859,7 +1858,11 @@
    "kickoff": "2026-12-19T15:00Z",
    "home": "Manchester City",
    "away": "Hull City",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 4,
+   "period": 1
   },
   {
    "id": "401879201",
@@ -1870,7 +1873,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 1,
+   "minute": 5,
    "period": 1
   },
   {
