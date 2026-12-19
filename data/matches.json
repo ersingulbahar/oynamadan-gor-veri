@@ -1796,11 +1796,9 @@
    "kickoff": "2026-12-19T14:30Z",
    "home": "SV Elversberg",
    "away": "Hamburg SV",
-   "status": "live",
+   "status": "finished",
    "homeScore": 1,
-   "awayScore": 1,
-   "minute": 90,
-   "period": 2
+   "awayScore": 1
   },
   {
    "id": "401884695",
@@ -1808,11 +1806,9 @@
    "kickoff": "2026-12-19T14:30Z",
    "home": "Mainz",
    "away": "FC Cologne",
-   "status": "live",
+   "status": "finished",
    "homeScore": 2,
-   "awayScore": 2,
-   "minute": 90,
-   "period": 2
+   "awayScore": 2
   },
   {
    "id": "401884696",
@@ -1820,11 +1816,9 @@
    "kickoff": "2026-12-19T14:30Z",
    "home": "FC Augsburg",
    "away": "SC Paderborn 07",
-   "status": "live",
+   "status": "finished",
    "homeScore": 3,
-   "awayScore": 2,
-   "minute": 90,
-   "period": 2
+   "awayScore": 2
   },
   {
    "id": "401884698",
@@ -1833,7 +1827,7 @@
    "home": "Bayer Leverkusen",
    "away": "Eintracht Frankfurt",
    "status": "live",
-   "homeScore": 3,
+   "homeScore": 4,
    "awayScore": 1,
    "minute": 90,
    "period": 2
@@ -1847,7 +1841,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 63,
+   "minute": 69,
    "period": 2
   },
   {
@@ -1859,7 +1853,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 58,
+   "minute": 62,
    "period": 2
   },
   {
@@ -1871,7 +1865,7 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 0,
-   "minute": 57,
+   "minute": 62,
    "period": 2
   },
   {
@@ -1883,9 +1877,8 @@
    "status": "live",
    "homeScore": 0,
    "awayScore": 2,
-   "minute": 45,
-   "period": 1,
-   "paused": true
+   "minute": 49,
+   "period": 2
   },
   {
    "id": "401888216",
@@ -1896,7 +1889,7 @@
    "status": "live",
    "homeScore": 1,
    "awayScore": 0,
-   "minute": 20,
+   "minute": 25,
    "period": 1
   },
   {
