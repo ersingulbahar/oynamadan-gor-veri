@@ -1756,7 +1756,11 @@
    "kickoff": "2026-12-19T12:30Z",
    "home": "Brentford",
    "away": "Newcastle United",
-   "status": "scheduled"
+   "status": "live",
+   "homeScore": 0,
+   "awayScore": 0,
+   "minute": 1,
+   "period": 1
   },
   {
    "id": "401882758",
